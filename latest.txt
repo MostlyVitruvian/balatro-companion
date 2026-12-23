@@ -1,1 +1,1 @@
-0.8 BalatroCompanion.zip 26048918 913edf1f778bccfbd8dfd7f046508dd4a4d7762545f186dab3887c0ef6995238
+0.8 https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/115ba389e637ff4cd2b6092a03d47a20c3bac98738ae781a0c879182ddd0fd1b/BalatroCompanion.zip 26048918 913edf1f778bccfbd8dfd7f046508dd4a4d7762545f186dab3887c0ef6995238
