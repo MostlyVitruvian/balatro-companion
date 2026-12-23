@@ -26,7 +26,7 @@ Start the game once before you install, so that its folders exist.
 
 ## Windows PC
 
-1. Download [BalatroCompanion.zip](https://github.com/MostlyVitruvian/balatro-companion/releases/latest/download/BalatroCompanion.zip) and unpack it.
+1. Download [BalatroCompanion.zip](https://github.com/MostlyVitruvian/balatro-companion/raw/HEAD/BalatroCompanion.zip) and unpack it.
 2. In Steam, right-click Balatro, Manage, Browse local files. Copy `winmm.dll` from "1 for the game folder" next to `Balatro.exe`.
 3. Press Windows+R, type `%AppData%\Balatro` and press Enter. Copy the folder `Mods` from "2 for the AppData folder" into it.
 4. Start Balatro from Steam as usual. A black text window opens beside the game. To do without it, put `--disable-console` in the launch options.
