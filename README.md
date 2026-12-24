@@ -1,6 +1,6 @@
 # Balatro Companion
 
-**An AI that taught itself to play Balatro, sitting inside the game with you.** It has learnt from more than 35 million decisions in over two million simulated Gold Stake runs. While you play, it frames the best cards, highlights the button to press and says why in a small panel. You choose how much it does: advice, coaching, or playing by itself.
+**An AI that taught itself to play Balatro, sitting inside the game with you.** It has learnt from more than 35 million decisions in over two million simulated Gold Stake runs. While you play, it frames the best cards, highlights the button to press and says why in a small panel. You choose how much it does: advice, coaching, or playing by itself. ([Yes, it is cheating](#is-it-cheating), if you want it to be.)
 
 It runs entirely on your own machine, never changes a file of the game, and works on a Steam Deck and a Windows PC. What each version brought is in the [changelog](CHANGELOG.md).
 
@@ -19,13 +19,19 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there.
 
-**It plays fair, unless you ask it not to.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck or what is in a pack before you open it. Three things are different, and each of them is up to you:
+**What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck or what is in a pack before you open it. Three things are different, and each of them is up to you:
 
 - Unlock mode reads the seed of your run to find what you still need.
 - Oracle picks the seed of your next run.
 - Head start looks at what the game is about to deal, only to begin thinking about it sooner. It never uses that for its advice, and the menu has a switch for it.
 
 **It keeps learning.** Switch on the night shift and your own computer plays Gold Stake runs while you are away. If what it learns there makes it better, your copy plays with it from then on.
+
+## Is it cheating?
+
+Yes. It tells you the best move, and on Autopilot it makes the move for you. There is no point in calling that anything else.
+
+But it is only a cheat if you want it to be. In Coach mode you play your own run, and it only speaks up when a move cost you something, so you get better at the game yourself. You can switch explanations on or off, and the whole thing off, from the menu at any time. And Balatro is a single-player game, so the only one you can cheat is yourself.
 
 ## Steam Deck
 
