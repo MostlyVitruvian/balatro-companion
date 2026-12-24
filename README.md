@@ -27,6 +27,49 @@ The other fourteen decks have a player of their own with far less practice, so e
 
 **It keeps learning.** Switch on the night shift and your own computer plays Gold Stake runs while you are away. If what it learns there makes it better, your copy plays with it from then on.
 
+## How it got better
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/time-dark.svg">
+  <img alt="Gold Stake runs won, from the first minutes of practice to the current version. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/time-light.svg">
+</picture>
+
+It started on the evening of 21 December without having played a single run. Each dot is a version of it. The first ones are as measured at the time; from Tuesday morning on, every version was played again later under the same conditions, so they can be compared.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-dark.svg">
+  <img alt="Gold Stake runs won with each deck, before practice on the other decks and now. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-light.svg">
+</picture>
+
+It learnt on the Checkered Deck first. The other decks share a second player that has only had a few hours of practice so far, so there is a lot left to gain.
+
+<details>
+<summary>The numbers</summary>
+
+Gold Stake runs won on instinct:
+
+| Deck | Before it had played any other deck | Now | Runs played for this |
+|---|---|---|---|
+| Checkered | 62% | 67% | 6,000 |
+| Blue | 24% | 35% | 1,500 |
+| Zodiac | 20% | 34% | 1,500 |
+| Yellow | 25% | 34% | 1,500 |
+| Anaglyph | 21% | 33% | 1,500 |
+| Magic | 18% | 29% | 1,500 |
+| Red | 20% | 29% | 1,500 |
+| Ghost | 13% | 27% | 1,500 |
+| Nebula | 15% | 21% | 1,500 |
+| Painted | 14% | 21% | 1,500 |
+| Abandoned | 12% | 21% | 1,500 |
+| Erratic | 15% | 21% | 1,500 |
+| Green | 10% | 20% | 1,500 |
+| Plasma | 7% | 13% | 1,500 |
+| Black | 6% | 12% | 1,500 |
+
+Every version and every deck: [history.csv](stats/history.csv)
+
+</details>
+
 ## Is it cheating?
 
 Yes. It tells you the best move, and on Autopilot it makes the move for you. There is no point in calling that anything else.
