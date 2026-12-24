@@ -1,0 +1,88 @@
+# Changelog
+
+Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
+
+## 0.14, 24 December 2026
+
+- **The Eye has a player of its own.** Its hands are now picked by a network trained on that boss alone, with 458,000 practice hands behind it. Of the blinds that are in the balance there, it clears 65% instead of 57%.
+- It now knows where Gold runs are mostly lost, which is antes 5 to 7. So it gets strong a little sooner, and the win percentages are closer to what really happens.
+- The night shift plays its Gold runs by the same rules as the advice.
+- Fixed a small error in the moment a pack opens.
+
+## 0.13, 24 December 2026
+
+- A sign at the top right says when a new version is ready. "Restart now" saves your run, restarts the game and takes you back in.
+- It reads your deck more precisely. On instinct that took it from 65% to 67%, measured over 18,000 runs each.
+- Moves that belong together are shown together, such as two Planet cards to use.
+- Moving a card in your hand no longer changes the advice.
+- Explanations say in plain words how big a difference is, with far fewer numbers.
+- After a quiz question, the verdict stays until you move the cursor.
+- Head start for rerolls and packs: it looks at what is coming only to think sooner, never for its advice. The menu has a switch for it.
+
+## 0.12, 23 December 2026
+
+- Shops think about three times faster and choose a little better. It stops as soon as more thinking would hardly change anything.
+- While you press the button, it already works on your next decision.
+
+## 0.11, 23 December 2026
+
+- Explanations say what a card does for you, why it beats the others and what it is for.
+- Point at another card, and it tells you why that one is not better.
+- The slip guard works in shops and packs too, and checks the order of your jokers.
+- With unlock mode on, a joker you do not have yet comes first when it costs you little.
+
+## 0.10, 23 December 2026
+
+- Autopilot can be started from the menu. Choosing it used to break the menu.
+
+## 0.9, 23 December 2026
+
+- It looks for new versions more often, and says so on the main menu.
+- The night shift writes down where whole runs are lost.
+
+## 0.8, 23 December 2026
+
+- The Steam Deck installer checks that the download is complete.
+- Half a million more decisions behind it.
+
+## 0.7, 23 December 2026
+
+The first version here on GitHub.
+
+- It keeps itself up to date from this page.
+- One line installs it on a Steam Deck.
+- Networks twice the size, with nearly 7 million more decisions behind them.
+
+## 0.6, 23 December 2026
+
+- **House Rules:** conditions of your own that the advice keeps to, such as no rerolls or common jokers only.
+- **Oracle:** picks the seed of your next run, so that something you want turns up early.
+- Fixed a crash when the game closes.
+
+## 0.5, 23 December 2026
+
+- **Autopilot:** it plays by itself. Press any button and you are back in charge.
+- **Night shift inside the game:** it plays and learns while you are away.
+- 2.8 million more decisions behind it. On instinct it won two more Gold runs in a hundred.
+
+## 0.4, 23 December 2026
+
+- **Coach:** you play, and it only speaks up when a move cost you something.
+- In a pack it can suggest selling a card you hold to make room, and it sells spare Planet cards at once.
+- The numbers for the order of your cards stay until the cards lie right.
+
+## 0.3, 23 December 2026
+
+- A menu in the game, on a click of the right stick or F6.
+- Explanations of why a move is the best one.
+- The slip guard: it asks before you discard what you should play.
+- Guides in unlock mode, and a list of what is still to unlock.
+- Moves with nothing to weigh up come at once.
+
+## 0.1 and 0.2, 23 December 2026
+
+- The first versions inside the game: frames on the cards to play, the button to press, and a small panel.
+
+## Before that
+
+The companion began as a web page that followed the game's save file. The AI in it started from nothing. At first it won about one Gold Stake run in six.
