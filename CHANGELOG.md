@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.16, 24 December 2026
+
+- **It thinks about what a held Tarot is best used for.** When you go into a blind with a Tarot that goes on cards, it used to follow a fixed rule: some were used on the first hand, others waited for the hand you play. Now it plays out the alternatives against each other: use it now, on which cards, or keep it for a later blind. Measured on 272 blinds that start with such a card in hand, each played four times both ways, that is worth 0.9 points of win chance a blind, and a run has three or four of those.
+- Each of those steps now says what the Tarot does.
+- It thinks harder about the shops of ante 8. It used to settle too quickly there.
+
 ## 0.15, 24 December 2026
 
 - **A stronger player.** Three computers practised together for most of the day, 18 million more decisions. On instinct it now wins 68.3% of Gold runs, up from 66.6%.
