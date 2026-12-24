@@ -1,6 +1,6 @@
 # Balatro Companion
 
-**An AI that taught itself to play Balatro, sitting inside the game with you.** It has learnt from more than 35 million decisions in over two million simulated Gold Stake runs. While you play, it frames the best cards, highlights the button to press and says why in a small panel. You choose how much it does: advice, coaching, or playing by itself. ([Yes, it is cheating](#is-it-cheating), if you want it to be.)
+**An AI that taught itself to play Balatro, sitting inside the game with you.** It has learnt from more than 55 million decisions in over four million simulated Gold Stake runs. While you play, it frames the best cards, highlights the button to press and says why in a small panel. You choose how much it does: advice, coaching, or playing by itself. ([Yes, it is cheating](#is-it-cheating), if you want it to be.)
 
 It runs entirely on your own machine, never changes a file of the game, and works on a Steam Deck and a Windows PC. What each version brought is in the [changelog](CHANGELOG.md).
 
@@ -14,7 +14,7 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 67% (7,993 of 12,000) |
+| On instinct alone, without looking ahead | 68% (8,197 of 12,000) |
 | Looking ahead, but with less thinking time than it takes in your game | 84% (118 of 140) |
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there.
@@ -74,7 +74,7 @@ Gold Stake runs won on instinct:
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
-| Checkered | 62% | 67% | 6,000 |
+| Checkered | 62% | 68% | 6,000 |
 | Blue | 24% | 35% | 1,500 |
 | Zodiac | 20% | 34% | 1,500 |
 | Yellow | 25% | 34% | 1,500 |
@@ -120,6 +120,8 @@ But it is only a cheat if you want it to be. In [Coach mode](#a-coach-that-makes
 
 Start the game once before you install, so that its folders exist.
 
+**Other Linux PCs.** Balatro has no Linux version of its own; Steam runs the Windows one through Proton, as on the Deck. So the same line should do it there: it finds Steam in its usual places, from Flatpak or as a Snap, and games on a second drive. This has not been tried on a real one yet.
+
 ## Windows PC
 
 1. Download [BalatroCompanion.zip](https://github.com/MostlyVitruvian/balatro-companion/raw/HEAD/BalatroCompanion.zip) and unpack it.
@@ -139,7 +141,7 @@ Click the right stick for the menu, or press F6, or tap the panel.
 | **House Rules** | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
 | **Explanations** | Why a move is the best one, for your deck and in this situation. |
 | **Quiz** | Now and then it asks you for the reason first and tells you afterwards. |
-| **Slip guard** | Asks before you discard what you should play, and the like. |
+| **Safeguard** | When a press is clearly worse than the best move, it is held once and you are told why. Press again and it goes through. |
 | **Still to unlock** | What is left of your achievements and collection. |
 | **Night shift** | For when you are away: it plays Gold Stake runs by itself and learns from them. Off until you switch it on. |
 | **Updates** | New versions arrive by themselves. See below. |

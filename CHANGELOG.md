@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.15, 24 December 2026
+
+- **A stronger player.** Three computers practised together for most of the day, 18 million more decisions. On instinct it now wins 68.3% of Gold runs, up from 66.6%.
+- **It thinks about which cards a Tarot goes on.** Until now that followed a fixed rule. Now the most promising ways are played out against each other, like any other decision. Spectral cards that go on a card work the same way.
+- It no longer leaves shops too early. What you can still do in the same shop now counts in its advice.
+- The engine is a third quicker, and it uses up to 14 processor threads instead of 7. On a processor with that many, part of the gain goes into playing more games per move.
+- The installer for the Steam Deck looks for Balatro in more places, so it should work on other Linux PCs with Steam too.
+
 ## 0.14, 24 December 2026
 
 - **The Eye has a player of its own.** Its hands are now picked by a network trained on that boss alone, with 458,000 practice hands behind it. Of the blinds that are in the balance there, it clears 65% instead of 57%.
@@ -28,7 +36,7 @@ Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, u
 
 - Explanations say what a card does for you, why it beats the others and what it is for.
 - Point at another card, and it tells you why that one is not better.
-- The slip guard works in shops and packs too, and checks the order of your jokers.
+- The safeguard works in shops and packs too, and checks the order of your jokers.
 - With unlock mode on, a joker you do not have yet comes first when it costs you little.
 
 ## 0.10, 23 December 2026
@@ -75,7 +83,7 @@ The first version here on GitHub.
 
 - A menu in the game, on a click of the right stick or F6.
 - Explanations of why a move is the best one.
-- The slip guard: it asks before you discard what you should play.
+- The safeguard: it asks before you discard what you should play.
 - Guides in unlock mode, and a list of what is still to unlock.
 - Moves with nothing to weigh up come at once.
 
