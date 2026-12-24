@@ -27,6 +27,30 @@ The other fourteen decks have a player of their own with far less practice, so e
 
 **It keeps learning.** Switch on the night shift and your own computer plays Gold Stake runs while you are away. If what it learns there makes it better, your copy plays with it from then on.
 
+## A coach that makes you better
+
+Most Balatro advice is general: take economy jokers early, do not leave money unspent. That is hard to use in the middle of a run. What helps is knowing why this card, in this shop, with your jokers and your deck. A lot of work has gone into getting that right.
+
+**Coach mode.** You play your own run, and it watches. Every move you make is held against the best one on the same simulated games. It stays quiet while you do well, and speaks up when a move really cost you something. It starts with the big slips and gets pickier as you improve.
+
+When it does speak up, it asks what you were after before it tells you anything. Your answer matters, because a good idea at the wrong moment needs a different reply from a bad idea. This is a real one, from ante 5:
+
+> **Coach:** Leaving the shop took your chance to win this run from 52% to under 1%. What were you after?
+>
+> **You:** Save my money.
+>
+> **Coach:** That idea does not hold up here. You already had more than $25, and only that much earns interest. The rest does nothing for you until you spend it. Better was: Open the Jumbo Celestial Pack ($6). You hope for Jupiter, which raises your Flush by one level.
+
+It also notices habits. If the same kind of slip happens three times, you get a short reminder before the next decision of that kind, until you have shaken it off. When you find a move that looks wrong at first glance but is the best one, it tells you that too. After the run it goes through the moments that mattered and names one thing to work on next. It judges you by what you could know at the time, not by how it turned out.
+
+**Explanations.** In every mode it can tell you why. It says what a card does for the deck and jokers you have, why it beats the others on offer, and what it is for in the blinds ahead. These are from real positions:
+
+> **Buy Clearance Sale.** Everything in the shop costs a quarter less from now on. By the time you face The Window your Flushes are more than twice as strong for it.
+
+> **Reroll.** You are looking for something better: in about 8 in 10 of the simulated rerolls there was a card worth buying, most often a joker. Your Flushes have plenty of Chips, but too little Mult.
+
+Point at another card, and it tells you why that one is not better. After it has explained an idea a few times, it can ask you for the reason first, to see whether it stuck.
+
 ## How it got better
 
 <picture>
@@ -74,7 +98,7 @@ Every version and every deck: [history.csv](stats/history.csv)
 
 Yes. It tells you the best move, and on Autopilot it makes the move for you. There is no point in calling that anything else.
 
-But it is only a cheat if you want it to be. In Coach mode you play your own run, and it only speaks up when a move cost you something, so you get better at the game yourself. You can switch explanations on or off, and the whole thing off, from the menu at any time. And Balatro is a single-player game, so the only one you can cheat is yourself.
+But it is only a cheat if you want it to be. In [Coach mode](#a-coach-that-makes-you-better) you play your own run, and it only speaks up when a move cost you something, so you get better at the game yourself. You can switch explanations on or off, and the whole thing off, from the menu at any time. And Balatro is a single-player game, so the only one you can cheat is yourself.
 
 ## Steam Deck
 
@@ -113,7 +137,8 @@ Click the right stick for the menu, or press F6, or tap the panel.
 | **Unlock mode** | Steers a run towards something you still have to unlock. |
 | **Oracle** | Picks the seed of your next run, so that something you want is in one of its first shops. |
 | **House Rules** | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
-| **Explanations** | Why a move is the best one. |
+| **Explanations** | Why a move is the best one, for your deck and in this situation. |
+| **Quiz** | Now and then it asks you for the reason first and tells you afterwards. |
 | **Slip guard** | Asks before you discard what you should play, and the like. |
 | **Still to unlock** | What is left of your achievements and collection. |
 | **Night shift** | For when you are away: it plays Gold Stake runs by itself and learns from them. Off until you switch it on. |
