@@ -2,9 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.17, 24 December 2026
+
+- **It prepares for the last boss as carefully as for the others again.** Since 0.14 it had counted the danger of ante 8 for less, because its earlier runs hardly ever ended there: of 120 that reached the last boss, 2 were lost. But perhaps they hardly ever ended there because it had prepared for it. Of the first 8 runs with the lighter view and full thinking time, 2 were lost at the last boss. That is too few to be sure, so all dangers count alike again while three computers play the same runs both ways.
+- A Tarot you hold while a pack is open is now kept for the blind. It used to say that you should use it right away, and that is worth less.
+
 ## 0.16, 24 December 2026
 
-- **It thinks about what a held Tarot is best used for.** When you go into a blind with a Tarot that goes on cards, it used to follow a fixed rule: some were used on the first hand, others waited for the hand you play. Now it plays out the alternatives against each other: use it now, on which cards, or keep it for a later blind. Measured on 272 blinds that start with such a card in hand, each played four times both ways, that is worth 0.9 points of win chance a blind, and a run has three or four of those.
+- **It thinks about what a held Tarot is best used for.** When you go into a blind with a Tarot that goes on cards, it used to follow a fixed rule: some were used on the first hand, others waited for the hand you play. Now it plays out the alternatives against each other: use it now, on which cards, or keep it for a later blind. Measured on 988 blinds that start with such a card in hand, each played four times both ways, that is worth 0.7 points of win chance a blind, and a run has three or four of those.
 - Each of those steps now says what the Tarot does.
 - It thinks harder about the shops of ante 8. It used to settle too quickly there.
 
