@@ -42,13 +42,17 @@ For players who want the numbers. Press the left stick (or F7) on any piece of a
 - **How sure it is.** How many games are behind it, whether the runner-up is really worse, and how far luck could still move the numbers.
 - **Luck or play.** Left or right turns the page over to your run as a whole: your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the biggest strokes of luck and your dearest moves, each with the better one beside it. When the run is over, the left stick opens this page too.
 
+- **What things are worth.** One page further, in any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
+
+![What things are worth to one run, played out on the same luck](pictures/worth.png)
+
 ![A whole run: the chance to win at every decision, and what moved it](pictures/run.png)
 
 *A Gold Stake run on the Checkered Deck, won by the Autopilot on 25 December.*
 
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 
-There is more to come: what things are worth to your run right now, and a place to try out "what if" ([roadmap](#roadmap)).
+There is more to come: a place to try out "what if" ([roadmap](#roadmap)).
 
 ## A coach that makes you better
 
@@ -181,7 +185,7 @@ What it cannot do yet, or not well enough:
 - **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. On 25 December 52 single things were checked, each in thousands of runs with and without it. It judges money, levels and most jokers well, but takes Glass Cards, seals and a bigger hand for less than they are worth. It is practising with those now.
 - **The other fourteen decks.** Their player has had far less practice. On instinct it wins 26% of its Gold runs, against 66% on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
-- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem and the challenges. Still missing are Stuntman (100 million chips in one hand) and the Gold Stickers.
+- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand) and the challenges. Still missing are the Gold Stickers.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.
 - **Other mods.** It only knows the cards of the game itself. With mods that add cards or change them, its advice does not hold.
 - **Languages.** It only speaks English.
@@ -190,16 +194,14 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. What things are worth to your run at this moment: a dollar, a joker slot, a level, a discard. And your outs: which cards would help most, how likely they are to come, and when to stop rerolling.
-2. A lab for "what if": change the position or the move and see how the answer changes, or go back to any point of a run and play on from there.
-3. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
-4. A guide to 100 million chips in one hand.
-5. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
-6. More practice for the other decks.
-7. An Oracle that knows everything a run will hold and plans all of it.
-8. A hunt for the highest score the game can count to.
-9. Puzzles for the Coach: positions in which the best move is easy to miss.
-10. The Mac version.
+1. A lab for "what if": change the position or the move and see how the answer changes, or go back to any point of a run and play on from there.
+2. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
+3. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
+4. More practice for the other decks.
+5. An Oracle that knows everything a run will hold and plans all of it.
+6. A hunt for the highest score the game can count to.
+7. Puzzles for the Coach: positions in which the best move is easy to miss.
+8. The Mac version.
 
 ## Good to know
 

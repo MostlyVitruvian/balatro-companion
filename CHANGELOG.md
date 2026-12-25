@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.26, 25 December 2026
+
+- **What things are worth to your run.** The Lab has a third page. With the whole picture open, go left or right to it in any shop.
+  - What each of your jokers and held cards adds to your chance to win, and what $5, a Flush level, a joker slot, a hand or a discard more would add. Every figure is an experiment: your run played on a few hundred times as it is and with that one thing changed, on the same luck.
+  - Your outs: which jokers would help most if they were here, and how often a new set of cards shows them.
+  - Whether another reroll pays: what a new set of cards is worth on average, what a dollar is worth to you now, and up to which price it makes sense.
+- **A guide to Stuntman**, 100 million chips in one hand, which is the 100,000K achievement as well. The deck decides: on the Plasma Deck the quick player gets there in about 3 White Stake runs of 10, on every other deck in 1 of 20 at best. Winning a run on Blue Stake unlocks it. The guide goes on into endless and shows the best hand so far.
+
 ## 0.25, 25 December 2026
 
 - **Death the right way round.** Death turns the left card into the right one, and it is easy to get that wrong. The two cards now say "Left" and "Right", or "Drag right" while they still lie the wrong way round. If you press anyway, it holds the press and tells you which card would be lost.
