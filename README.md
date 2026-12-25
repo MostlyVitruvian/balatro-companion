@@ -52,7 +52,19 @@ For players who want the numbers. Press the left stick (or F7) on any piece of a
 
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 
-There is more to come: a place to try out "what if" ([roadmap](#roadmap)).
+### What if
+
+The last page changes your position and thinks it through again beside the real one. Five dollars more, a joker gone or made Negative, one Flush level more, another boss at the end of the ante, one more discard: you see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.
+
+![What if the boss were The Club instead of The Tooth](pictures/whatif.png)
+
+*On the Checkered Deck The Club has no Clubs to debuff. Here that is worth 19 points.*
+
+### Back to any decision
+
+Go through your run the way chess players go through a game. LB and RB (Page Up and Page Down) step back and forth from one decision to the next. Or open the page about your run and go straight to a stroke of luck or to a move that cost you something, a hand included. You are back in that shop, pack or blind as it was then. Your own move is marked, and all the other pages work there too.
+
+![An earlier decision, with the move that was made and what it cost](pictures/back.png)
 
 ## A coach that makes you better
 
@@ -136,14 +148,14 @@ But it is only a cheat if you want it to be. In [Coach mode](#a-coach-that-makes
    curl -fsSL https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/deck.sh | bash
    ```
 
-3. Open Konsole, paste it (right-click, Paste) and press Enter. It finds the game, copies your saves to your home folder first, and puts the companion in place.
-4. It then opens Balatro's properties in Steam. Under Launch Options, paste this. It should be in your clipboard already:
+2. Open Konsole, paste it (right-click, Paste) and press Enter. It finds the game, copies your saves to your home folder first, and puts the companion in place.
+3. It then opens Balatro's properties in Steam. Under Launch Options, paste this. It should be in your clipboard already:
 
    ```
    WINEDLLOVERRIDES="winmm=n,b" %command% --disable-console
    ```
 
-5. Go back to Gaming Mode and start Balatro as usual.
+4. Go back to Gaming Mode and start Balatro as usual.
 
 Start the game once before you install, so that its folders exist.
 
@@ -165,7 +177,7 @@ Click the right stick for the menu, or press F6, or tap the panel.
 | **Mode** | Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
 | **Unlock mode** | Steers a run towards something you still have to unlock. |
 | **Oracle** | Picks the seed of your next run, so that something you want is in one of its first shops. |
-| **The whole picture** | Everything behind the advice on one page, and on the next one your run as a whole: luck or play. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
+| **The whole picture** | Everything behind the advice, your run as a whole, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
 | **House Rules** | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
 | **Explanations** | Why a move is the best one, for your deck and in this situation. |
 | **Quiz** | Now and then it asks you for the reason first and tells you afterwards. |
@@ -176,7 +188,7 @@ Click the right stick for the menu, or press F6, or tap the panel.
 
 ## Updates
 
-Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. It only downloads; nothing about your game is sent. The menu has a switch for it. What is new in each version is in the [changelog](CHANGELOG.md).
+Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. Most updates are about 6 MB; only when the AI has learned something new are they larger. It only downloads; nothing about your game is sent. The menu has a switch for it. What is new in each version is in the [changelog](CHANGELOG.md).
 
 ## Work in progress
 
@@ -194,14 +206,13 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. A lab for "what if": change the position or the move and see how the answer changes, or go back to any point of a run and play on from there.
-2. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
-3. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
-4. More practice for the other decks.
-5. An Oracle that knows everything a run will hold and plans all of it.
-6. A hunt for the highest score the game can count to.
-7. Puzzles for the Coach: positions in which the best move is easy to miss.
-8. The Mac version.
+1. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
+2. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
+3. More practice for the other decks.
+4. An Oracle that knows everything a run will hold and plans all of it.
+5. A hunt for the highest score the game can count to.
+6. Puzzles for the Coach: positions in which the best move is easy to miss.
+7. The Mac version.
 
 ## Good to know
 

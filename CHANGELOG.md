@@ -2,6 +2,13 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.27, 25 December 2026
+
+- **What if.** The Lab has a new last page. Change something about your position and it is thought through again beside the real one, on the same luck: more or less money, a joker gone, Negative or Polychrome, the Flush level, the boss to come, or one more slot, hand, discard, card in hand or card in the shop. You see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.
+- **Back to any decision of your run.** With the whole picture open, LB and RB (Page Up and Page Down) step through the decisions of the run. On the page about your run you can now pick a stroke of luck or an expensive move and press A to go there, hands included. Your own move is marked, and every page of the Lab works there as well. It also works once the run is over.
+- **What a Tarot adds to a hand** is said in the Lab and by the Coach: "Play K 9 4 3 after The Magician on 9 and 4" instead of the same hand twice.
+- **Smaller updates.** From this version on, an update leaves out the AI's networks when you have them already: about 6 MB instead of 31.
+
 ## 0.26, 25 December 2026
 
 - **What things are worth to your run.** The Lab has a third page. With the whole picture open, go left or right to it in any shop.
