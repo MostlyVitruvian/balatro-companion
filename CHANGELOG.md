@@ -2,6 +2,10 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.28.2, 25 December 2026
+
+- **Another possible crash fixed**, when it holds back a Gold card or a Blue Seal in a hand that wins anyway. Nobody has run into it: a new memory check, which every version now has to pass, found it.
+
 ## 0.28.1, 25 December 2026
 
 - **A crash fixed.** With Card Sharp among your jokers, 0.28 could close the game in the shop. Your run was not affected: the game saves it before the shop opens.
