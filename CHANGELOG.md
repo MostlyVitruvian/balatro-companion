@@ -2,6 +2,13 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.24, 25 December 2026
+
+- **Unlock mode no longer loses its way in a pack.** When the next step was to open a pack, the guide said that the unlock had fallen through as soon as the pack was open. Now it stays on course: it names the card to take, marks it, and marks the cards it goes on. If you open another pack first, or take something else, it looks again in the next shop. Tried on the run that showed the fault, taken up from its own save: two Deaths from two packs, five Jacks in one hand, and Hit the Road was unlocked.
+- **It knows at once when you have unlocked something**, and says so. It used to find out a moment later and could call it a failure in between.
+- **An unlocked joker still has to be found.** Once the condition is met, unlock mode looks for the joker itself in the shops to come, so that it gets into your collection.
+- **Tarots in a pack name the right cards.** When the choice of cards was a close one, the panel could mark two cards for a Tarot that takes only one, and show "NaN%" in place of the percentage.
+
 ## 0.23, 25 December 2026
 
 - **Luck or play.** With the whole picture open, left or right turns the page over to your run as a whole. It draws your chance to win from the first decision to the last and says what moved it: how much was luck, and what your own moves cost you. Below that are the biggest strokes of luck and your dearest moves, each with the better one beside it. When the run is over, the left stick opens this page too, and the panel sums it up in a sentence.
