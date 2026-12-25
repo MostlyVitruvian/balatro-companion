@@ -2,6 +2,17 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.22, 25 December 2026
+
+- **The whole picture, one press away.** Press the left stick, or F7, on any piece of advice, and a page opens with everything behind it. This is the first part of the Lab, for players who want the numbers.
+  - **For and against:** what the card does, its edition, its price, the slot it takes and the joker you give up, each in points of win chance. Every bar is an experiment: the same games played again, on the same luck, without that one thing. Together the bars add up to what the whole move is worth.
+  - **The choices side by side:** how often each one wins, how strong it leaves you now and at the next boss, and your money then. Up and down take you from one to the next.
+  - **The bosses to come:** what each asks for, what your average hand scores by then, and how many of them it takes.
+  - **In a hand:** with which hand the blind is won, how often the next draw completes a Flush, and how low a play can turn out.
+  - **How sure it is:** how many games are behind it, whether the runner-up is really worse, and how far luck could still move the numbers.
+- **Tarots from a pack go on the right cards again.** If you opened a pack before the first hand after starting the game, the companion could name the wrong cards for The Sun, Death and the others. The Autopilot got stuck there.
+- **The very first advice of a run on the Checkered Deck is right at once.** The game writes its first save a moment before it recolours the cards, so for a moment the companion was thinking about a deck of four suits.
+
 ## 0.21, 25 December 2026
 
 - **Challenges.** It now knows the rules of all twenty: what you start with, what is banned, and what counts differently. Unlock mode leads you to Rule Bender and Rule Breaker. It says which of the open challenges to try first, and on Autopilot it goes on from one to the next. In the game itself it has won four of the first five, with only a small part of its usual thinking time.
