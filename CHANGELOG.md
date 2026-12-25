@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.25, 25 December 2026
+
+- **Death the right way round.** Death turns the left card into the right one, and it is easy to get that wrong. The two cards now say "Left" and "Right", or "Drag right" while they still lie the wrong way round. If you press anyway, it holds the press and tells you which card would be lost.
+- **Updates with a controller.** The sign for a new version no longer shows buttons you cannot reach. Click the right stick while it is up, and the menu opens with the restart already selected.
+- **Updates arrive at once.** Right after a release GitHub could go on handing out the old answer for five minutes. Switching Updates off and on now finds the new version straight away.
+
 ## 0.24, 25 December 2026
 
 - **Unlock mode no longer loses its way in a pack.** When the next step was to open a pack, the guide said that the unlock had fallen through as soon as the pack was open. Now it stays on course: it names the card to take, marks it, and marks the cards it goes on. If you open another pack first, or take something else, it looks again in the next shop. Tried on the run that showed the fault, taken up from its own save: two Deaths from two packs, five Jacks in one hand, and Hit the Road was unlocked.
