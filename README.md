@@ -15,7 +15,7 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 | | Runs won |
 |---|---|
 | On instinct alone, without looking ahead | 66% (22,382 of 34,000) |
-| Looking ahead, but with less thinking time than it takes in your game | 80% (112 of 140), measured with version 0.19 |
+| Looking ahead, but with less thinking time than it takes in your game | 79% (126 of 160), measured with version 0.19 |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
@@ -151,6 +151,31 @@ Click the right stick for the menu, or press F6, or tap the panel.
 ## Updates
 
 Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. It only downloads; nothing about your game is sent. The menu has a switch for it. What is new in each version is in the [changelog](CHANGELOG.md).
+
+## Work in progress
+
+What it cannot do yet, or not well enough:
+
+- **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. A larger network is in practice at the moment.
+- **The other fourteen decks.** Their player has had far less practice. On instinct it wins 26% of its Gold runs, against 66% on the Checkered Deck.
+- **Challenges.** It does not know their special rules yet, so do not trust its advice there. All twenty are being built in.
+- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette and Illusion. The others are still missing.
+- **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.
+- **Other mods.** It only knows the cards of the game itself. With mods that add cards or change them, its advice does not hold.
+- **Languages.** It only speaks English.
+
+## Roadmap
+
+Roughly in this order, and without dates: each part comes out once it has been tested.
+
+1. Challenges: advice that goes by the rules of each one, and which of them to try first.
+2. Guides to Nest Egg ($400 at once), Rough Gem (thirty Diamonds in your deck) and 100 million chips in one hand.
+3. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
+4. More practice for the other decks.
+5. An Oracle that knows everything a run will hold and plans all of it.
+6. A hunt for the highest score the game can count to.
+7. Puzzles for the Coach: positions in which the best move is easy to miss.
+8. The Mac version.
 
 ## Good to know
 
