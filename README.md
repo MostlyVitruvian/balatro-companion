@@ -40,10 +40,15 @@ For players who want the numbers. Press the left stick (or F7) on any piece of a
 - **The bosses to come.** What each asks for, what your average hand scores by the time you get there, and how many of them it takes.
 - **In a hand.** With which hand the blind is won, how often the next draw completes a Flush, and how low a play can turn out.
 - **How sure it is.** How many games are behind it, whether the runner-up is really worse, and how far luck could still move the numbers.
+- **Luck or play.** Left or right turns the page over to your run as a whole: your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the biggest strokes of luck and your dearest moves, each with the better one beside it. When the run is over, the left stick opens this page too.
+
+![A whole run: the chance to win at every decision, and what moved it](pictures/run.png)
+
+*A Gold Stake run on the Checkered Deck, won by the Autopilot on 25 December.*
 
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 
-This is the first part. Next come a review that tells luck from play, what things are worth to your run right now, and a place to try out "what if" ([roadmap](#roadmap)).
+There is more to come: what things are worth to your run right now, and a place to try out "what if" ([roadmap](#roadmap)).
 
 ## A coach that makes you better
 
@@ -156,7 +161,7 @@ Click the right stick for the menu, or press F6, or tap the panel.
 | **Mode** | Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
 | **Unlock mode** | Steers a run towards something you still have to unlock. |
 | **Oracle** | Picks the seed of your next run, so that something you want is in one of its first shops. |
-| **The whole picture** | Everything behind the advice, on one page. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
+| **The whole picture** | Everything behind the advice on one page, and on the next one your run as a whole: luck or play. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
 | **House Rules** | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
 | **Explanations** | Why a move is the best one, for your deck and in this situation. |
 | **Quiz** | Now and then it asks you for the reason first and tells you afterwards. |
@@ -173,7 +178,7 @@ Whenever Balatro starts, the companion looks here for a newer version, fetches i
 
 What it cannot do yet, or not well enough:
 
-- **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. A larger network is in practice at the moment.
+- **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. On 25 December 52 single things were checked, each in thousands of runs with and without it. It judges money, levels and most jokers well, but takes Glass Cards, seals and a bigger hand for less than they are worth. It is practising with those now.
 - **The other fourteen decks.** Their player has had far less practice. On instinct it wins 26% of its Gold runs, against 66% on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
 - **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem and the challenges. Still missing are Stuntman (100 million chips in one hand) and the Gold Stickers.
@@ -185,17 +190,16 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. A review after every run that tells luck from play: how much each deal and each of your own moves changed your chance to win.
-2. What things are worth to your run at this moment: a dollar, a joker slot, a level, a discard. And your outs: which cards would help most, how likely they are to come, and when to stop rerolling.
-3. A lab for "what if": change the position or the move and see how the answer changes, or go back to any point of a run and play on from there.
-4. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
-5. A guide to 100 million chips in one hand.
-6. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
-7. More practice for the other decks.
-8. An Oracle that knows everything a run will hold and plans all of it.
-9. A hunt for the highest score the game can count to.
-10. Puzzles for the Coach: positions in which the best move is easy to miss.
-11. The Mac version.
+1. What things are worth to your run at this moment: a dollar, a joker slot, a level, a discard. And your outs: which cards would help most, how likely they are to come, and when to stop rerolling.
+2. A lab for "what if": change the position or the move and see how the answer changes, or go back to any point of a run and play on from there.
+3. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
+4. A guide to 100 million chips in one hand.
+5. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
+6. More practice for the other decks.
+7. An Oracle that knows everything a run will hold and plans all of it.
+8. A hunt for the highest score the game can count to.
+9. Puzzles for the Coach: positions in which the best move is easy to miss.
+10. The Mac version.
 
 ## Good to know
 

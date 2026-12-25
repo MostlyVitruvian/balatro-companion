@@ -2,6 +2,13 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.23, 25 December 2026
+
+- **Luck or play.** With the whole picture open, left or right turns the page over to your run as a whole. It draws your chance to win from the first decision to the last and says what moved it: how much was luck, and what your own moves cost you. Below that are the biggest strokes of luck and your dearest moves, each with the better one beside it. When the run is over, the left stick opens this page too, and the panel sums it up in a sentence.
+  - It goes by what could be known at the time, never by how things turned out. A good move that ends badly costs you nothing.
+  - It counts in every mode. After a few runs it also shows what your moves cost you in the runs before.
+- **The Coach calls the blinds by their names.** It used to say things like "Skipping the undefined".
+
 ## 0.22, 25 December 2026
 
 - **The whole picture, one press away.** Press the left stick, or F7, on any piece of advice, and a page opens with everything behind it. This is the first part of the Lab, for players who want the numbers.
