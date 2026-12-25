@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.18, 25 December 2026
+
+- **Cards that lie face down stay unknown.** The Fish, The House, The Mark and The Wheel deal cards face down, and until now the AI knew what they were, because the game's save says so. Now it deals them anew in every game it plays ahead, from all the cards you have not seen, and picks the move that does best on average. What you could work out yourself still counts: in a hand sorted by rank, a face-down card on the far left is a high one, and The Mark only hides Jacks, Queens and Kings. Its sentences say what it goes by.
+- **What that means for the numbers here.** Every percentage so far comes from simulated runs in which the AI saw those cards. Not seeing them costs 5.5 points on instinct: 62.2% instead of 67.7%, over the same 4,000 Gold runs. From now on everything is measured without that help, and playing those four bosses better is the next thing on the list.
+- Playing or skipping a blind is explained by the case in hand: what this tag would do for you with the joker slots and the money you have, and what the shop after the blind is good for.
+- Explanations stay on while you go for an unlock, and they say when a move that looks better is passed over for it. A blind may now be skipped when the unlock is still there afterwards.
+- An unlock you have just bought is no longer said to have fallen through, and the way to one knows what its rerolls cost and which card you have to keep for it.
+- It buys, sells and rerolls less for its own sake. Moves used to get a bonus for the choices that come after them. 23 full runs showed that this bonus was not earned.
+- When a hand is played only to feed a joker, it says so.
+
 ## 0.17, 24 December 2026
 
 - **It prepares for the last boss as carefully as for the others again.** Since 0.14 it had counted the danger of ante 8 for less, because its earlier runs hardly ever ended there: of 120 that reached the last boss, 2 were lost. But perhaps they hardly ever ended there because it had prepared for it. Of the first 8 runs with the lighter view and full thinking time, 2 were lost at the last boss. That is too few to be sure, so all dangers count alike again while three computers play the same runs both ways.

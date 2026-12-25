@@ -14,12 +14,14 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 68% (8,197 of 12,000) |
-| Looking ahead, but with less thinking time than it takes in your game | 84% (118 of 140) |
+| On instinct alone, without looking ahead | 62% (2,488 of 4,000) |
+| Looking ahead, but with less thinking time than it takes in your game | 84% (118 of 140), measured while it could still see face-down cards. It is being measured again |
+
+Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and the numbers are measured that way.
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there.
 
-**What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck or what is in a pack before you open it. Three things are different, and each of them is up to you:
+**What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Three things are different, and each of them is up to you:
 
 - Unlock mode reads the seed of your run to find what you still need.
 - Oracle picks the seed of your next run.
@@ -58,7 +60,7 @@ Point at another card, and it tells you why that one is not better. After it has
   <img alt="Gold Stake runs won, from the first minutes of practice to the current version. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/time-light.svg">
 </picture>
 
-It started on the evening of 21 December without having played a single run. Each dot is a version of it. The first ones are as measured at the time; from Tuesday morning on, every version was played again later under the same conditions, so they can be compared.
+It started on the evening of 21 December without having played a single run. Each dot is a version of it. The first ones are as measured at the time; from Tuesday morning on, every version was played again later under the same conditions, so they can be compared. All of these were measured while it could still see face-down cards, which was worth 5 to 6 points.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-dark.svg">
