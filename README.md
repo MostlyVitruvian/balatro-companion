@@ -1,6 +1,6 @@
 # Balatro Companion
 
-**An AI that taught itself to play Balatro, sitting inside the game with you.** It has learnt from more than 55 million decisions in over four million simulated Gold Stake runs. While you play, it frames the best cards, highlights the button to press and says why in a small panel. You choose how much it does: advice, coaching, or playing by itself. ([Yes, it is cheating](#is-it-cheating), if you want it to be.)
+**An AI that taught itself to play Balatro, sitting inside the game with you.** It has learnt from more than 60 million decisions in over five million simulated Gold Stake runs. While you play, it frames the best cards, highlights the button to press and says why in a small panel. You choose how much it does: advice, coaching, or playing by itself. ([Yes, it is cheating](#is-it-cheating), if you want it to be.)
 
 It runs entirely on your own machine, never changes a file of the game, and works on a Steam Deck and a Windows PC. What each version brought is in the [changelog](CHANGELOG.md).
 
@@ -14,8 +14,8 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 64% (12,536 of 19,500) |
-| Looking ahead, but with less thinking time than it takes in your game | 78% (80 of 102) |
+| On instinct alone, without looking ahead | 66% (22,382 of 34,000) |
+| Looking ahead, but with less thinking time than it takes in your game | 80% (112 of 140), measured with version 0.19 |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
@@ -76,7 +76,7 @@ Gold Stake runs won on instinct:
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
-| Checkered | 56% | 65% | 6,000 |
+| Checkered | 56% | 66% | 34,000 |
 | Blue | 23% | 37% | 1,500 |
 | Yellow | 23% | 36% | 1,500 |
 | Zodiac | 19% | 33% | 1,500 |

@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.20, 25 December 2026
+
+- **A stronger player.** Practice had stopped making it better, because every lesson ended one blind after the choice, and much of what a choice is worth only shows later. Now every option is followed three blinds ahead. That got it going again: on instinct it wins 65.8% of Gold runs, up from 64.3%, with both versions playing the same 34,000 runs.
+- The night shift in the game now practises the same way.
+- The other fourteen decks have a learnt judgement of their own for The Fish, The House, The Mark and The Wheel. Until now only the Checkered Deck had one.
+
 ## 0.19, 25 December 2026
 
 - **It has practised the four bosses that deal cards face down.** A small network of its own now judges the hands there. It learnt from about 170,000 practice blinds at The Fish, The House, The Mark and The Wheel, without knowing the hidden cards. On instinct it now loses 6.8% of those blinds instead of 9.4%, and that lifts the Gold runs it wins from 62% to 64%.
