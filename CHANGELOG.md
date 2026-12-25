@@ -2,6 +2,22 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.28, 25 December 2026
+
+- **A Lab you understand at once.** It opens on a new page, "At a glance", which answers three questions: what to do, what makes the difference, and whether you are strong enough. Everything on it counts in one unit, runs won out of 100, with a bar for each choice and for each boss to come. The page with the exact figures is still there, one press to the right, and its headings are in plain words now.
+- **How much a decision matters.** Every decision has one of four sizes: run-defining, big, counts a little, hardly matters. It goes by how many of 100 runs the next best choice would lose. The panel tells you about the two biggest kinds only, so you know when to slow down. The Coach says so too, without giving away the move.
+- **The decisions that mattered most.** The page about your run lists them, hands included, with what was done there. Press A to go back to one.
+- **A new menu.** Four tiles, Play, Lab, Unlocks and Settings, with what matters right now above them. It used to be a list of a dozen rows and more.
+- **A sure win is no excuse.** When you win whatever you do, the win chance can't tell the moves apart, and the advice could be sloppy: three useless cards thrown away instead of five, a Planet card for $3 left behind, once even good Spades discarded against The Head. Now it goes on to what a good player would look at: the stronger hand, what grows your jokers, what is left over afterwards.
+- **What pays stays in your hand.** When a hand wins anyway, Gold cards and Blue Seals are held back if another card does the job, and The Devil goes on a card you keep.
+- **Joker order for this very hand.** Card Sharp does nothing until you've played that hand once in the round, and Acrobat only works on the last one. With Brainstorm or Blueprint that changes the best order, so the mod now checks it for the hand you're about to play.
+- **Two Planet cards in one go.** Once you've used the first, the advice for the second stands, words and all, instead of being worked out again in front of you.
+- **Why not the higher card?** When it leaves a higher card of the same suit in your hand, it names the reason: Fibonacci pays for a 2 or a 5, for example, and not for a 6 or a 9.
+- **Play or skip: the verdict first.** It says which of the two wins more and by how much, then what playing brings, then what you give up.
+- **Partners by name.** A joker that only helps through another one says so: Smeared Joker, for example, when Greedy Joker is there to use it.
+- **The win screen** no longer hides the companion: you can look at how the run went while it's still up.
+- **Why hold one more card?** Paint Brush, Palette, Juggler, Troubadour and Turtle Bean are explained from your own deck. With 26 Spades and 26 Hearts, eight cards hold a Flush right away 70 times in 100. Nine always do.
+
 ## 0.27, 25 December 2026
 
 - **What if.** The Lab has a new last page. Change something about your position and it is thought through again beside the real one, on the same luck: more or less money, a joker gone, Negative or Polychrome, the Flush level, the boss to come, or one more slot, hand, discard, card in hand or card in the shop. You see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.

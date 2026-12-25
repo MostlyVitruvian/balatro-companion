@@ -31,18 +31,30 @@ The other fourteen decks have a player of their own with far less practice, so e
 
 ## The Lab
 
-For players who want the numbers. Press the left stick (or F7) on any piece of advice, and what is behind it opens on one page:
+Press the left stick (or F7) on any piece of advice, and you see what is behind it:
 
-![The whole reasoning behind one move](pictures/lab.png)
+![A decision at a glance: the choices, what makes the difference, and the bosses to come](pictures/lab.png)
 
-- **For and against.** What each thing about a move is worth, in points of win chance: what the card does, its edition, its price, the slot it takes, the joker you give up. Every bar is an experiment: the same games are played again, on the same luck, without that one thing. Together the bars add up to what the whole move is worth.
-- **The choices side by side.** How often each one wins, how strong it leaves you now and at the next boss, and what money you have by then. Up and down take you from one to the next.
+The first page is for everybody. Everything on it counts in one unit, runs won out of 100:
+
+- **Your choices.** How often each one goes on to win. Up and down take you from one to the next, and each says why it is better or worse.
+- **What makes the difference.** Every figure is an experiment: the same games are played again, on the same luck, without that one thing.
+- **Are you strong enough?** How often you beat each boss to come, and how many of your hands it takes.
+- **How much it matters.** Run-defining, big, a little, or hardly at all: by how many of 100 runs the next best choice would lose. While you play, the panel marks the two biggest kinds, so you know when to slow down.
+
+For players who want the numbers, there is a page for that, one press to the right:
+
+![The same decision in numbers, with margins of error](pictures/numbers.png)
+
+- **What it brings and what it costs**, with the margin of error on every bar. Together the bars add up to what the whole move is worth.
 - **The bosses to come.** What each asks for, what your average hand scores by the time you get there, and how many of them it takes.
 - **In a hand.** With which hand the blind is won, how often the next draw completes a Flush, and how low a play can turn out.
 - **How sure it is.** How many games are behind it, whether the runner-up is really worse, and how far luck could still move the numbers.
-- **Luck or play.** Left or right turns the page over to your run as a whole: your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the biggest strokes of luck and your dearest moves, each with the better one beside it. When the run is over, the left stick opens this page too.
 
-- **What things are worth.** One page further, in any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
+The other pages:
+
+- **Your run: luck or play.** Your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the decisions that mattered most, the biggest strokes of luck and your dearest moves. When the run is over, the left stick opens this page too.
+- **What is it worth?** In any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
 
 ![What things are worth to one run, played out on the same luck](pictures/worth.png)
 
@@ -54,15 +66,15 @@ What these numbers rest on: they are worked out for the position in front of you
 
 ### What if
 
-The last page changes your position and thinks it through again beside the real one. Five dollars more, a joker gone or made Negative, one Flush level more, another boss at the end of the ante, one more discard: you see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.
+This page changes your position and thinks it through again beside the real one. Five dollars more, a joker gone or made Negative, one Flush level more, another boss at the end of the ante, one more discard: you see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.
 
-![What if the boss were The Club instead of The Tooth](pictures/whatif.png)
+![What if there were $5 more: the same moves, now and then](pictures/whatif.png)
 
-*On the Checkered Deck The Club has no Clubs to debuff. Here that is worth 19 points.*
+*Five dollars more in the third ante: worth 7.6 more wins in 100 runs here, and the best move stays the same.*
 
 ### Back to any decision
 
-Go through your run the way chess players go through a game. LB and RB (Page Up and Page Down) step back and forth from one decision to the next. Or open the page about your run and go straight to a stroke of luck or to a move that cost you something, a hand included. You are back in that shop, pack or blind as it was then. Your own move is marked, and all the other pages work there too.
+Go through your run the way chess players go through a game. LB and RB (Page Up and Page Down) step back and forth from one decision to the next. Or open the page about your run and go straight to a decision that mattered, to a stroke of luck or to a move that cost you something, a hand included. You are back in that shop, pack or blind as it was then. Your own move is marked, and all the other pages work there too.
 
 ![An earlier decision, with the move that was made and what it cost](pictures/back.png)
 
@@ -170,25 +182,28 @@ Start the game once before you install, so that its folders exist.
 
 ## In the game
 
-Click the right stick for the menu, or press F6, or tap the panel.
+Click the right stick for the menu, or press F6, or tap the panel. Four tiles, and above them whatever matters right now, such as an unlock within reach:
+
+![The menu: Play, Lab, Unlocks and Settings](pictures/menu.png)
 
 | | |
 |---|---|
-| **Mode** | Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
-| **Unlock mode** | Steers a run towards something you still have to unlock. |
-| **Oracle** | Picks the seed of your next run, so that something you want is in one of its first shops. |
-| **The whole picture** | Everything behind the advice, your run as a whole, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
-| **House Rules** | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
-| **Explanations** | Why a move is the best one, for your deck and in this situation. |
-| **Quiz** | Now and then it asks you for the reason first and tells you afterwards. |
-| **Safeguard** | When a press is clearly worse than the best move, it is held once and you are told why. Press again and it goes through. |
-| **Still to unlock** | What is left of your achievements and collection. |
-| **Night shift** | For when you are away: it plays Gold Stake runs by itself and learns from them. Off until you switch it on. |
-| **Updates** | New versions arrive by themselves. See below. |
+| **Play** | How it helps you. Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
+| House Rules | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
+| Oracle | Picks the seed of your next run, so that something you want is in one of its first shops. |
+| **Lab** | Everything behind the advice, your run as a whole, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
+| **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. |
+| **Settings** | |
+| Explanations | Why a move is the best one, for your deck and in this situation. |
+| Safeguard | When a press is clearly worse than the best move, it is held once and you are told why. Press again and it goes through. |
+| Quiz | Now and then it asks you for the reason first and tells you afterwards. |
+| Head start | While you decide, it already works on what comes next. It only saves you waiting. |
+| Night shift | For when you are away: it plays Gold Stake runs by itself and learns from them. Off until you switch it on. |
+| Updates | New versions arrive by themselves. See below. |
 
 ## Updates
 
-Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. Most updates are about 6 MB; only when the AI has learned something new are they larger. It only downloads; nothing about your game is sent. The menu has a switch for it. What is new in each version is in the [changelog](CHANGELOG.md).
+Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. Most updates are about 6 MB; only when the AI has learned something new are they larger. It only downloads; nothing about your game is sent. The menu has a switch for it, under Settings. What is new in each version is in the [changelog](CHANGELOG.md).
 
 ## Work in progress
 
@@ -206,13 +221,14 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
-2. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
-3. More practice for the other decks.
-4. An Oracle that knows everything a run will hold and plans all of it.
-5. A hunt for the highest score the game can count to.
-6. Puzzles for the Coach: positions in which the best move is easy to miss.
-7. The Mac version.
+1. Better answers. It will say why the plan changes when it asks for something you have not done all run, and in the Lab you will pick a question, such as "why not this one?" or "what should I look for next?", and get an answer it has measured. Later, as an extra you can install, you may ask in your own words.
+2. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
+3. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
+4. More practice for the other decks.
+5. An Oracle that knows everything a run will hold and plans all of it.
+6. A hunt for the highest score the game can count to.
+7. Puzzles for the Coach: positions in which the best move is easy to miss.
+8. The Mac version.
 
 ## Good to know
 
