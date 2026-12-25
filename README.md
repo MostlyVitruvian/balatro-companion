@@ -21,7 +21,7 @@ Four bosses deal cards face down. Up to version 0.17 the AI knew what those card
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there.
 
-**What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Three things are different, and each of them is up to you:
+**What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Every version is tested for that: on thousands of saved positions everything hidden is swapped for something else, and the advice has to stay the same to the last digit. Three things are different, and each of them is up to you:
 
 - Unlock mode reads the seed of your run to find what you still need.
 - Oracle picks the seed of your next run.
@@ -158,8 +158,8 @@ What it cannot do yet, or not well enough:
 
 - **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. A larger network is in practice at the moment.
 - **The other fourteen decks.** Their player has had far less practice. On instinct it wins 26% of its Gold runs, against 66% on the Checkered Deck.
-- **Challenges.** It does not know their special rules yet, so do not trust its advice there. All twenty are being built in.
-- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette and Illusion. The others are still missing.
+- **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
+- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem and the challenges. Still missing are Stuntman (100 million chips in one hand) and the Gold Stickers.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.
 - **Other mods.** It only knows the cards of the game itself. With mods that add cards or change them, its advice does not hold.
 - **Languages.** It only speaks English.
@@ -168,14 +168,18 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. Challenges: advice that goes by the rules of each one, and which of them to try first.
-2. Guides to Nest Egg ($400 at once), Rough Gem (thirty Diamonds in your deck) and 100 million chips in one hand.
-3. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
-4. More practice for the other decks.
-5. An Oracle that knows everything a run will hold and plans all of it.
-6. A hunt for the highest score the game can count to.
-7. Puzzles for the Coach: positions in which the best move is easy to miss.
-8. The Mac version.
+1. The whole reasoning behind a move, one press away: what counts for it and against it and by how much, the choices side by side, and how sure it is.
+2. A review after every run that tells luck from play: how much each deal and each of your own moves changed your chance to win.
+3. What things are worth to your run at this moment: a dollar, a joker slot, a level, a discard. And your outs: which cards would help most, how likely they are to come, and when to stop rerolling.
+4. A lab for "what if": change the position or the move and see how the answer changes, or go back to any point of a run and play on from there.
+5. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
+6. A guide to 100 million chips in one hand.
+7. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
+8. More practice for the other decks.
+9. An Oracle that knows everything a run will hold and plans all of it.
+10. A hunt for the highest score the game can count to.
+11. Puzzles for the Coach: positions in which the best move is easy to miss.
+12. The Mac version.
 
 ## Good to know
 

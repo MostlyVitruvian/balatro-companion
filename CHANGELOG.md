@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.21, 25 December 2026
+
+- **Challenges.** It now knows the rules of all twenty: what you start with, what is banned, and what counts differently. Unlock mode leads you to Rule Bender and Rule Breaker. It says which of the open challenges to try first, and on Autopilot it goes on from one to the next. In the game itself it has won four of the first five, with only a small part of its usual thinking time.
+- **A guide to Nest Egg**, $400 at once. The quickest way is the Anaglyph Deck, where every boss gives you a Double Tag. They all copy the next tag you take, so it saves them up and picks the moment. In the game itself it went from $56 to $483 that way. On the road there, money you hold counts for something, but not so much that the run is lost for it.
+- **A guide to Rough Gem**, thirty Diamonds in your deck at once. It counts how many of the cards you own are Diamonds, collects more from Standard Packs and with The Star, does not use Tarots that would cost you some, and still plays to survive long enough. The Magic Deck on White Stake is the quickest. In the game itself it got there on the first try and came two short on the second. A run that is won and only a few Diamonds short now goes on into endless.
+- **Better explanations.** They stay with the card you point at in an open pack. When two moves can come in either order, they say so. They name the joker that Blueprint or Brainstorm copies, say what Eternal, Rental and Perishable mean for that joker, and tell you when it is only the edition that makes it worth buying. Where one move is only slightly better, they say what the difference is. When you should leave the shop, they say why the card that looks good is not worth it.
+- It no longer tells you to sell a joker for money you do not need.
+- **Nothing hidden gets through, and now there is proof.** Before every version, a test swaps everything you cannot see for something else: the order of the deck, the cards that lie face down, the seed. The advice has to stay the same to the last digit, on more than 2,000 saved positions. The first time it ran it found two things. Which card really lay face down could still nudge the luck in the simulated games, though not on average. And when one of two alike cards had been played, it was not always sure whether that was the plain one or the Lucky one. Both are put right.
+- Crimson Heart: a joker it has switched off no longer changes your cards before they score. Baseball Card counts Uncommon jokers that are switched off, as the game does.
+
 ## 0.20, 25 December 2026
 
 - **A stronger player.** Practice had stopped making it better, because every lesson ended one blind after the choice, and much of what a choice is worth only shows later. Now every option is followed three blinds ahead. That got it going again: on instinct it wins 65.8% of Gold runs, up from 64.3%, with both versions playing the same 34,000 runs.
