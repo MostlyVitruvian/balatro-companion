@@ -2,6 +2,10 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.28.1, 25 December 2026
+
+- **A crash fixed.** With Card Sharp among your jokers, 0.28 could close the game in the shop. Your run was not affected: the game saves it before the shop opens.
+
 ## 0.28, 25 December 2026
 
 - **A Lab you understand at once.** It opens on a new page, "At a glance", which answers three questions: what to do, what makes the difference, and whether you are strong enough. Everything on it counts in one unit, runs won out of 100, with a bar for each choice and for each boss to come. The page with the exact figures is still there, one press to the right, and its headings are in plain words now.
