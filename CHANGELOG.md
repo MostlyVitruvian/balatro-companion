@@ -2,6 +2,15 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.19, 25 December 2026
+
+- **It has practised the four bosses that deal cards face down.** A small network of its own now judges the hands there. It learnt from about 170,000 practice blinds at The Fish, The House, The Mark and The Wheel, without knowing the hidden cards. On instinct it now loses 6.8% of those blinds instead of 9.4%, and that lifts the Gold runs it wins from 62% to 64%.
+- **Luck decides less.** When two moves are about as good as each other, a few hundred simulated games can still make one of them look better. It used to fall for that about one time in five. Now it goes by the first look of the network unless the games really tell the two apart. Measured on 2,753 decisions from full runs, each judged again on fresh games.
+- **Amber Acorn.** It shuffles your jokers and turns them face down, but the scores shown went by their real order. Now they go by what you can know: before your first hand that is nothing. Your first hand shows which joker is which, and then it tells you how to drag them back.
+- When a hand would win at once and you have a joker that grows with every hand, such as Supernova, it now also weighs playing a weaker Flush first. Mostly the dollar for an unused hand is worth more.
+- The other fourteen decks have practised too. On instinct their player wins 25.0% of Gold runs, up from 22.8%, measured on 1,200 runs with each deck.
+- The night shift no longer sees face-down cards when it practises. What it learnt on your computer before starts again, because the two cannot be compared.
+
 ## 0.18, 25 December 2026
 
 - **Cards that lie face down stay unknown.** The Fish, The House, The Mark and The Wheel deal cards face down, and until now the AI knew what they were, because the game's save says so. Now it deals them anew in every game it plays ahead, from all the cards you have not seen, and picks the move that does best on average. What you could work out yourself still counts: in a hand sorted by rank, a face-down card on the far left is a high one, and The Mark only hides Jacks, Queens and Kings. Its sentences say what it goes by.

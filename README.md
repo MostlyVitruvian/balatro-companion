@@ -14,10 +14,10 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 62% (2,488 of 4,000) |
+| On instinct alone, without looking ahead | 64% (8,626 of 13,500) |
 | Looking ahead, but with less thinking time than it takes in your game | 84% (118 of 140), measured while it could still see face-down cards. It is being measured again |
 
-Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and the numbers are measured that way.
+Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and the numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there.
 
