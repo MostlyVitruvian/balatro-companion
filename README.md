@@ -14,10 +14,10 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 64% (8,626 of 13,500) |
-| Looking ahead, but with less thinking time than it takes in your game | 84% (118 of 140), measured while it could still see face-down cards. It is being measured again |
+| On instinct alone, without looking ahead | 64% (12,536 of 19,500) |
+| Looking ahead, but with less thinking time than it takes in your game | 78% (80 of 102) |
 
-Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and the numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
+Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there.
 
@@ -60,7 +60,7 @@ Point at another card, and it tells you why that one is not better. After it has
   <img alt="Gold Stake runs won, from the first minutes of practice to the current version. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/time-light.svg">
 </picture>
 
-It started on the evening of 21 December without having played a single run. Each dot is a version of it. The first ones are as measured at the time; from Tuesday morning on, every version was played again later under the same conditions, so they can be compared. All of these were measured while it could still see face-down cards, which was worth 5 to 6 points.
+It started on the evening of 21 December without having played a single run. Each dot is a version of it. On instinct, the first ones are as measured at the time. From Tuesday morning on, every version was played again on 25 December under the same conditions, without seeing face-down cards, so they can be compared.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-dark.svg">
@@ -76,21 +76,21 @@ Gold Stake runs won on instinct:
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
-| Checkered | 62% | 68% | 6,000 |
-| Blue | 24% | 35% | 1,500 |
-| Zodiac | 20% | 34% | 1,500 |
-| Yellow | 25% | 34% | 1,500 |
-| Anaglyph | 21% | 33% | 1,500 |
-| Magic | 18% | 29% | 1,500 |
-| Red | 20% | 29% | 1,500 |
-| Ghost | 13% | 27% | 1,500 |
-| Nebula | 15% | 21% | 1,500 |
-| Painted | 14% | 21% | 1,500 |
-| Abandoned | 12% | 21% | 1,500 |
-| Erratic | 15% | 21% | 1,500 |
-| Green | 10% | 20% | 1,500 |
-| Plasma | 7% | 13% | 1,500 |
-| Black | 6% | 12% | 1,500 |
+| Checkered | 56% | 65% | 6,000 |
+| Blue | 23% | 37% | 1,500 |
+| Yellow | 23% | 36% | 1,500 |
+| Zodiac | 19% | 33% | 1,500 |
+| Anaglyph | 18% | 33% | 1,500 |
+| Magic | 16% | 30% | 1,500 |
+| Red | 18% | 30% | 1,500 |
+| Ghost | 12% | 26% | 1,500 |
+| Painted | 12% | 25% | 1,500 |
+| Nebula | 13% | 24% | 1,500 |
+| Erratic | 14% | 23% | 1,500 |
+| Green | 10% | 22% | 1,500 |
+| Abandoned | 10% | 22% | 1,500 |
+| Plasma | 6% | 14% | 1,500 |
+| Black | 6% | 13% | 1,500 |
 
 Every version and every deck: [history.csv](stats/history.csv)
 

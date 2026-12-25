@@ -1,7 +1,8 @@
 when,version,kind,deck,won,runs,note
-2026-12-22 07:58,,ahead,Checkered,103,194,measured at the time
-2026-12-23 10:30,,ahead,Checkered,44,57,measured at the time
-2026-12-24 06:35,,ahead,Checkered,118,140,measured at the time
+2026-12-22 07:58,,ahead,Checkered,103,194,"measured at the time, could still see face-down cards"
+2026-12-23 10:30,,ahead,Checkered,44,57,"measured at the time, could still see face-down cards"
+2026-12-24 06:35,,ahead,Checkered,118,140,"measured at the time, could still see face-down cards"
+2026-12-25 06:54,,ahead,Checkered,80,102,"measured at the time, without seeing face-down cards"
 2026-12-21 22:13,,instinct,Checkered,0,12890,measured at the time
 2026-12-21 22:28,,instinct,Checkered,253,2461,measured at the time
 2026-12-21 23:02,,instinct,Checkered,1371,7837,measured at the time
@@ -9,118 +10,104 @@ when,version,kind,deck,won,runs,note
 2026-12-22 03:19,,instinct,Checkered,3936,12000,measured at the time
 2026-12-22 04:46,,instinct,Checkered,4248,12000,measured at the time
 2026-12-22 06:18,,instinct,Checkered,4896,12000,measured at the time
-2026-12-22 07:26,,instinct,Checkered,2981,6000,replayed on 24 December
-2026-12-22 18:01,,instinct,Checkered,3486,6000,replayed on 24 December
-2026-12-22 22:43,,instinct,Checkered,3503,6000,replayed on 24 December
-2026-12-23 01:27,,instinct,Checkered,3559,6000,replayed on 24 December
-2026-12-23 02:23,,instinct,Checkered,3666,6000,replayed on 24 December
-2026-12-23 03:24,,instinct,Checkered,3709,6000,replayed on 24 December
-2026-12-23 04:26,,instinct,Abandoned,186,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Anaglyph,314,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Black,87,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Blue,362,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Checkered,3714,6000,replayed on 24 December
-2026-12-23 04:26,,instinct,Erratic,227,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Ghost,193,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Green,147,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Magic,266,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Nebula,227,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Painted,207,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Plasma,111,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Red,299,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Yellow,375,1500,replayed on 24 December
-2026-12-23 04:26,,instinct,Zodiac,307,1500,replayed on 24 December
-2026-12-23 04:55,,instinct,Abandoned,173,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Anaglyph,224,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Black,86,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Blue,275,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Erratic,198,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Ghost,155,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Green,135,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Magic,220,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Nebula,178,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Painted,152,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Plasma,79,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Red,231,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Yellow,281,1000,replayed on 24 December
-2026-12-23 04:55,,instinct,Zodiac,249,1000,replayed on 24 December
-2026-12-23 05:24,,instinct,Checkered,3740,6000,replayed on 24 December
-2026-12-23 05:57,,instinct,Abandoned,183,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Anaglyph,265,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Black,102,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Blue,324,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Erratic,186,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Ghost,222,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Green,178,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Magic,233,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Nebula,180,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Painted,153,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Plasma,105,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Red,236,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Yellow,300,1000,replayed on 24 December
-2026-12-23 05:57,,instinct,Zodiac,308,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Abandoned,183,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Anaglyph,280,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Black,130,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Blue,320,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Checkered,3757,6000,replayed on 24 December
-2026-12-23 06:42,,instinct,Erratic,201,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Ghost,236,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Green,173,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Magic,230,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Nebula,198,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Painted,174,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Plasma,115,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Red,223,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Yellow,297,1000,replayed on 24 December
-2026-12-23 06:42,,instinct,Zodiac,297,1000,replayed on 24 December
-2026-12-23 07:15,,instinct,Checkered,3748,6000,replayed on 24 December
-2026-12-23 07:47,,instinct,Abandoned,195,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Anaglyph,278,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Black,114,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Blue,298,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Erratic,204,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Ghost,245,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Green,175,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Magic,262,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Nebula,208,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Painted,191,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Plasma,110,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Red,244,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Yellow,304,1000,replayed on 24 December
-2026-12-23 07:47,,instinct,Zodiac,301,1000,replayed on 24 December
-2026-12-23 11:04,,instinct,Checkered,3872,6000,replayed on 24 December
-2026-12-23 15:35,,instinct,Checkered,3863,6000,replayed on 24 December
-2026-12-23 16:25,,instinct,Checkered,3955,6000,replayed on 24 December
-2026-12-23 16:46,0.7 to 0.12,instinct,Checkered,3940,6000,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Abandoned,318,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Anaglyph,489,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Black,182,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Blue,530,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Checkered,4034,6000,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Erratic,313,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Ghost,398,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Green,299,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Magic,440,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Nebula,319,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Painted,319,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Plasma,202,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Red,439,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Yellow,505,1500,replayed on 24 December
-2026-12-24 00:16,0.13,instinct,Zodiac,506,1500,replayed on 24 December
-2026-12-24 07:26,0.14,instinct,Abandoned,318,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Anaglyph,489,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Black,182,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Blue,530,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Checkered,4046,6000,replayed on 24 December
-2026-12-24 07:26,0.14,instinct,Erratic,313,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Ghost,398,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Green,299,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Magic,440,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Nebula,319,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Painted,319,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Plasma,202,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Red,439,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Yellow,505,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 07:26,0.14,instinct,Zodiac,506,1500,replayed on 24 December (same player as 0.13)
-2026-12-24 14:45,0.15,instinct,Checkered,4068,6000,replayed on 24 December
+2026-12-22 07:26,,instinct,Checkered,2677,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-22 18:01,,instinct,Checkered,3084,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-22 22:43,,instinct,Checkered,3100,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 01:27,,instinct,Checkered,3231,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 02:23,,instinct,Checkered,3362,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 03:24,,instinct,Checkered,3388,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Abandoned,148,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Anaglyph,270,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Black,85,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Blue,341,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Checkered,3380,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Erratic,209,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Ghost,173,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Green,152,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Magic,235,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Nebula,194,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Painted,181,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Plasma,94,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Red,272,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Yellow,344,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:26,,instinct,Zodiac,283,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Abandoned,143,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Anaglyph,200,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Black,89,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Blue,237,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Erratic,169,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Ghost,153,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Green,138,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Magic,202,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Nebula,158,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Painted,128,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Plasma,71,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Red,204,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Yellow,263,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 04:55,,instinct,Zodiac,235,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:24,,instinct,Checkered,3433,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Abandoned,179,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Anaglyph,253,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Black,92,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Blue,282,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Erratic,171,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Ghost,213,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Green,145,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Magic,209,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Nebula,174,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Painted,151,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Plasma,90,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Red,213,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Yellow,268,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 05:57,,instinct,Zodiac,300,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Abandoned,158,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Anaglyph,272,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Black,104,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Blue,280,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Checkered,3388,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Erratic,176,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Ghost,188,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Green,134,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Magic,233,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Nebula,183,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Painted,167,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Plasma,113,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Red,225,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Yellow,268,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 06:42,,instinct,Zodiac,269,1000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 07:15,,instinct,Checkered,3401,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 11:04,,instinct,Checkered,3583,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 15:35,,instinct,Checkered,3608,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 16:25,,instinct,Checkered,3610,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-23 16:46,0.7 to 0.12,instinct,Checkered,3572,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Abandoned,287,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Anaglyph,451,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Black,165,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Blue,481,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Checkered,3732,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Erratic,305,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Ghost,358,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Green,283,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Magic,404,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Nebula,299,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Painted,275,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Plasma,193,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Red,381,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Yellow,472,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 00:16,0.13,instinct,Zodiac,460,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-24 14:45,0.15,instinct,Checkered,3743,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Abandoned,329,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Anaglyph,492,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Black,197,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Blue,562,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Checkered,3910,6000,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Erratic,349,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Ghost,392,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Green,335,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Magic,455,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Nebula,354,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Painted,373,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Plasma,207,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Red,448,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Yellow,537,1500,"played again on 25 December, without seeing face-down cards"
+2026-12-25 03:18,0.19,instinct,Zodiac,501,1500,"played again on 25 December, without seeing face-down cards"
