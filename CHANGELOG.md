@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.30, 26 December 2026
+
+- **The Lab works in safe runs.** When you win whatever you do, every bar used to look the same. Now it plays the choices out with every blind several times as big and says so at the top: which move leaves you strongest, what each joker is worth to you, and what would change if.
+- **Your cushion.** The page about your run shows how much bigger every blind could be before you win only two runs in three. If the line climbs, you are growing faster than the game does.
+- **Your run goes on in endless.** After the win the page keeps going: how often you beat the ante you are in, and your cushion.
+- **What makes the difference, in sentences:** "4 more for what The Hermit does", "1 fewer because you give up the rest of the pack".
+- **The score it announces is the score you get.** When a hand wins in any order, it no longer names what the best order would score, but what your cards score as they lie.
+
 ## 0.29.1, 26 December 2026
 
 - **An unlock no longer "falls through" because your hands are full.** The way to Hit the Road needed a free place for a Tarot card, The High Priestess had just filled both, and the guide gave up on it. A moment later it offered the same unlock again, next to the first message. What you hold can be used or sold at any time, so that is now simply the first step of the way. And when a way that was lost opens up again, it goes on without a word.

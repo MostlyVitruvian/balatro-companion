@@ -49,9 +49,11 @@ For players who want the numbers, there is a page for that, one press to the rig
 - **In a hand.** With which hand the blind is won, how often the next draw completes a Flush, and how low a play can turn out.
 - **How sure it is.** How many games are behind it, whether the runner-up is really worse, and how far luck could still move the numbers.
 
+When you are safe and would win with any of them, the choices are played out once more with every blind several times as big, so that you still see which one leaves you strongest. The page says so when it does.
+
 The other pages:
 
-- **Your run: luck or play.** Your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the decisions that mattered most, the biggest strokes of luck and your dearest moves. When the run is over, the left stick opens this page too.
+- **Your run: luck or play.** Your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the decisions that mattered most, the biggest strokes of luck and your dearest moves. It also shows your cushion: how much bigger every blind could be before you win only two runs in three. It goes on in endless, and when the run is over, the left stick opens this page too.
 - **What is it worth?** In any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
 
 ![What things are worth to one run, played out on the same luck](pictures/worth.png)
