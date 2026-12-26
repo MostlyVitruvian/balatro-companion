@@ -109,11 +109,11 @@ No answer is written in advance. Each one comes from games played on from the po
 
 ### What if
 
-This page changes your position and thinks it through again beside the real one. Five dollars more, a joker gone or made Negative, one Flush level more, another boss at the end of the ante, one more discard: you see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.
+A workbench for your run. Everything it is made of lies there in pictures: jokers, held cards, vouchers, the special cards of your deck, your money, the level of your Flush and the boss. Press down, pick something up and change it. A joker can get an edition or another number, make room for any of the 150, or go. A free slot takes any joker or card. You can have any of the 32 vouchers, put Steel cards or Red Seals into your deck, or face another boss.
 
-![What if there were $5 more: the same moves, now and then](pictures/whatif.png)
+It answers before you choose: beside every edition stands how many more of 100 runs it would win you, and a joker you rest on is tried out at once. Every change is played on against your real run on the same luck, and changes add up. Nothing here touches your game.
 
-*Five dollars more in the third ante: worth 7.6 more wins in 100 runs here, and the best move stays the same.*
+![The workbench: a run in pictures, with one joker made Polychrome](pictures/whatif.png)
 
 ### Back to any decision
 

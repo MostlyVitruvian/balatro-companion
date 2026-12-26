@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.36, 26 December 2026
+
+- **What if? is a workbench now.** Your whole run lies there in pictures: jokers, held cards, vouchers, special cards, money, the level of your Flush and the boss. Press down, pick something up with A and change it. Give a joker an edition, set its number, swap it for any of the 150 or take it away. Fill a free slot, have any of the 32 vouchers, add Steel cards or Red Seals to your deck, or face another boss. Every change is played on against your real run on the same luck, and all of them can be combined.
+- **It answers before you choose.** Beside every edition stands how many more of 100 runs it would win you, and a joker or card you rest on is tried out at once. The jokers that would help this run most come first.
+- "Put it back" makes the run what it was. Nothing on the workbench touches your game or the advice.
+
 ## 0.35, 26 December 2026
 
 - **Score.** A new page in the Lab shows how a hand adds up, with your real cards and jokers: what the hand starts with, every card in the order it scores, what counts while you hold it, every joker from left to right, and what each joker is worth to this very hand. Up and down open a step. A shows the same hand with cards and jokers in their best order. Select the cards you want to play and press the left stick, and you are there at once. In a shop it does the same for an average Flush, as you are now and after the move you are looking at.
