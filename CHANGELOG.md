@@ -2,6 +2,11 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.38, 26 December 2026
+
+- **The chance it shows is the true one now.** I held 66,000 chances from 404 whole Gold runs against what became of those runs. From about 90% up they came true to the point. Below that they were too kind: of the runs it gave 75%, 66% were won, and of those it gave 55%, only 38%. Everything you read is now put right: the panel, the Lab, the Coach and the review of your run. The advice itself does not change, because the moves are told apart just as well. A graph in the README shows both. This is for the Checkered Deck. The other decks were never judged that way.
+- **Gains and losses are in the same measure.** What a joker, a dollar or a slot is worth to your run grows with it where the run is open.
+
 ## 0.37, 26 December 2026
 
 - **More of the game's own pictures.** In the Lab, every choice in "This move" now starts with a picture of what it is about: the joker, the card, the pack, the voucher. Plays and discards show the cards themselves instead of a line of letters.

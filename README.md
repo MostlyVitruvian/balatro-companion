@@ -29,6 +29,13 @@ Four bosses deal cards face down. Up to version 0.17 the AI knew what those card
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there. Each figure by stake comes from 6,000 to 7,000 runs, the one for Gold on the Checkered Deck from 15,000.
 
+**Does the chance it shows come true?** I held every chance it gave in 404 whole Gold runs against what became of the run. A run in good shape was judged to the point, but one in trouble looked better than it was: of the runs it gave 55%, only 38% were won. Since version 0.38 what you read is put right, and it holds for Orange runs that were not used for it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-dark.svg">
+  <img alt="The chance shown against the runs won from there. Up to version 0.37 the chance was too high below 90 percent, since 0.38 it lies close to the line where both are equal. The numbers are in stats/shown.csv" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-light.svg">
+</picture>
+
 **What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Every version is tested for that: on thousands of saved positions everything hidden is swapped for something else, and the advice has to stay the same to the last digit. Three things are different, and each of them is up to you:
 
 - Unlock mode reads the seed of your run to find what you still need.
