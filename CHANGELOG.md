@@ -2,6 +2,11 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.29.1, 26 December 2026
+
+- **An unlock no longer "falls through" because your hands are full.** The way to Hit the Road needed a free place for a Tarot card, The High Priestess had just filled both, and the guide gave up on it. A moment later it offered the same unlock again, next to the first message. What you hold can be used or sold at any time, so that is now simply the first step of the way. And when a way that was lost opens up again, it goes on without a word.
+- **Sales in a row are shown together:** "Sell Pluto", "Sell Mercury" as steps 1 and 2, instead of one after the other.
+
 ## 0.29, 26 December 2026
 
 - **When everything wins, it plays for what comes after.** In a safe run the win chance can't tell the moves apart. The best ones are now played on again with every blind several times as big, until the choice does make a difference, and that decides. So it no longer walks past a cheap Planet card, a Wild Ace or a stronger joker because "you win anyway".
