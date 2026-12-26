@@ -2,6 +2,17 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.35, 26 December 2026
+
+- **Score.** A new page in the Lab shows how a hand adds up, with your real cards and jokers: what the hand starts with, every card in the order it scores, what counts while you hold it, every joker from left to right, and what each joker is worth to this very hand. Up and down open a step. A shows the same hand with cards and jokers in their best order. Select the cards you want to play and press the left stick, and you are there at once. In a shop it does the same for an average Flush, as you are now and after the move you are looking at.
+- **The Lab is laid out anew.** Every page has one job now, and nothing stands on two of them. *At a glance* is about your run as a whole, *This move* about the decision in front of you, then *Score*, *Worth*, *What if?*, *Ask* and *This run*.
+- **At a glance: how is my run doing?** How often you beat each boss ahead, what it asks for and what you will have by then. Beside it, new, your run compared with runs that win: chips, mult, what multiplies it, the level and the money of thousands of winning runs at the same stake and the same blind. And in a few sentences what you lack most and which boss to worry about. During a blind: how far you are, how it will end, and what is still to come out of the deck.
+- **This move** puts everything about one decision on a single page: the choices, what each one brings and costs with its margin of error, what it changes at once, and how sure all that is.
+- **Ask about any move.** "Why not ...?" now covers everything you could do in a shop or pack, not only the runner-up. Moves the companion had not looked at closely are played out when you ask.
+- **Pictures instead of names** wherever the Lab talks about cards and jokers. They come from your running game, so they follow your suit colours and any texture mod.
+- **Joker order by the hand in front of you.** Before a play, the order is now worked out for these very cards, not for an average Flush. That covers Dusk on the last hand, a face card for Photograph or the Kings you hold for Baron. When the hand clears the blind anyway, it leaves you in peace.
+- A figure like +100.0 no longer runs into the line below it.
+
 ## 0.34.1, 26 December 2026
 
 - **"What if?" opens again.** The page of the Lab closed itself as soon as you turned to it. Every page is now opened and used in a test before each version.

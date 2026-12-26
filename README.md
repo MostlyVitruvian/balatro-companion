@@ -15,13 +15,18 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 | | Runs won |
 |---|---|
 | On instinct alone, without looking ahead | 67% (9,984 of 15,000) |
-| Looking ahead, but with less thinking time than it takes in your game | 79% (126 of 160), measured with version 0.19 |
+| Looking ahead, but with less thinking time than it takes in your game | 76% (236 of 310), measured with versions 0.31 to 0.34 |
 
-On the easier stakes, also on instinct alone, it wins 77% on Orange, 83% on Purple, 94% on Blue, 97% on Black and Green, and over 99% on Red and White (3,000 runs each).
+And by stake, all on instinct alone:
+
+| | White | Red | Green | Black | Blue | Purple | Orange | Gold |
+|---|---|---|---|---|---|---|---|---|
+| Checkered Deck | 99% | 99% | 97% | 96% | 95% | 85% | 78% | 67% |
+| The other fourteen decks | 95% | 94% | 82% | 78% | 68% | 48% | 37% | 26% |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
-The other fourteen decks have a player of their own with far less practice, so expect less from it there.
+The other fourteen decks have a player of their own with far less practice, so expect less from it there. Each figure by stake comes from 6,000 to 7,000 runs, the one for Gold on the Checkered Deck from 15,000.
 
 **What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Every version is tested for that: on thousands of saved positions everything hidden is swapped for something else, and the advice has to stay the same to the last digit. Three things are different, and each of them is up to you:
 
@@ -31,32 +36,46 @@ The other fourteen decks have a player of their own with far less practice, so e
 
 ## The Lab
 
-Press the left stick (or F7) on any piece of advice, and you see what is behind it:
+Press the left stick (or F7), and you see what is behind the advice. The Lab has a page for every question you may have, and nothing stands on two of them. Left and right turn the pages.
 
-![A decision at a glance: the choices, what makes the difference, and the bosses to come](pictures/lab.png)
+It opens where you are: on the move you are pointing at, on the score of the cards you have selected, or else on your run as a whole.
 
-The first page is for everybody. Everything on it counts in one unit, runs won out of 100:
+### At a glance: how is my run doing?
+
+![A run at a glance: the bosses ahead, the run beside runs that win, and the short version](pictures/lab.png)
+
+- **Strong enough for the bosses ahead?** How often you beat each one once you get there, what it asks for, and what your average hand scores by then.
+- **Compared with runs that win.** Your chips, your mult, what multiplies it, your level and your money beside thousands of winning runs at the same stake and the same blind. It shows at once what a run is short of.
+- **In short.** What you lack most, which boss to worry about, and how much room you have.
+
+In a blind, this page tells you how it is going instead: how far you are, with which hand it will be won, and which cards are still to come out of the deck.
+
+### This move: why this and not that?
+
+![One decision: the choices, what each brings and costs, and how sure it is](pictures/move.png)
 
 - **Your choices.** How often each one goes on to win. Up and down take you from one to the next, and each says why it is better or worse.
-- **What makes the difference.** Every figure is an experiment: the same games are played again, on the same luck, without that one thing.
-- **Are you strong enough?** How often you beat each boss to come, and how many of your hands it takes.
+- **What you gain and what you give up.** Every figure is an experiment: the same games are played again, on the same luck, without that one thing. The white line is the margin of error.
+- **What it changes at once.** An average hand, your money, and how many such hands the next boss takes.
 - **How much it matters.** Run-defining, big, a little, or hardly at all: by how many of 100 runs the next best choice would lose. While you play, the panel marks the two biggest kinds, so you know when to slow down.
-
-For players who want the numbers, there is a page for that, one press to the right:
-
-![The same decision in numbers, with margins of error](pictures/numbers.png)
-
-- **What it brings and what it costs**, with the margin of error on every bar. Together the bars add up to what the whole move is worth.
-- **The bosses to come.** What each asks for, what your average hand scores by the time you get there, and how many of them it takes.
-- **In a hand.** With which hand the blind is won, how often the next draw completes a Flush, and how low a play can turn out.
-- **How sure it is.** How many games are behind it, whether the runner-up is really worse, how far luck could still move the numbers, and how far off such games are on average. That last one was measured on more than a thousand decisions played to the very end.
+- **How sure it is.** How many games are behind it, and whether the runner-up is really worse.
 
 When you are safe and would win with any of them, the choices are played out once more with every blind several times as big, so that you still see which one leaves you strongest. The page says so when it does.
 
-The other pages:
+### Score: how does this hand add up?
 
-- **Your run: luck or play.** Your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the decisions that mattered most, the biggest strokes of luck and your dearest moves. It also shows your cushion: how much bigger every blind could be before you win only two runs in three. It goes on in endless, and when the run is over, the left stick opens this page too.
-- **What is it worth?** In any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
+![A Flush taken apart, card by card, with the jokers that act on each](pictures/score.png)
+
+*In the game you see your real cards and jokers here.*
+
+Select the cards you want to play and press the left stick. The hand is put together in front of you in five steps: what it starts with, every card in the order it scores, what counts while you hold it, every joker from left to right, and the total. Under each card stands everything that happens on it and who is behind it. The last step shows what each joker is worth to this very hand.
+
+One press shows the same hand with your cards and jokers in their best order. In a shop, the page takes an average hand of your deck apart, before and after the move you are looking at.
+
+### Worth, and This run
+
+- **Worth.** In any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
+- **This run: luck or play.** Your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the decisions that mattered most, the biggest strokes of luck and your dearest moves. It also shows your cushion: how much bigger every blind could be before you win only two runs in three. It goes on in endless, and when the run is over, the left stick opens this page too.
 
 ![What things are worth to one run, played out on the same luck](pictures/worth.png)
 
@@ -76,11 +95,11 @@ The Lab has it too: it tells you what a card is worth in an average run, and bes
 
 ### Ask
 
-One press to the right of the first page are the questions a player has, in plain words. Up and down choose one, and the answer stands beside it.
+Here are the questions a player has, in plain words. Up and down choose one, and the answer stands beside it.
 
 ![The questions, and an answer: what could still beat this run](pictures/ask.png)
 
-- **Why not this one?** For the next best choice, or the one you pointed at: the reason, how often it wins, and what it would cost you.
+- **Why not this one?** For everything you could do right now, whether the companion had looked at it closely or not: the reason, how often it wins, and what it would cost you.
 - **What would change your mind?** It tries some forty small changes of your position, one by one: more money or less, each of your jokers gone, every other boss, a Flush level, a slot, a hand or a discard more. Then it says which of them would make another move the best one, and with money, from which dollar on.
 - **What should I look for next?** The cards that would help this run most, and how often a new shop shows one.
 - **How do I win from here?** What your winning runs look like by the last boss: the score, the Flush level, which of your jokers are still there, and who has joined them.
@@ -215,7 +234,7 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 | **Play** | How it helps you. Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
 | House Rules | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
 | Oracle | Picks the seed of your next run, so that something you want is in one of its first shops: a joker of your choice, a legendary one, or simply the strongest start it can find. |
-| **Lab** | Everything behind the advice, your run as a whole, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
+| **Lab** | Everything behind the advice: your run as a whole, this move, how a hand adds up, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
 | **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. |
 | **Settings** | |
 | Explanations | Why a move is the best one, for your deck and in this situation. |
