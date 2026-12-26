@@ -8,7 +8,7 @@ It runs entirely on your own machine, never changes a file of the game, and work
 
 Nobody told it which jokers are good. It found out by playing. Two neural networks, about ten million numbers between them, played Gold Stake runs in a fast simulator of the game. At one decision after another, the options were tried against each other on the same luck, and the networks learnt from which one got further.
 
-On your turn it uses that experience twice. The networks pick out the moves worth considering. Then the companion plays on from each of them, hundreds of quick games for a single decision and all on the same luck, and compares where they lead. A close call gets more games than a clear one. On a PC the answer is mostly there within a second, on a Steam Deck it takes a little longer. You see the move that came out best, how often it wins, and why.
+On your turn it uses that experience twice. The networks pick out the moves worth considering. Then the companion plays on from each of them, hundreds of quick games for a single decision and all on the same luck, and compares where they lead. A close call gets more games than a clear one. On a PC the answer is mostly there within a second, on a Steam Deck it takes a little longer. You see the move that came out best, how often it wins, and why. If it was close, it goes on looking while you read, and plays the moves still in question on to the very end of the run.
 
 How good is it? These are simulated Gold Stake runs on the Checkered Deck, where it has practised most:
 

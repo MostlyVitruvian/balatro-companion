@@ -2,6 +2,13 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.33, 26 December 2026
+
+- **Close calls are looked at further while you read.** The advice stands after a few seconds at most, as before. If it was close, the companion does not rest: it plays the moves still in question on to the very end of the run, thousands of times, for as long as you stand there. The label says "Best so far" until that is done. Now and then the advice changes by it, and then it says so. Autopilot waits up to twelve seconds for it.
+- **Close calls are weighed on fewer moves, more often.** On 1,154 close decisions played to the very end, a move that short games put clearly behind was hardly ever the better one after all. So only the two or three that really are in question go on to the longer games, and get about twice as many of them.
+- **When it changes course, it says why.** Your first reroll of a run, your first voucher, the first blind you skip or the first joker you sell, although you could have before: it now says what is different this time. It finds out by putting back what has changed since the last time, one thing after the other. "You have $61 now. With the $10 you had last time, I would rather leave the shop."
+- **A new chapter in the reference book: cards out of packs.** What every Tarot, Planet and Spectral card in an opened pack is worth, against taking nothing out of it, from 12,000 opened packs. Immolate and The Soul lead by a wide margin, Wraith and Ankh cost you a fifth of your wins. In the Lab, the figure for the card in front of you stands beside what it is worth in your run. The rest of the [book](BOOK.md) now stands on 17,600 experiments, three times as many as before.
+
 ## 0.32, 26 December 2026
 
 - **Ask.** A new page in the Lab (left stick or F7, then right) with the questions a player has, in plain words. Why not this one? What would change your mind? What should I look for next? How do I win from here? What could still beat me? Up and down choose one, and the answer stands beside it, worked out on your run.
