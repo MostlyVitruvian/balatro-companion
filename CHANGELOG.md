@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.34.1, 26 December 2026
+
+- **"What if?" opens again.** The page of the Lab closed itself as soon as you turned to it. Every page is now opened and used in a test before each version.
+- **You can see that it is still working.** While the Lab plays more games for the page you are on, a small bar fills at the top. When it is gone, the figures are as exact as they get.
+- **Plainer words for a safe run.** When you win whichever move you choose, the Lab says so, instead of telling you how many times bigger it made the blinds to compare them.
+
 ## 0.34, 26 December 2026
 
 - **Gold Stickers.** Unlock mode has a new goal: a Gold Sticker on every joker, which is the Completionist++ achievement. A Gold Stake run is still played to be won, but a joker that has no sticker yet counts for more, a little early on and a lot in the last shops. The panel says which stickers a win would bring, the explanation says so when a sticker is part of the reason, and after a win you see the new ones. In 3,000 simulated runs each, with 70 stickers still missing, that brought 2.3 new ones a run instead of 1.6, and with 25 missing 1.4 instead of 0.6. It costs next to no wins. The first 100 stickers took 58 runs instead of 199.
