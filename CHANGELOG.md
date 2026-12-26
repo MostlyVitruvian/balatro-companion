@@ -2,6 +2,20 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.29, 26 December 2026
+
+- **When everything wins, it plays for what comes after.** In a safe run the win chance can't tell the moves apart. The best ones are now played on again with every blind several times as big, until the choice does make a difference, and that decides. So it no longer walks past a cheap Planet card, a Wild Ace or a stronger joker because "you win anyway".
+- **Reasons that follow.** An explanation gives the cause first, and what the simulated games show only as its result: "it costs $5 of your $8. That money does more for you in the next shops." A difference is only mentioned when it is more than twice what luck alone would make of it.
+- **It knows how far your run is.** The first Small Blind, the first shop with no joker, the last shops before the final boss, a purse with nothing in it: each has reasons of its own now. Playing a blind says what it pays.
+- **Straight back into your run.** After an update, "Save and restart" takes you past the intro and the main menu, into the run you left. Unlock messages wait until you are there.
+- **One card to drag.** If your cards score more in another order, only the card to move is marked, with where it goes and why. Then it tells you that the order is right.
+- **Why this suit?** When it wants more Spades, or more Hearts, it says why that suit and not the other.
+- **Your suit colours.** Suits in the text have the colours you picked in the game's settings, only brighter, so they read well on the dark panel.
+- **Big decisions in plain figures:** "84% with it, 68% without."
+- **A sound hand is never ruled out early.** With a win nearly certain, it could drop a hand that had never lost in favour of one that loses once in two hundred.
+- **The quiz** asks its questions in safe runs too.
+- "Whatever comes first" in the unlocks is now called **Opportunistic**.
+
 ## 0.28.2, 25 December 2026
 
 - **Another possible crash fixed**, when it holds back a Gold card or a Blue Seal in a hand that wins anyway. Nobody has run into it: a new memory check, which every version now has to pass, found it.

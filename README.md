@@ -27,8 +27,6 @@ The other fourteen decks have a player of their own with far less practice, so e
 - Oracle picks the seed of your next run.
 - Head start looks at what the game is about to deal, only to begin thinking about it sooner. It never uses that for its advice, and the menu has a switch for it.
 
-**It keeps learning.** Switch on the night shift and your own computer plays Gold Stake runs while you are away. If what it learns there makes it better, your copy plays with it from then on.
-
 ## The Lab
 
 Press the left stick (or F7) on any piece of advice, and you see what is behind it:
@@ -198,7 +196,6 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 | Safeguard | When a press is clearly worse than the best move, it is held once and you are told why. Press again and it goes through. |
 | Quiz | Now and then it asks you for the reason first and tells you afterwards. |
 | Head start | While you decide, it already works on what comes next. It only saves you waiting. |
-| Night shift | For when you are away: it plays Gold Stake runs by itself and learns from them. Off until you switch it on. |
 | Updates | New versions arrive by themselves. See below. |
 
 ## Updates
