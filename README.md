@@ -15,7 +15,8 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 | | Runs won |
 |---|---|
 | On instinct alone, without looking ahead | 67% (9,984 of 15,000) |
-| Looking ahead, but with less thinking time than it takes in your game | 76% (236 of 310), measured with versions 0.31 to 0.34 |
+| Looking ahead, but with less thinking time than it takes in your game | 78% (320 of 412) |
+| The same on Orange Stake | 91% (136 of 150) |
 
 And by stake, all on instinct alone:
 
@@ -62,11 +63,15 @@ In a blind, this page tells you how it is going instead: how far you are, with w
 
 When you are safe and would win with any of them, the choices are played out once more with every blind several times as big, so that you still see which one leaves you strongest. The page says so when it does.
 
+In a blind, your choices are the cards themselves:
+
+![A hand: the best play first, the others with how often they go on to win](pictures/hand.png)
+
 ### Score: how does this hand add up?
 
 ![A Flush taken apart, card by card, with the jokers that act on each](pictures/score.png)
 
-*In the game you see your real cards and jokers here.*
+*The cards, jokers and buttons in these pictures are stand-ins. In the game you see the real ones, taken from your running game.*
 
 Select the cards you want to play and press the left stick. The hand is put together in front of you in five steps: what it starts with, every card in the order it scores, what counts while you hold it, every joker from left to right, and the total. Under each card stands everything that happens on it and who is behind it. The last step shows what each joker is worth to this very hand.
 

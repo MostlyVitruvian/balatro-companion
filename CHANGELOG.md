@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.37, 26 December 2026
+
+- **More of the game's own pictures.** In the Lab, every choice in "This move" now starts with a picture of what it is about: the joker, the card, the pack, the voucher. Plays and discards show the cards themselves instead of a line of letters.
+- **Editions shimmer.** A Foil, Holographic, Polychrome or Negative joker looks in the Lab as it does in your row, drawn with the game's own effect. If that ever slows the page down, it stops by itself.
+- **Stickers and chips.** Eternal, Perishable and Rental show on the joker, boss chips turn as they do in the game, and your stake has its chip at the top of the page.
+- **Buttons as pictures.** With a controller, the Lab, the panel and the menu show the buttons themselves, for the controller you hold. With a keyboard the names of the keys stay.
+- Where there is only one sensible move, the page no longer draws an empty bar beside it.
+
 ## 0.36, 26 December 2026
 
 - **What if? is a workbench now.** Your whole run lies there in pictures: jokers, held cards, vouchers, special cards, money, the level of your Flush and the boss. Press down, pick something up with A and change it. Give a joker an edition, set its number, swap it for any of the 150 or take it away. Fill a free slot, have any of the 32 vouchers, add Steel cards or Red Seals to your deck, or face another boss. Every change is played on against your real run on the same luck, and all of them can be combined.
