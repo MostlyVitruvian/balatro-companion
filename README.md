@@ -64,6 +64,28 @@ The other pages:
 
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 
+### The reference book
+
+**[What every card is worth](BOOK.md):** every joker, Tarot card, Planet card, voucher, tag and boss, in runs won of 100 on Gold Stake with the Checkered Deck. Not counted from runs that happened to have the card, but tried out: at a random shop the run is played on twice on the same luck, once with the card bought and once without. By ante, with a free slot and with full ones, and with a margin of error.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="stats/book-dark.svg"><img alt="What a joker is worth on Gold Stake" src="stats/book-light.svg"></picture>
+
+The Lab has it too: it tells you what a card is worth in an average run, and beside it what it is worth in yours. Riff-Raff is worth nothing much on average in the third ante. With Madness in the row, it won 34 more of 100 runs.
+
+### Ask
+
+One press to the right of the first page are the questions a player has, in plain words. Up and down choose one, and the answer stands beside it.
+
+![The questions, and an answer: what could still beat this run](pictures/ask.png)
+
+- **Why not this one?** For the next best choice, or the one you pointed at: the reason, how often it wins, and what it would cost you.
+- **What would change your mind?** It tries some forty small changes of your position, one by one: more money or less, each of your jokers gone, every other boss, a Flush level, a slot, a hand or a discard more. Then it says which of them would make another move the best one, and with money, from which dollar on.
+- **What should I look for next?** The cards that would help this run most, and how often a new shop shows one.
+- **How do I win from here?** What your winning runs look like by the last boss: the score, the Flush level, which of your jokers are still there, and who has joined them.
+- **What could still beat me?** Where the runs you lose from here end, and which of the last bosses to fear.
+
+No answer is written in advance. Each one comes from games played on from the position in front of you.
+
 ### What if
 
 This page changes your position and thinks it through again beside the real one. Five dollars more, a joker gone or made Negative, one Flush level more, another boss at the end of the ante, one more discard: you see how often you would win then, what the best move would be, and how every move would do. Several changes at once are fine.

@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.32, 26 December 2026
+
+- **Ask.** A new page in the Lab (left stick or F7, then right) with the questions a player has, in plain words. Why not this one? What would change your mind? What should I look for next? How do I win from here? What could still beat me? Up and down choose one, and the answer stands beside it, worked out on your run.
+- **"What would change your mind?"** tries some forty small changes of your position: more money or less, each of your jokers gone, every other boss, a level, a slot, a hand or a discard more. It says which of them would make another move the best one, and with money, from which dollar on.
+- **The reference book.** [What every card is worth](BOOK.md) on Gold Stake with the Checkered Deck, in runs won of 100: every joker, Tarot card, Planet card, voucher, tag and boss, by ante and with a margin of error. Every figure is an experiment: the same run, on the same luck, with the card and without.
+- **"In general" and "in yours".** For a card you can buy, the Lab now says what it is worth in an average Gold run, beside what it is worth in yours. The list of what would help you most shows both as well.
+- **The same reason twice** ("It is also Eternal .. it is close, but it is Eternal") is only given once.
+
 ## 0.31, 26 December 2026
 
 - **Shops in a fraction of the time.** A decision in a shop or a pack used to take a few seconds, and hard ones many more. Now most of them stand almost at once, and the reasons follow sooner too. Every choice used to be played on through five blinds, each of them won or lost by the luck of the draw. Now it first goes through the next blind only and into the shops behind it, counted by how likely the blind is to be won, and the networks say how good that place is. Close calls go on for five blinds, counted the same way.
