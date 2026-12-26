@@ -226,60 +226,62 @@ Bought in a shop, at the usual price. Out of a pack they cost nothing more, so t
 
 ## Cards out of an opened pack
 
-What taking the card is worth, against taking nothing out of that pack, from 12,000 opened packs. The price of the pack is already paid. With this deck, Spectral cards only come out of packs.
+What taking the card is worth, against taking nothing out of that pack, from 21,200 opened packs. The price of the pack is already paid. With this deck, Spectral cards only come out of packs.
 
 | Card | Worth | ± | Antes 1–2 | Antes 3–5 | Antes 6–8 |
 |---|--:|--:|--:|--:|--:|
-| The Soul | +7.7 | 0.3 | +16.4 | +9.0 | +1.7 |
-| Immolate | +7.4 | 0.2 | +16.1 | +7.1 | +3.2 |
-| The Hermit | +6.2 | 0.2 | +12.6 | +6.4 | +2.5 |
-| Jupiter | +4.8 | 0.2 | +8.3 | +5.0 | +2.6 |
-| Black Hole | +4.8 | 0.2 | +8.4 | +5.2 | +2.5 |
-| Temperance | +2.8 | 0.2 | +3.7 | +3.4 | +1.8 |
-| The Emperor | +2.7 | 0.2 | +5.6 | +2.6 | +1.3 |
-| Trance | +2.7 | 0.1 | +6.1 | +3.0 | +0.6 |
-| The Magician | +2.4 | 0.2 | +5.2 | +2.5 | +0.8 |
-| Talisman | +2.3 | 0.1 | +5.5 | +2.5 | +0.5 |
-| The Fool | +2.2 | 0.2 | +3.9 | +2.8 | +1.3 |
-| The High Priestess | +1.8 | 0.2 | +3.7 | +1.7 | +1.0 |
-| Judgement | +1.8 | 0.2 | +7.2 | +2.0 | −1.3 |
-| Medium | +1.5 | 0.1 | +3.6 | +1.6 | +0.3 |
-| Justice | +1.5 | 0.2 | +1.6 | +1.3 | +1.7 |
-| The Chariot | +1.5 | 0.1 | +2.2 | +1.6 | +1.1 |
-| The Wheel of Fortune | +1.4 | 0.1 | +2.5 | +1.4 | +0.9 |
-| Familiar | +1.3 | 0.2 | +2.6 | +1.1 | +0.8 |
-| The Hierophant | +1.2 | 0.1 | +2.2 | +1.2 | +0.8 |
-| Deja Vu | +1.2 | 0.1 | +1.6 | +1.3 | +0.9 |
-| The Empress | +1.1 | 0.1 | +2.5 | +1.0 | +0.5 |
-| Cryptid | +1.0 | 0.2 | +0.4 | +1.0 | +1.4 |
-| Aura | +1.0 | 0.1 | +1.5 | +1.0 | +0.8 |
-| Grim | +0.9 | 0.2 | +1.6 | +0.8 | +0.6 |
-| Incantation | +0.8 | 0.2 | +1.7 | +0.5 | +0.7 |
-| The Devil | +0.6 | 0.1 | +1.8 | +0.6 | 0.0 |
+| The Soul | +7.7 | 0.2 | +16.3 | +8.9 | +1.9 |
+| Immolate | +7.4 | 0.2 | +16.1 | +7.1 | +3.1 |
+| The Hermit | +6.3 | 0.2 | +12.6 | +6.4 | +2.7 |
+| Jupiter | +4.9 | 0.1 | +8.1 | +5.2 | +2.8 |
+| Black Hole | +4.9 | 0.1 | +8.2 | +5.3 | +2.7 |
+| Temperance | +3.0 | 0.1 | +3.9 | +3.5 | +2.0 |
+| Trance | +2.8 | 0.1 | +6.0 | +3.1 | +0.7 |
+| The Emperor | +2.7 | 0.1 | +5.6 | +2.6 | +1.3 |
+| The Magician | +2.5 | 0.1 | +5.0 | +2.6 | +0.9 |
+| Talisman | +2.4 | 0.1 | +5.4 | +2.5 | +0.6 |
+| The Fool | +2.3 | 0.1 | +3.8 | +2.8 | +1.4 |
+| The High Priestess | +1.8 | 0.1 | +3.8 | +1.7 | +1.0 |
+| Judgement | +1.8 | 0.2 | +7.1 | +2.0 | −1.2 |
+| Justice | +1.6 | 0.1 | +1.4 | +1.4 | +1.9 |
+| Medium | +1.5 | 0.1 | +3.5 | +1.6 | +0.4 |
+| The Chariot | +1.5 | 0.1 | +2.1 | +1.6 | +1.1 |
+| The Wheel of Fortune | +1.3 | 0.1 | +2.2 | +1.4 | +0.9 |
+| Deja Vu | +1.3 | 0.1 | +1.6 | +1.3 | +1.0 |
+| Familiar | +1.3 | 0.1 | +2.3 | +1.1 | +0.8 |
+| The Hierophant | +1.2 | 0.1 | +2.0 | +1.3 | +0.8 |
+| The Empress | +1.2 | 0.1 | +2.3 | +1.1 | +0.6 |
+| Cryptid | +1.0 | 0.1 | +0.3 | +1.1 | +1.4 |
+| Aura | +1.0 | 0.1 | +1.4 | +1.0 | +0.9 |
+| Incantation | +0.9 | 0.1 | +1.6 | +0.6 | +0.8 |
+| Grim | +0.8 | 0.1 | +1.4 | +0.7 | +0.6 |
+| The Devil | +0.6 | 0.1 | +1.9 | +0.6 | 0.0 |
 | The Lovers | +0.6 | 0.1 | +1.1 | +0.7 | +0.2 |
-| The Hanged Man | +0.5 | 0.1 | +0.7 | +0.3 | +0.5 |
-| Death | +0.4 | 0.1 | +0.4 | +0.5 | +0.3 |
-| Earth | +0.2 | 0.1 | +0.5 | +0.1 | +0.1 |
-| Neptune | +0.2 | 0.1 | +0.3 | +0.1 | +0.2 |
-| Mars | +0.1 | 0.1 | +0.4 | +0.1 | +0.1 |
-| Uranus | +0.1 | 0.1 | +0.3 | 0.0 | +0.2 |
-| Saturn | +0.1 | 0.1 | +0.3 | 0.0 | +0.1 |
-| Mercury | +0.1 | 0.1 | +0.3 | 0.0 | +0.2 |
-| Pluto | +0.1 | 0.1 | +0.2 | 0.0 | +0.1 |
-| Venus | +0.1 | 0.1 | +0.2 | 0.0 | +0.1 |
-| The Sun | 0.0 | 0.2 | +0.5 | +0.1 | −0.2 |
-| Ceres | 0.0 | 0.7 |  | 0.0 | 0.0 |
-| Strength | −0.1 | 0.1 | +0.1 | −0.1 | −0.1 |
-| The World | −0.1 | 0.1 | 0.0 | −0.1 | −0.3 |
-| The Star | −0.4 | 0.1 | −0.1 | −0.4 | −0.4 |
-| The Moon | −0.4 | 0.1 | −0.1 | −0.4 | −0.5 |
-| The Tower | −0.7 | 0.1 | −0.9 | −0.8 | −0.6 |
-| Ectoplasm | −1.0 | 0.2 | −4.1 | −1.4 | +0.6 |
-| Sigil | −4.4 | 0.2 | −5.9 | −4.7 | −3.2 |
-| Ouija | −6.7 | 0.2 | −6.5 | −7.1 | −6.3 |
-| Hex | −14.3 | 0.5 | +5.5 | −10.3 | −25.4 |
-| Ankh | −20.7 | 0.5 | −1.3 | −19.1 | −29.7 |
-| Wraith | −21.9 | 0.4 | −17.9 | −26.8 | −18.5 |
+| The Hanged Man | +0.5 | 0.1 | +0.6 | +0.4 | +0.5 |
+| Death | +0.5 | 0.1 | +0.4 | +0.5 | +0.4 |
+| Ceres | +0.2 | 0.5 |  | +0.4 | +0.1 |
+| Neptune | +0.1 | 0.1 | +0.2 | +0.1 | +0.2 |
+| Earth | +0.1 | 0.1 | +0.3 | 0.0 | +0.1 |
+| Mars | +0.1 | 0.1 | +0.2 | +0.1 | +0.1 |
+| The Sun | +0.1 | 0.1 | +0.3 | +0.1 | −0.1 |
+| Mercury | +0.1 | 0.1 | +0.2 | 0.0 | +0.1 |
+| Uranus | +0.1 | 0.1 | +0.2 | 0.0 | +0.1 |
+| Saturn | +0.1 | 0.1 | +0.1 | 0.0 | +0.1 |
+| Venus | 0.0 | 0.1 | +0.1 | 0.0 | +0.1 |
+| Pluto | 0.0 | 0.1 | +0.1 | 0.0 | +0.1 |
+| The World | −0.1 | 0.1 | +0.1 | −0.1 | −0.1 |
+| Strength | −0.1 | 0.1 | 0.0 | −0.2 | −0.1 |
+| The Star | −0.4 | 0.1 | −0.2 | −0.5 | −0.4 |
+| The Moon | −0.4 | 0.1 | −0.2 | −0.4 | −0.4 |
+| The Tower | −0.8 | 0.1 | −1.0 | −0.8 | −0.7 |
+| Ectoplasm | −0.9 | 0.2 | −4.4 | −1.5 | +0.8 |
+| Sigil | −4.4 | 0.2 | −6.0 | −4.8 | −3.1 |
+| Ouija | −6.7 | 0.2 | −6.8 | −7.2 | −6.0 |
+| Hex | −14.3 | 0.4 | +5.4 | −10.5 | −25.2 |
+| Ankh | −21.0 | 0.4 | −1.8 | −19.2 | −30.1 |
+| Wraith | −21.7 | 0.3 | −18.1 | −26.6 | −18.2 |
+
+The pack is opened first thing in the shop, with all your money still in hand. That matters for Wraith, which takes all of it: taken last thing in a shop instead, once your money is spent on what you wanted, it costs 4 of 100 in antes 1 and 2, and 18 in antes 3 to 6, where more money is left and a joker often has to go to make room.
 
 ## Vouchers
 

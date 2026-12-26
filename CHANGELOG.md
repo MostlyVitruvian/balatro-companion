@@ -2,6 +2,11 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.33.1, 26 December 2026
+
+- **A long number in front of some explanations** in 0.33 is gone. It was a time of day that had slipped into the sentence.
+- **"Still to unlock" knows how far you are.** Inside the game, the companion never got to read your profile's totals: the best score and the most money so far, the stakes you have beaten and with which jokers, the challenges you have won. Now it does.
+
 ## 0.33, 26 December 2026
 
 - **Close calls are looked at further while you read.** The advice stands after a few seconds at most, as before. If it was close, the companion does not rest: it plays the moves still in question on to the very end of the run, thousands of times, for as long as you stand there. The label says "Best so far" until that is done. Now and then the advice changes by it, and then it says so. Autopilot waits up to twelve seconds for it.
