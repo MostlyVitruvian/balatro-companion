@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.34, 26 December 2026
+
+- **Gold Stickers.** Unlock mode has a new goal: a Gold Sticker on every joker, which is the Completionist++ achievement. A Gold Stake run is still played to be won, but a joker that has no sticker yet counts for more, a little early on and a lot in the last shops. The panel says which stickers a win would bring, the explanation says so when a sticker is part of the reason, and after a win you see the new ones. In 3,000 simulated runs each, with 70 stickers still missing, that brought 2.3 new ones a run instead of 1.6, and with 25 missing 1.4 instead of 0.6. It costs next to no wins. The first 100 stickers took 58 runs instead of 199.
+- **The Oracle helps with them.** Select Gold Stickers on its page, and every run from then on begins with strong jokers that still need theirs, a legendary one if there is one. The advice leads you to them. With the Autopilot set to go on with the next run, it collects them by itself.
+- **A strong start.** Also new on the Oracle page, for any deck and any stake: your next run begins with the best jokers it can find in the first two shops, Yorick above all. On instinct alone, a Gold run on the Checkered Deck with an early Yorick is won 88 times of 100, instead of 64. On the other fourteen decks it is 59 instead of 27 on average, from 30 on the Black Deck to 73 on the Yellow one.
+- **"Still to unlock"** lets you select the achievements it can lead you to.
+- **Two bosses are played better.** Cerulean Bell, which picks one of your cards for every hand, is cleared 91 times of 100 by the quick player now, instead of 84, and The Mouth 95 times instead of 92. Until now both were still played by an older rule, and the companion had no idea how dangerous they were.
+- **It knows what Ancient Joker, The Idol, Mail-In Rebate and Castle want next round.** The game settles that at the end of a round, and you can read it on the card, but in the shop the companion still reckoned with a card or suit drawn at random. The reason for buying or selling one of them says so now: "Next round it names Clubs, and you have none."
+- **The reference book** has 21,200 opened packs now, and a word on Wraith.
+
 ## 0.33.1, 26 December 2026
 
 - **A long number in front of some explanations** in 0.33 is gone. It was a time of day that had slipped into the sentence.

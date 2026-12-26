@@ -14,8 +14,10 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 66% (22,382 of 34,000) |
+| On instinct alone, without looking ahead | 67% (9,984 of 15,000) |
 | Looking ahead, but with less thinking time than it takes in your game | 79% (126 of 160), measured with version 0.19 |
+
+On the easier stakes, also on instinct alone, it wins 77% on Orange, 83% on Purple, 94% on Blue, 97% on Black and Green, and over 99% on Red and White (3,000 runs each).
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
@@ -147,7 +149,7 @@ Gold Stake runs won on instinct:
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
-| Checkered | 56% | 66% | 34,000 |
+| Checkered | 56% | 67% | 15,000 |
 | Blue | 23% | 37% | 1,500 |
 | Yellow | 23% | 36% | 1,500 |
 | Zodiac | 19% | 33% | 1,500 |
@@ -212,7 +214,7 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 |---|---|
 | **Play** | How it helps you. Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
 | House Rules | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
-| Oracle | Picks the seed of your next run, so that something you want is in one of its first shops. |
+| Oracle | Picks the seed of your next run, so that something you want is in one of its first shops: a joker of your choice, a legendary one, or simply the strongest start it can find. |
 | **Lab** | Everything behind the advice, your run as a whole, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
 | **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. |
 | **Settings** | |
@@ -233,7 +235,7 @@ What it cannot do yet, or not well enough:
 - **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. On 25 December 52 single things were checked, each in thousands of runs with and without it. It judges money, levels and most jokers well, but takes Glass Cards, seals and a bigger hand for less than they are worth. It is practising with those now.
 - **The other fourteen decks.** Their player has had far less practice. On instinct it wins 26% of its Gold runs, against 66% on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
-- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand) and the challenges. Still missing are the Gold Stickers.
+- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges and the Gold Stickers. For winning with every deck on Gold Stake there is no plan yet.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.
 - **Other mods.** It only knows the cards of the game itself. With mods that add cards or change them, its advice does not hold.
 - **Languages.** It only speaks English.
@@ -242,14 +244,13 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. Better answers. It will say why the plan changes when it asks for something you have not done all run, and in the Lab you will pick a question, such as "why not this one?" or "what should I look for next?", and get an answer it has measured. Later, as an extra you can install, you may ask in your own words.
-2. A reference book from its own runs: what each joker, voucher and tag is worth, by deck and ante. Every figure comes from playing the same run with and without the card, not from counting which runs happened to have it.
-3. Gold Stickers: a mode that plans your runs around the jokers that still need one, and fits them in where they do not put the win at risk.
-4. More practice for the other decks.
-5. An Oracle that knows everything a run will hold and plans all of it.
-6. A hunt for the highest score the game can count to.
-7. Puzzles for the Coach: positions in which the best move is easy to miss.
-8. The Mac version.
+1. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
+2. The reference book for more decks, and once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
+3. More practice for the other decks.
+4. An Oracle that knows everything a run will hold and plans all of it.
+5. A hunt for the highest score the game can count to.
+6. Puzzles for the Coach: positions in which the best move is easy to miss.
+7. The Mac version.
 
 ## Good to know
 
