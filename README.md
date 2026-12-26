@@ -8,7 +8,7 @@ It runs entirely on your own machine, never changes a file of the game, and work
 
 Nobody told it which jokers are good. It found out by playing. Two neural networks, about ten million numbers between them, played Gold Stake runs in a fast simulator of the game. At one decision after another, the options were tried against each other on the same luck, and the networks learnt from which one got further.
 
-On your turn it uses that experience twice. The networks pick out the moves worth considering. Then the companion plays on from each of them, hundreds to thousands of quick games for a single decision, and compares how they end. On a PC that mostly takes a few seconds, on a Steam Deck a little longer. You see the move that came out best, how often it wins, and why.
+On your turn it uses that experience twice. The networks pick out the moves worth considering. Then the companion plays on from each of them, hundreds of quick games for a single decision and all on the same luck, and compares where they lead. A close call gets more games than a clear one. On a PC the answer is mostly there within a second, on a Steam Deck it takes a little longer. You see the move that came out best, how often it wins, and why.
 
 How good is it? These are simulated Gold Stake runs on the Checkered Deck, where it has practised most:
 
@@ -47,7 +47,7 @@ For players who want the numbers, there is a page for that, one press to the rig
 - **What it brings and what it costs**, with the margin of error on every bar. Together the bars add up to what the whole move is worth.
 - **The bosses to come.** What each asks for, what your average hand scores by the time you get there, and how many of them it takes.
 - **In a hand.** With which hand the blind is won, how often the next draw completes a Flush, and how low a play can turn out.
-- **How sure it is.** How many games are behind it, whether the runner-up is really worse, and how far luck could still move the numbers.
+- **How sure it is.** How many games are behind it, whether the runner-up is really worse, how far luck could still move the numbers, and how far off such games are on average. That last one was measured on more than a thousand decisions played to the very end.
 
 When you are safe and would win with any of them, the choices are played out once more with every blind several times as big, so that you still see which one leaves you strongest. The page says so when it does.
 

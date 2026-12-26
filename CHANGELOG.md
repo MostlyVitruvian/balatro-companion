@@ -2,6 +2,17 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.31, 26 December 2026
+
+- **Shops in a fraction of the time.** A decision in a shop or a pack used to take a few seconds, and hard ones many more. Now most of them stand almost at once, and the reasons follow sooner too. Every choice used to be played on through five blinds, each of them won or lost by the luck of the draw. Now it first goes through the next blind only and into the shops behind it, counted by how likely the blind is to be won, and the networks say how good that place is. Close calls go on for five blinds, counted the same way.
+- **And close calls come out better.** Before the switch, every way of judging a move was held against the real thing: close decisions, every choice of them played on to the very end of the run 512 times. Over 820 of them, the new way gets about twice as much out of a close call as the old one did.
+- **Every move gets a look.** Until now only the nine moves that look best at first glance were tried out. Rarely, the best one is further down the list, and then it can be worth several wins in a hundred. Now the others are tried as well.
+- **Pointing at another card explains it again.** Since 0.29, "Not yet. Buy ... first" and its like had gone missing for many cards. And if you want two things, it again says that it makes no difference which comes first.
+- **What a move cost you** is worked out the same way in Coach mode and in the review of your run.
+- **"How sure is it" is more honest.** It now counts how far off the games themselves can be, not only what luck does.
+- **The Lab in safe runs:** what a card is worth was shown about half as large as it is. Mended.
+- **Steel and Raised Fist on the same card** score as the game does it. The announced score was up to 5% too high there.
+
 ## 0.30, 26 December 2026
 
 - **The Lab works in safe runs.** When you win whatever you do, every bar used to look the same. Now it plays the choices out with every blind several times as big and says so at the top: which move leaves you strongest, what each joker is worth to you, and what would change if.
