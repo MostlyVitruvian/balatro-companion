@@ -15,7 +15,7 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 | | Runs won |
 |---|---|
 | On instinct alone, without looking ahead | 60% (8,956 of 15,000) |
-| Looking ahead, but with less thinking time than it takes in your game | 78% (320 of 412) |
+| Looking ahead, with as much thinking time as in your game | 83% (196 of 235) |
 | The same on Orange Stake | 91% (136 of 150) |
 
 And by stake, all on instinct alone:
@@ -23,11 +23,11 @@ And by stake, all on instinct alone:
 | | White | Red | Green | Black | Blue | Purple | Orange | Gold |
 |---|---|---|---|---|---|---|---|---|
 | Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 60% |
-| The other fourteen decks | 92% | 89% | 73% | 68% | 57% | 38% | 27% | 19% |
+| The other fourteen decks | 94% | 90% | 76% | 70% | 61% | 39% | 30% | 22% |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
-The other fourteen decks have a player of their own with far less practice, so expect less from it there. Each figure by stake comes from 6,000 to 7,000 runs, the ones for Gold from 14,000 and 15,000.
+The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Each figure for the Checkered Deck comes from 6,000 runs (Gold 15,000), each for the other decks from 2,800 (Orange 5,600, Gold 14,000).
 
 **These figures are lower than they used to be here.** Up to version 0.38 they came from practice runs, in which six of ten lost blinds may be tried again. That is good for learning and wrong for a table of win rates, and it was not mentioned. Since 0.39 a lost blind ends the run, as in the game. The figures for looking ahead were measured that way all along.
 
@@ -268,8 +268,8 @@ Whenever Balatro starts, the companion looks here for a newer version, fetches i
 
 What it cannot do yet, or not well enough:
 
-- **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 78 of 100 so far. Of the runs it loses, three in four end at a boss.
-- **The other fourteen decks.** Their player has had far less practice. On instinct it wins 19% of its Gold runs, against 60% on the Checkered Deck.
+- **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 83 of 100 so far. Of the runs it loses, three in four end at a boss.
+- **The other fourteen decks.** Their player has had far less practice. On instinct it wins 22% of its Gold runs, against 60% on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
 - **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges and the Gold Stickers. For winning with every deck on Gold Stake there is no plan yet.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.

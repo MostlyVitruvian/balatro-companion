@@ -2,6 +2,11 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.41, 27 December 2026
+
+- **The other fourteen decks play any hand.** Until now the card player went for Flushes whatever the deck, because it learnt on the Checkered Deck, where nearly every hand is one. On every other deck it now also plays Pairs, Straights, Full Houses and the rest, whichever does most for the run. The shop advice values a build by the hand it plays best, so a planet, a joker or a voucher for that hand counts for what it is worth. The AI for these decks has practised this for eight hours. On instinct it now wins 21.6% of its Gold Stake runs instead of 18.4%, over the same 14,000 runs, and it got better or stayed level on every single deck.
+- The Checkered Deck plays exactly as before. The same idea was tried there, with runs that think ahead, and won no more.
+
 ## 0.40, 27 December 2026
 
 - **What an unlock costs you, before you go for it.** Unlock mode can lead a run to something you still need, but the run may pay for it. Now it says how much: "It lowers your chance to win this run from 83% to 78%", or "It costs your run next to nothing". And where the run is likely to end if you go for it, down to the ante and the boss. It plays the run as it stands and the same run with the bill paid, hundreds of times each on the same luck. A run for Gold Stickers is left out, since that one has to be won anyway.
