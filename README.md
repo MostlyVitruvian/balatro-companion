@@ -14,7 +14,7 @@ How good is it? These are simulated Gold Stake runs on the Checkered Deck, where
 
 | | Runs won |
 |---|---|
-| On instinct alone, without looking ahead | 67% (9,984 of 15,000) |
+| On instinct alone, without looking ahead | 60% (8,956 of 15,000) |
 | Looking ahead, but with less thinking time than it takes in your game | 78% (320 of 412) |
 | The same on Orange Stake | 91% (136 of 150) |
 
@@ -22,12 +22,14 @@ And by stake, all on instinct alone:
 
 | | White | Red | Green | Black | Blue | Purple | Orange | Gold |
 |---|---|---|---|---|---|---|---|---|
-| Checkered Deck | 99% | 99% | 97% | 96% | 95% | 85% | 78% | 67% |
-| The other fourteen decks | 95% | 94% | 82% | 78% | 68% | 48% | 37% | 26% |
+| Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 60% |
+| The other fourteen decks | 92% | 89% | 73% | 68% | 57% | 38% | 27% | 19% |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
-The other fourteen decks have a player of their own with far less practice, so expect less from it there. Each figure by stake comes from 6,000 to 7,000 runs, the one for Gold on the Checkered Deck from 15,000.
+The other fourteen decks have a player of their own with far less practice, so expect less from it there. Each figure by stake comes from 6,000 to 7,000 runs, the ones for Gold from 14,000 and 15,000.
+
+**These figures are lower than they used to be here.** Up to version 0.38 they came from practice runs, in which six of ten lost blinds may be tried again. That is good for learning and wrong for a table of win rates, and it was not mentioned. Since 0.39 a lost blind ends the run, as in the game. The figures for looking ahead were measured that way all along.
 
 **Does the chance it shows come true?** I held every chance it gave in 404 whole Gold runs against what became of the run. A run in good shape was judged to the point, but one in trouble looked better than it was: of the runs it gave 55%, only 38% were won. Since version 0.38 what you read is put right, and it holds for Orange runs that were not used for it.
 
@@ -35,6 +37,8 @@ The other fourteen decks have a player of their own with far less practice, so e
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-dark.svg">
   <img alt="The chance shown against the runs won from there. Up to version 0.37 the chance was too high below 90 percent, since 0.38 it lies close to the line where both are equal. The numbers are in stats/shown.csv" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-light.svg">
 </picture>
+
+**Is what it says true?** Two tests before every version look for mistakes. One holds thousands of its sentences against the plain facts of the position: prices, slots, odds, suits. In the other, a player that presses buttons at random plays whole runs in the real game, and after every single move the game is compared with what the companion expected: score, money, levels, jokers and every card in the deck.
 
 **What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Every version is tested for that: on thousands of saved positions everything hidden is swapped for something else, and the advice has to stay the same to the last digit. Three things are different, and each of them is up to you:
 
@@ -164,7 +168,7 @@ Point at another card, and it tells you why that one is not better. After it has
   <img alt="Gold Stake runs won, from the first minutes of practice to the current version. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/time-light.svg">
 </picture>
 
-It started on the evening of 21 December without having played a single run. Each dot is a version of it. On instinct, the first ones are as measured at the time. From Tuesday morning on, every version was played again on 25 December under the same conditions, without seeing face-down cards, so they can be compared.
+It started on the evening of 21 December without having played a single run. Each dot is a version of it. On instinct, the first ones are as measured at the time. From Tuesday morning on, every version was played again on 25 December under the same conditions, without seeing face-down cards, so they can be compared with each other. All of them were still measured with those second tries, so they stand about seven points too high. They are being played again without.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-dark.svg">
@@ -176,7 +180,7 @@ It learnt on the Checkered Deck first. The other decks share a second player tha
 <details>
 <summary>The numbers</summary>
 
-Gold Stake runs won on instinct:
+Gold Stake runs won on instinct, with the second tries of practice (see above):
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
@@ -263,8 +267,8 @@ Whenever Balatro starts, the companion looks here for a newer version, fetches i
 
 What it cannot do yet, or not well enough:
 
-- **Gold Stake.** The aim is nine runs in ten on the Checkered Deck. It is at about eight. On 25 December 52 single things were checked, each in thousands of runs with and without it. It judges money, levels and most jokers well, but takes Glass Cards, seals and a bigger hand for less than they are worth. It is practising with those now.
-- **The other fourteen decks.** Their player has had far less practice. On instinct it wins 26% of its Gold runs, against 66% on the Checkered Deck.
+- **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 78 of 100 so far. Of the runs it loses, three in four end at a boss.
+- **The other fourteen decks.** Their player has had far less practice. On instinct it wins 19% of its Gold runs, against 60% on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
 - **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges and the Gold Stickers. For winning with every deck on Gold Stake there is no plan yet.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.
@@ -275,13 +279,15 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
-2. The reference book for more decks, and once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
-3. More practice for the other decks.
-4. An Oracle that knows everything a run will hold and plans all of it.
-5. A hunt for the highest score the game can count to.
-6. Puzzles for the Coach: positions in which the best move is easy to miss.
-7. The Mac version.
+1. Before you go for an unlock: what that costs your run, and in which ante it would most likely end.
+2. A graph in the Lab with your hand against what each ante asks for, so that you see early whether you keep up.
+3. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
+4. The reference book for more decks, and once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
+5. More practice for the other decks.
+6. An Oracle that knows everything a run will hold and plans all of it.
+7. A hunt for the highest score the game can count to.
+8. Puzzles for the Coach: positions in which the best move is easy to miss.
+9. The Mac version.
 
 ## Good to know
 

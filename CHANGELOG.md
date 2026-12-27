@@ -2,6 +2,28 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.39, 27 December 2026
+
+A version about getting things right. Almost all of it goes back to one long evening of play, in which every odd piece of advice was written down.
+
+- **Two new tests before every version.** The first checks what the companion says. It holds thousands of its sentences against the plain facts of the position they were said in: prices, slots, odds, suits, names. The second checks what it believes. A player that presses buttons at random plays whole runs in the real game code, and after every move the game is compared with what the companion expected: score, money, levels, jokers, every single card of the deck. After about 7,000 moves these were wrong, and are right now:
+  - Playing cards for sale (Magic Trick) were all taken for an 8 of Hearts.
+  - Lucky Cat already grows during the hand that is being scored, not only for the next one.
+  - The Orbital Tag names a hand. Every hand but the Flush was taken for a High Card.
+  - Mime brings the Planet card of a Blue Seal twice.
+  - Matador pays nothing at The Hook and The Tooth.
+  - Chaos the Clown brings his free reroll out of a pack as well.
+  - With two Voucher Tags there is a third voucher.
+- **No more advice that takes itself back.** When every move wins, tiny differences used to decide, each time anew: buy a card, reroll, sell the card. Now a level choice goes by plain sense. A card that can be used at once is used, nothing is sold for no reason, a pack without a fitting card is left alone, and steps you have been shown are kept to. It also remembers what you bought in this very shop and does not tell you to sell it again in the next breath. That guard was always there, but inside the game it had never worked.
+- **Steps go by what they are for.** A sale never stands at the end without the purchase it makes room for. Which joker goes is played out as well, not only picked at a glance. Two cards of a pack get a 1 and a 2 when the order matters, as with The Fool, which copies what you used last.
+- **A discard it never thought of.** With a weak Flush in hand you can throw away its lowest cards together with the others and look for a better one. Over 1,200 carefully played Gold runs that is worth about half a point.
+- **Endless is its own thing.** Past ante 8 there is no run left to win, so everything speaks of the ante you are in. And when the blinds have outgrown you for good, it says so plainly.
+- **Amber Acorn without cheating.** The jokers lie face down and shuffled. Only one that has ticked while a hand was scored counts as known, and its name is written on its back from then on. Two that have shown the same thing both get a question mark. Until the row can be known, nothing is said about its order.
+- **Better reasons.** Perishable jokers and jokers with a few hands left are part of the explanations. Odds follow Oops! All 6s. How much stronger something makes you is a number, over all the hands you can draw. Face-down cards in a sorted hand are narrowed down in plain words. Every voucher has its own question in the quiz.
+- **Unlock mode** looks as many rerolls ahead as you can pay for, goes on in endless, names the joker to sell when your slots are full, and tells you by itself when a goal comes within reach.
+- "You won" no longer shows up in the middle of a run, and leaving a shop with $0 is no longer run-defining.
+- **The win rates in the README are lower, and now they are honest.** Up to here the figures "on instinct" came from practice runs, in which six of ten lost blinds may be tried again. That was not mentioned anywhere, and in a real run nobody gets a second try. They are measured anew without it. The figures for looking ahead were whole real runs all along and stand as they are.
+
 ## 0.38, 26 December 2026
 
 - **The chance it shows is the true one now.** I held 66,000 chances from 404 whole Gold runs against what became of those runs. From about 90% up they came true to the point. Below that they were too kind: of the runs it gave 75%, 66% were won, and of those it gave 55%, only 38%. Everything you read is now put right: the panel, the Lab, the Coach and the review of your run. The advice itself does not change, because the moves are told apart just as well. A graph in the README shows both. This is for the Checkered Deck. The other decks were never judged that way.

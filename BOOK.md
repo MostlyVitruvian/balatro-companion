@@ -166,6 +166,22 @@ What a card is worth, in runs won of 100. For the **Checkered Deck on Gold Stake
 | Smeared Joker | −3.5 | 0.2 | −6.5 | −2.2 | −3.2 | −3.9 | −3.1 |
 | Shortcut | −3.7 | 0.2 | −6.5 | −2.5 | −3.5 | −4.0 | −3.5 |
 
+### What needs careful play
+
+Everything above was measured with the AI playing its best on instinct. So all of it was measured once more, 40,789 shops, with a player who slips the way people do: one choice in twenty in the shop is not the best one, and three hands in ten are played without a second look. The order of the jokers hardly changes, and the strongest ones are worth even more to such a player. These lose the most, because they only pay when the small things go right:
+
+| Joker | Careful play | With slips | ± |
+|---|--:|--:|--:|
+| Hologram | +8.5 | +5.7 | 0.3 |
+| Constellation | +6.4 | +3.2 | 0.3 |
+| Bloodstone | +5.8 | +4.6 | 0.3 |
+| Riff-Raff | +2.4 | −0.7 | 0.3 |
+| Mail-In Rebate | +1.7 | −1.2 | 0.3 |
+| Castle | +1.3 | −1.5 | 0.3 |
+| Chaos the Clown | +1.1 | −1.9 | 0.3 |
+| Certificate | +1.0 | −2.6 | 0.3 |
+| Hallucination | +0.2 | −2.8 | 0.3 |
+
 ## Editions and stickers
 
 On a random joker, against the same joker without it, at the price the game asks.
