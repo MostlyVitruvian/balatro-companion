@@ -2,6 +2,17 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.40, 27 December 2026
+
+- **What an unlock costs you, before you go for it.** Unlock mode can lead a run to something you still need, but the run may pay for it. Now it says how much: "It lowers your chance to win this run from 83% to 78%", or "It costs your run next to nothing". And where the run is likely to end if you go for it, down to the ante and the boss. It plays the run as it stands and the same run with the bill paid, hundreds of times each on the same luck. A run for Gold Stickers is left out, since that one has to be won anyway.
+- **Do your hands keep up with the blinds?** A new graph on the first page of the Lab. The bars are what each blind asks for, the line is what your hands score together. Behind you it shows how it was, ahead of you how it comes out in the simulated games. In endless it goes on for three more antes at the pace of the last one, so you see where the blinds run away from you.
+- **The random player has been through all 28 bosses.** 2,900 moves in the real game code came out as the companion expected. What did not is mended:
+  - Crimson Heart also switches off what a joker does for your hand size and your discards.
+  - Midas Mask and Vampire work in the order they lie in: a face card has to be gold before Vampire can eat it.
+  - Once Astronomer is gone, the planets in the shop cost money again.
+- A joker that costs no more than it sells for again, such as a Rental for $1, has to be worth keeping now. It could be bought and sold in one breath, which changes nothing.
+- Past ante 8 the first page of the Lab shows the boss of the ante. It used to stay empty there.
+
 ## 0.39, 27 December 2026
 
 A version about getting things right. Almost all of it goes back to one long evening of play, in which every odd piece of advice was written down.

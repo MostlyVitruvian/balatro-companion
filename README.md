@@ -54,9 +54,10 @@ It opens where you are: on the move you are pointing at, on the score of the car
 
 ### At a glance: how is my run doing?
 
-![A run at a glance: the bosses ahead, the run beside runs that win, and the short version](pictures/lab.png)
+![A run at a glance: the bosses ahead, the blinds against what the hands score, the run beside runs that win, and the short version](pictures/lab.png)
 
-- **Strong enough for the bosses ahead?** How often you beat each one once you get there, what it asks for, and what your average hand scores by then.
+- **Strong enough for the bosses ahead?** How often you beat each one once you get there, and how many hands it takes.
+- **Do your hands keep up with the blinds?** The bars are what each blind asks for, the line is what your hands score together. Behind you it shows how it was, ahead of you how it comes out in the simulated games. In endless it goes on for three more antes at the pace of the last one, so you see where the blinds run away from you.
 - **Compared with runs that win.** Your chips, your mult, what multiplies it, your level and your money beside thousands of winning runs at the same stake and the same blind. It shows at once what a run is short of.
 - **In short.** What you lack most, which boss to worry about, and how much room you have.
 
@@ -251,7 +252,7 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 | House Rules | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
 | Oracle | Picks the seed of your next run, so that something you want is in one of its first shops: a joker of your choice, a legendary one, or simply the strongest start it can find. |
 | **Lab** | Everything behind the advice: your run as a whole, this move, how a hand adds up, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
-| **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. |
+| **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. Before you go for one, it says what that costs the run and where the run would most likely end. |
 | **Settings** | |
 | Explanations | Why a move is the best one, for your deck and in this situation. |
 | Safeguard | When a press is clearly worse than the best move, it is held once and you are told why. Press again and it goes through. |
@@ -279,15 +280,13 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. Before you go for an unlock: what that costs your run, and in which ante it would most likely end.
-2. A graph in the Lab with your hand against what each ante asks for, so that you see early whether you keep up.
-3. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
-4. The reference book for more decks, and once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
-5. More practice for the other decks.
-6. An Oracle that knows everything a run will hold and plans all of it.
-7. A hunt for the highest score the game can count to.
-8. Puzzles for the Coach: positions in which the best move is easy to miss.
-9. The Mac version.
+1. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
+2. The reference book for more decks, and once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
+3. More practice for the other decks.
+4. An Oracle that knows everything a run will hold and plans all of it.
+5. A hunt for the highest score the game can count to.
+6. Puzzles for the Coach: positions in which the best move is easy to miss.
+7. The Mac version.
 
 ## Good to know
 
