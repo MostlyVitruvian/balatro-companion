@@ -31,11 +31,11 @@ The other fourteen decks have a player of their own with far less practice, so e
 
 **These figures are lower than they used to be here.** Up to version 0.38 they came from practice runs, in which six of ten lost blinds may be tried again. That is good for learning and wrong for a table of win rates, and it was not mentioned. Since 0.39 a lost blind ends the run, as in the game. The figures for looking ahead were measured that way all along.
 
-**Does the chance it shows come true?** I held every chance it gave in 404 whole Gold runs against what became of the run. A run in good shape was judged to the point, but one in trouble looked better than it was: of the runs it gave 55%, only 38% were won. Since version 0.38 what you read is put right, and it holds for Orange runs that were not used for it.
+**Does the chance it shows come true?** I held every chance it gave in whole Gold runs against what became of the run. A run in good shape was judged to the point, but one in trouble looked better than it was: of the runs it gave 55%, only 38% were won. Since version 0.38 what you read is put right. Version 0.43 does that by the stage of the run as well, from runs that are played exactly as in your game, and it holds for Orange runs that were not used for it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-dark.svg">
-  <img alt="The chance shown against the runs won from there. Up to version 0.37 the chance was too high below 90 percent, since 0.38 it lies close to the line where both are equal. The numbers are in stats/shown.csv" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-light.svg">
+  <img alt="The chance shown against the runs won from there. Up to version 0.37 the chance was too high below 90 percent, now it lies close to the line where both are equal. The numbers are in stats/shown.csv" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-light.svg">
 </picture>
 
 **Is what it says true?** Two tests before every version look for mistakes. One holds thousands of its sentences against the plain facts of the position: prices, slots, odds, suits. In the other, a player that presses buttons at random plays whole runs in the real game, and after every single move the game is compared with what the companion expected: score, money, levels, jokers and every card in the deck.
@@ -154,9 +154,11 @@ When it does speak up, it asks what you were after before it tells you anything.
 
 It also notices habits. If the same kind of slip happens three times, you get a short reminder before the next decision of that kind, until you have shaken it off. When you find a move that looks wrong at first glance but is the best one, it tells you that too. After the run it goes through the moments that mattered and names one thing to work on next. It judges you by what you could know at the time, not by how it turned out.
 
-**Explanations.** In every mode it can tell you why. It says what a card does for the deck and jokers you have, why it beats the others on offer, and what it is for in the blinds ahead. These are from real positions:
+**Explanations.** In every mode it can tell you why. It says what a card does for the deck and jokers you have, why it beats the others on offer, and what it is for in the blinds ahead. It gives you the cause, not the statistics: what a card does or costs, never just that the simulated games went better with it. These are from real positions:
 
-> **Buy Clearance Sale.** Everything in the shop costs a quarter less from now on. By the time you face The Window your Flushes are more than twice as strong for it.
+> **Take Onyx Agate.** Onyx Agate does little for you, because you have no Clubs. But it costs you nothing, and you have the slot. You can sell it again for $3 whenever you like. Mad Joker would do more for your score right now, but it costs you $3 after every round, and you could never sell it.
+
+> **Play these 5: Flush.** That gets you nearly all the way. You have two more hands for the rest. Business Card pays you about $2 for the two Jacks, and that is more than the $1 you get for a hand left over.
 
 > **Reroll.** You are looking for something better: in about 8 in 10 of the simulated rerolls there was a card worth buying, most often a joker. Your Flushes have plenty of Chips, but too little Mult.
 

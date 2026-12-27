@@ -2,6 +2,22 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.43, 27 December 2026
+
+- **Close hands are decided with more care.** One odd discard at The Manacle, an 8 of Spades thrown away while digging for Spades, led to three faults. Together they cost about one Gold run in 100:
+  - A step that makes a discard larger, because more new cards cannot hurt, could throw away cards of the suit you were collecting. It did that in one hand of ten.
+  - It stopped trying moves as soon as nothing else could be better by a full point. Now it goes on until that is down to a fifth of a point, or for a second and a half, with up to 8,192 games for every move.
+  - In hands that are as good as won, the first impression could overrule the games too easily. Now it only decides between moves the games cannot tell apart.
+- **Explanations give you the cause, not the statistics.** Sentences like "by the boss of ante 3 your Flushes are about a third stronger with it" are gone. Now you read what lies behind it: a Rental that costs $3 after every round, an Eternal joker you could never sell, a Perishable one that stops before it pays off, the money, the slot, or what makes a joker grow.
+- When it passes over a joker any good player would reach for, such as Blueprint, it tells you why.
+- It no longer announces what you will do after this move when that is only a guess.
+- When a hand falls just short although you could still discard, it tells you if that hand pays for itself, with Business Card or a Gold Seal for example.
+- Judgement, The Emperor, The High Priestess and The Wheel of Fortune are bought and used in one step now, like the planets.
+- **The chance it shows is truer early in a run.** Held against 176 whole Gold runs, played just as in your game, the first figure of a run was too low: 74% where 82 of 100 were won. It now goes by the stage of the run as well.
+- A joker that Crimson Heart has switched off does nothing at the end of the round either.
+- It no longer buys The Star, The Moon, The Sun or The World for a suit you have next to none of.
+- The page with your Gold Stickers says what the chips on the jokers mean.
+
 ## 0.42, 27 December 2026
 
 - **The long road.** A new page under Unlocks for everything that takes many runs: every deck on every stake, the Gold Stickers and the challenges, in the game's own pictures, with what is done and what comes next. Pick a deck there, and the companion goes for it. It says which stake is next and whether the run you are in counts, and the game's New Run menu opens at that deck and stake. On Gold Stake it takes the stickers along.
