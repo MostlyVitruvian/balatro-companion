@@ -253,12 +253,15 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 | Oracle | Picks the seed of your next run, so that something you want is in one of its first shops: a joker of your choice, a legendary one, or simply the strongest start it can find. |
 | **Lab** | Everything behind the advice: your run as a whole, this move, how a hand adds up, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
 | **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. Before you go for one, it says what that costs the run and where the run would most likely end. |
+| The long road | Every deck on every stake, the Gold Stickers and the challenges: what is done, and what comes next. Pick a deck, and it goes for that one, stake after stake. The Autopilot can walk the whole road by itself. |
 | **Settings** | |
 | Explanations | Why a move is the best one, for your deck and in this situation. |
 | Safeguard | When a press is clearly worse than the best move, it is held once and you are told why. Press again and it goes through. |
 | Quiz | Now and then it asks you for the reason first and tells you afterwards. |
 | Head start | While you decide, it already works on what comes next. It only saves you waiting. |
 | Updates | New versions arrive by themselves. See below. |
+
+![The long road: fifteen decks with their eight stakes, the ones won in full colour, and the step that comes next](pictures/road.png)
 
 ## Updates
 
@@ -271,7 +274,7 @@ What it cannot do yet, or not well enough:
 - **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 83 of 100 so far. Of the runs it loses, three in four end at a boss.
 - **The other fourteen decks.** Their player has had far less practice. On instinct it wins 22% of its Gold runs, against 60% on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
-- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges and the Gold Stickers. For winning with every deck on Gold Stake there is no plan yet.
+- **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges, the Gold Stickers, and a win with every deck on Gold Stake. The other unlocks it only lists, with how to get them.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.
 - **Other mods.** It only knows the cards of the game itself. With mods that add cards or change them, its advice does not hold.
 - **Languages.** It only speaks English.

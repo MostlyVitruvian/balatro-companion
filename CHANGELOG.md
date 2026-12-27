@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.42, 27 December 2026
+
+- **The long road.** A new page under Unlocks for everything that takes many runs: every deck on every stake, the Gold Stickers and the challenges, in the game's own pictures, with what is done and what comes next. Pick a deck there, and the companion goes for it. It says which stake is next and whether the run you are in counts, and the game's New Run menu opens at that deck and stake. On Gold Stake it takes the stickers along.
+- **The Autopilot can walk it.** With every deck as the goal, and set to go on when a run ends, it starts the next step by itself: up to Gold with one deck, then on with the next. Choose the Oracle's strong start once, and every run of that series begins with one.
+- The new player of the other fourteen decks helps in the challenges too. Over all twenty of them it wins 54% on instinct, instead of 50% (700 runs of each). The odds beside each challenge are up to date.
+- With Riff-Raff in your row a second free slot is now a good reason to sell a joker you do not need, because Riff-Raff brings two.
+- Séance has its picture in the Lab.
+
 ## 0.41, 27 December 2026
 
 - **The other fourteen decks play any hand.** Until now the card player went for Flushes whatever the deck, because it learnt on the Checkered Deck, where nearly every hand is one. On every other deck it now also plays Pairs, Straights, Full Houses and the rest, whichever does most for the run. The shop advice values a build by the hand it plays best, so a planet, a joker or a voucher for that hand counts for what it is worth. The AI for these decks has practised this for eight hours. On instinct it now wins 21.6% of its Gold Stake runs instead of 18.4%, over the same 14,000 runs, and it got better or stayed level on every single deck.
