@@ -2,6 +2,11 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.45, 27 December 2026
+
+- **You can see at once whether the answer is final.** "Best so far" and "Best move" looked almost the same, and the moment one became the other was easy to miss. While it is still looking, the panel is blue, a light runs round it, and the frames round the cards are broken lines. When the answer stands, the frames close, the panel flashes and turns green, and "Best move" gets a tick.
+- If it changes its mind on a second look, the new move lights up for a moment.
+
 ## 0.44, 27 December 2026
 
 - **A cheap joker is worth its dollar again.** A Rental for $1 sells for the dollar it costs, so buying it and selling it again changes nothing. Since 0.40 such a joker therefore had to be clearly ahead before it was recommended, and that went too far: with Supernova for $1 in the shop, which made every Flush three times as strong, it said "Reroll". That would have cost about 6 runs in 100. A joker that makes your hands stronger right now is a purchase like any other again.
