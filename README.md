@@ -44,7 +44,7 @@ The other fourteen decks have a player of their own with far less practice, so e
 
 **What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Every version is tested for that: on thousands of saved positions everything hidden is swapped for something else, and the advice has to stay the same to the last digit. Three things are different, and each of them is up to you:
 
-- Unlock mode reads the seed of your run to find what you still need.
+- Unlock mode reads the seed of your run to find what you still need. It also asks whether you want to keep a Legendary joker for its Gold Sticker, and then plays around it.
 - Oracle picks the seed of your next run.
 - Head start looks at what the game is about to deal, only to begin thinking about it sooner. It never uses that for its advice, and the menu has a switch for it.
 
@@ -83,24 +83,34 @@ In a blind, your choices are the cards themselves:
 
 ### Score: how does this hand add up?
 
-![A Flush taken apart, card by card, with the jokers that act on each](pictures/score.png)
+![Every kind of hand with what it scores, and one of them taken apart card by card](pictures/score.png)
 
 *The cards, jokers and buttons in these pictures are stand-ins. In the game you see the real ones, taken from your running game.*
 
-Select the cards you want to play and press the left stick. The hand is put together in front of you in five steps: what it starts with, every card in the order it scores, what counts while you hold it, every joker from left to right, and the total. Under each card stands everything that happens on it and who is behind it. The last step shows what each joker is worth to this very hand.
+The strip across the top shows every kind of hand you can make: its planet, its level, what it scores with your jokers, and how often it is among the cards you are dealt. In a blind it shows the best of each kind you could play right now. The shoulder buttons turn from one to the next.
 
-One press shows the same hand with your cards and jokers in their best order. In a shop, the page takes an average hand of your deck apart, before and after the move you are looking at.
+Below it, that hand is put together in front of you in five steps: what it starts with, every card in the order it scores, what counts while you hold it, every joker from left to right, and the total. Each step says what chips times mult come to so far, and how many times bigger the score got. Under each card stands everything that happens on it and who is behind it. The last step shows what each joker is worth to this very hand.
 
-### Worth, and This run
+To see your own hand, select the cards you want to play and press the left stick.
+
+One press shows the same hand with your cards and jokers in their best order. In a shop, the page takes a typical hand of your deck apart, before and after the move you are looking at.
+
+### Worth, This run and Your runs
 
 - **Worth.** In any shop: what each of your jokers adds to your chance to win, what a dollar, a level, a slot, a hand or a discard more would bring, which jokers would help most if they turned up, and whether another reroll pays.
 - **This run: luck or play.** Your chance to win at every decision, how much of the way was luck, and what your own moves cost you. It lists the decisions that mattered most, the biggest strokes of luck and your dearest moves. It also shows your cushion: how much bigger every blind could be before you win only two runs in three. It goes on in endless, and when the run is over, the left stick opens this page too.
+
+- **Your runs.** Every run you have played with the companion, the luckiest on top, or the latest. Each keeps its curve, its lowest point, how much luck did for it and what your own moves cost.
 
 ![What things are worth to one run, played out on the same luck](pictures/worth.png)
 
 ![A whole run: the chance to win at every decision, and what moved it](pictures/run.png)
 
 *A Gold Stake run on the Checkered Deck, won by the Autopilot on 25 December.*
+
+![All runs, the luckiest on top, with the curve of the one that is chosen](pictures/runs.png)
+
+*These runs are made up, to show the page.*
 
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 

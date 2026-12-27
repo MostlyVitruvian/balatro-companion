@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.47, 27 December 2026
+
+- **Keep a joker to the end, whatever it costs.** On Gold Stake, when you hold a Legendary joker that has no Gold Sticker yet, unlock mode asks whether you want to win with it, and says what that does to your chance. If you do, it is never up for sale again in that run, and every simulated game keeps it too, so all other advice fits. For any other joker: point at it and open the menu.
+- **It knows how to use Perkeo.** Perkeo copies a card you hold every time you leave a shop. The AI met him so rarely that it had never learnt to hold one back: it used every planet at once, and then sold him. Now it buys a Jupiter to keep (or Justice, Death, The Hermit, Temperance), uses the copies, and tells you when to drag Blueprint next to him.
+- **A Legendary joker is not sold without a word.** If something else really does more for you, it now says so, and why.
+- **Score, for every kind of hand.** The page was all about your Flush. Now a strip across the top shows every kind of hand you can make, each with its planet, its level, what a typical one scores with your jokers and how often it is among the cards you are dealt. The shoulder buttons turn from one to the next, and the page takes that hand apart: chips and mult after every step, what they come to, and how many times bigger the score got. In a blind the strip shows the best of each kind you could play right now. It works the same with all fifteen decks.
+- **Your runs.** A new page keeps every run you play with the companion, the luckiest on top: how much luck did for it, what your own moves cost, the way your chance to win went, the lowest point, and the biggest strokes of luck. The shoulder buttons sort them by date. The runs it had already counted are in it, without their curve.
+- **One size of writing on every page of the Lab.** Headings and text no longer shrink from page to page. A page that is longer than the screen scrolls, with the right stick, the mouse wheel, or up and down where there is nothing to choose.
+- **The curve of a run has its antes right.** An ante that comes twice, after Hieroglyph for example, is labelled twice and explained. Where a part of the run was played on another machine, the line has a gap and says so.
+
 ## 0.46, 27 December 2026
 
 - **The other fourteen decks: 54 of 100 Gold runs, up from 48.** Until now it dealt a few cards on trial and looked up what a build like yours usually makes of a hand. Now a network taught by 1.8 million hands says what the cards in front of you are worth: whether you clear the blind with them, and how many hands you will have left. (198 of 370 runs, looking ahead. On instinct 23% instead of 22%, and a little better at almost every stake.)
