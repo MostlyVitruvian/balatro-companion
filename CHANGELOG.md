@@ -2,6 +2,20 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.46, 27 December 2026
+
+- **The other fourteen decks: 54 of 100 Gold runs, up from 48.** Until now it dealt a few cards on trial and looked up what a build like yours usually makes of a hand. Now a network taught by 1.8 million hands says what the cards in front of you are worth: whether you clear the blind with them, and how many hands you will have left. (198 of 370 runs, looking ahead. On instinct 23% instead of 22%, and a little better at almost every stake.)
+- **Why this card and not another.** When a Tarot or Spectral card goes on one of your cards, the explanation now says why that one gets it: "When you play a hand, your 2 of Spades stays behind more often than the King, because you play high cards first." To know that, it plays the round to come 600 times and counts how often each card is played, held and thrown away. Where the longer games cannot tell two cards apart, the card that does most for it is chosen. Until now that was left to chance, so The Devil could go on a 6 with a 2 beside it.
+- **The Soul comes first.** It lay in an Arcana Pack, in a run that was as good as won, and the companion called every card there equally good and said nothing about it. Nobody leaves a Legendary joker lying when it costs him nothing, since it can be had in no other way. Now it is the best move whenever the run can afford it, with the joker that makes way for it.
+- **Unlock mode sees Legendary jokers coming.** It reads the seed for the one The Soul brings in your run, but it stopped looking at ante 4. Now it always looks one ante ahead of you, and it says so when The Soul lies on the table. Without unlock mode, a note tells you which of the five you still lack.
+- **A promise is kept after the sale, too.** "Take The High Priestess, selling The Sun": once The Sun was sold, it said "Take Strength". The card you have sold something for now stays first, unless something is clearly better by then. And in an Arcana Pack it waits for the last card of your hand before it says anything.
+- **Two explanations that missed the point.** With Burnt Joker you throw a whole Flush away on purpose, because the first hand you discard in a round goes up a level for good. It said "None of these cards belong together". And when you break up a weak Flush to look for a stronger one, it says so.
+- **The frames sit on the cards again.** The game bends every card a little towards the cursor, and the frame now bends with it. A frame round a button no longer runs across the tooltip of a joker.
+- **It thinks about a fifth faster.** What each of your cards does with your jokers is worked out once, not again for every hand it tries. In hands, the same time holds more games.
+- When you sell Luchador during a boss blind, it knows that the boss is switched off. Until now it went on planning the rest of that blind as if the boss were still at work.
+- At Amber Acorn, where your jokers lie in an order you cannot change yet, it puts the cards in the order that suits that one.
+- The graph of the blinds ahead now says where its bosses come from. It only knows the boss of the ante you are in, as you do. Later ones are drawn at the usual size.
+
 ## 0.45, 27 December 2026
 
 - **You can see at once whether the answer is final.** "Best so far" and "Best move" looked almost the same, and the moment one became the other was easy to miss. While it is still looking, the panel is blue, a light runs round it, and the frames round the cards are broken lines. When the answer stands, the frames close, the panel flashes and turns green, and "Best move" gets a tick.
