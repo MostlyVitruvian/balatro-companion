@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.44, 27 December 2026
+
+- **A cheap joker is worth its dollar again.** A Rental for $1 sells for the dollar it costs, so buying it and selling it again changes nothing. Since 0.40 such a joker therefore had to be clearly ahead before it was recommended, and that went too far: with Supernova for $1 in the shop, which made every Flush three times as strong, it said "Reroll". That would have cost about 6 runs in 100. A joker that makes your hands stronger right now is a purchase like any other again.
+- The rule against needless sales had the same weakness: what took the place of the sale could be much worse than something else on offer. Now it is always the best move that is left, and a rule of this kind can only decide where the moves are close.
+- **It keeps its word.** When it says "You want this too" about a second card, that card comes next, unless something is clearly better by then.
+- **Big decisions look like it, and say why.** "Big decision" and "Run-defining" are a badge now, at the right of "Best move". Below the explanation you read what hangs on it: which blind would become the problem, what it asks for, and what your hands make by then with the move and without it.
+- **Updates in one go.** When an update came with a new AI player, it took two: first the last full package, then, after a restart, the newest version. Now both are put together at once.
+- **One press restarts the game at the main menu too.** When a new version is there, click the right stick (or F6, or the button). Balatro starts again without the intro and is back at the menu.
+- **The log can travel with your save.** A new switch in the settings, off unless you turn it on: a copy of the companion's log and of the last ten positions is kept beside your save game, so that Steam Cloud can take it to your other computers.
+
 ## 0.43, 27 December 2026
 
 - **Close hands are decided with more care.** One odd discard at The Manacle, an 8 of Spades thrown away while digging for Spades, led to three faults. Together they cost about one Gold run in 100:

@@ -70,7 +70,7 @@ In a blind, this page tells you how it is going instead: how far you are, with w
 - **Your choices.** How often each one goes on to win. Up and down take you from one to the next, and each says why it is better or worse.
 - **What you gain and what you give up.** Every figure is an experiment: the same games are played again, on the same luck, without that one thing. The white line is the margin of error.
 - **What it changes at once.** An average hand, your money, and how many such hands the next boss takes.
-- **How much it matters.** Run-defining, big, a little, or hardly at all: by how many of 100 runs the next best choice would lose. While you play, the panel marks the two biggest kinds, so you know when to slow down.
+- **How much it matters.** Run-defining, big, a little, or hardly at all: by how many of 100 runs the next best choice would lose. While you play, the two biggest kinds get a badge in the panel, so you know when to slow down, and a sentence on what hangs on it: which blind would become the problem, and by how much.
 - **How sure it is.** How many games are behind it, and whether the runner-up is really worse.
 
 When you are safe and would win with any of them, the choices are played out once more with every blind several times as big, so that you still see which one leaves you strongest. The page says so when it does.
@@ -267,7 +267,7 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 
 ## Updates
 
-Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. Most updates are about 6 MB; only when the AI has learned something new are they larger. It only downloads; nothing about your game is sent. The menu has a switch for it, under Settings. What is new in each version is in the [changelog](CHANGELOG.md).
+Whenever Balatro starts, the companion looks here for a newer version, fetches it in the background and uses it from the next start on. One press restarts the game, and you are back where you were, in the middle of a run as well. Most updates are about 6 MB; only when the AI has learned something new are they larger. It only downloads; nothing about your game is sent. The menu has a switch for it, under Settings. (Another switch, off unless you turn it on, keeps a copy of the companion's log beside your save, so that Steam Cloud can take it to your other computers.) What is new in each version is in the [changelog](CHANGELOG.md).
 
 ## Work in progress
 
