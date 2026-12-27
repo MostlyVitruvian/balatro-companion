@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.48, 27 December 2026
+
+- **Canio is played as he should be.** He gains X1 Mult for every face card that is destroyed, and the AI used The Hanged Man on low cards. Now it destroys Jacks, Queens and Kings for him, puts Glass on them, and lets Trading Card take them. In the same Gold runs, with Canio joining at ante 4 and kept to the end, that wins 80 of 100 instead of 63. (398 runs. Without him: 69.)
+- **All five Legendary jokers were put to the test that way.** Yorick 94 of 100, Triboulet 83, Chicot 75. For Triboulet, Strength now turns a Jack into a Queen and leaves your Kings alone.
+- **"Keeping Perkeo to the end" shows for a few seconds and then goes.** It stays in the menu, and when you point at the joker.
+
 ## 0.47, 27 December 2026
 
 - **Keep a joker to the end, whatever it costs.** On Gold Stake, when you hold a Legendary joker that has no Gold Sticker yet, unlock mode asks whether you want to win with it, and says what that does to your chance. If you do, it is never up for sale again in that run, and every simulated game keeps it too, so all other advice fits. For any other joker: point at it and open the menu.
