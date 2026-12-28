@@ -2,6 +2,22 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.58, 28 December 2026
+
+Nearly all of this comes from one evening of play.
+
+- **Six Spectral cards never came up among the choices:** Familiar, Grim, Incantation, Immolate, Sigil and Ouija. They don't ask you to pick a card, and a check that drops pointless moves took that to mean they do nothing. They are weighed, advised and shown in the Lab like all the others now.
+- **The Hermit waits for the right moment.** Free money used to come first, whatever the moment. Now it works out what you own after the next blind if you use The Hermit now, and what you own if you wait. So it no longer goes with $5 in hand, right before The Ox takes everything, or as the last card Perkeo could copy.
+- **The Ox.** What you still have when you meet it is gone with your first Flush, so it is spent in the shop before. Before the blind and in it you are told that your money goes, and whether anything else you hold could beat it.
+- **A finished hand is not thrown away on a coin toss.** If playing your Flush and throwing it away come out the same in the simulated games, you play it. If throwing it away really is better, it says why: what the Flush would bring, what you still need, and what it lacks.
+- **Madness.** The explanations know that it destroys one of your other jokers when a Small or Big Blind starts, and a joker that would be destroyed anyway may be sold first. If you want to keep a joker for its Gold Sticker, you are told that Madness would have to go, what that does to your chance to win, and asked again if it costs you a lot.
+- **A joker that costs what it sells for** no longer comes first because the simulated games buy it and sell it again.
+- **Which cards a Tarot goes on.** Some ways to use it were ruled out at a glance, before a single game had been played for them. With one Hanged Man that cost 5 wins of 100: it wanted to destroy the Ace of Spades and the King of Hearts instead of the 2 and the 3 of Spades. Now every way starts level and is played out. Where the games see no difference, the card gets it that makes most of it: a Gold card belongs on one you keep, not on the Ace you play.
+- **$400 at once, after the win.** In endless saving no longer costs you anything that counts, so there the $400 comes first.
+- **Several copies of a card, some of them Negative:** the one that takes up a slot is used first, and it says so.
+- **Rearranging jokers before you leave a shop:** every joker shows its place in the new row, not just two of them.
+- **Lines about a goal go away again.** "Going for Yorick" is said once and then makes room. What there is to do comes up as a step when its time has come.
+
 ## 0.57, 28 December 2026
 
 - **Every deck has its own list.** The Lab's page about your deck now shows it for all fifteen: what the deck changes, and which jokers and vouchers are worth finding early, in the middle and late in a run. For the other fourteen that was tried out at 15,891 random shops. [All of it on one page](DECKS.md).
