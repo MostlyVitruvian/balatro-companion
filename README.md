@@ -16,7 +16,7 @@ How good is it? These are simulated Gold Stake runs. It has practised most on th
 
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
-| On instinct alone, without looking ahead | 60% (8,956 of 15,000) | 27% (2,061 of 7,700) |
+| On instinct alone, without looking ahead | 60% (8,956 of 15,000) | 28% (2,163 of 7,700) |
 | Looking ahead, with as much thinking time as in your game | 83% (196 of 235) | 54% (198 of 370) |
 | The same on Orange Stake | 91% (136 of 150) | not measured yet |
 | The same on Purple Stake | not measured yet | 73% (407 of 560) |
@@ -26,9 +26,9 @@ And by stake, all on instinct alone:
 | | White | Red | Green | Black | Blue | Purple | Orange | Gold |
 |---|---|---|---|---|---|---|---|---|
 | Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 60% |
-| The other fourteen decks | 95% | 94% | 82% | 78% | 69% | 47% | 38% | 27% |
+| The other fourteen decks | 95% | 95% | 82% | 79% | 69% | 48% | 38% | 28% |
 
-Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
+Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far, and on the other fourteen decks version 0.51 has taught it what a hand is worth when some of its cards are hidden.
 
 The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Version 0.50 brought twelve more hours of practice and better hands against The Mouth, The Eye, Crimson Heart and Cerulean Bell. Each figure for the Checkered Deck comes from 6,000 runs (Gold 15,000), each for the other decks from 3,500 (Purple and Gold 7,700). The runs that look ahead are from 0.46 (Gold) and 0.49 (Purple).
 

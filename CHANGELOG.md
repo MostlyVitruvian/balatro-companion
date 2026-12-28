@@ -2,6 +2,19 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.51, 28 December 2026
+
+- **Better hands when cards lie face down,** on the other fourteen decks. The Fish, The Mark, The House and The Wheel hide cards from you, and from the companion too. Until now it played those rounds as if it could judge every card in the hand. It has now learnt from 73,000 rounds what a hand is worth when some of it is hidden, and it no longer counts a round as won because of a card nobody has seen. In rounds that are still open it clears The Fish 80 of 100 times at a glance, up from 73, The Mark 76, up from 73, The House and The Wheel 87, up from 86 and 84. Over whole runs that makes 48 of 100 on Purple instead of 47, and 28 of 100 on Gold instead of 27.
+- **A round of bug hunting.** The game plays whole runs with random moves, and every move is checked against what the companion expected of it. That check now also covers the size of your hand, the tags you hold and what The Ox looks at, and it turned up a handful of old mistakes:
+  - Ghost Deck: Spectral cards for sale in the shop were taken for cards that do nothing. Now they are weighed like everything else.
+  - Hit the Road gains X0.5 Mult for every Jack you throw away. The companion forgot that as soon as the cards were gone, so it showed too low a score and too low a chance for the rest of the round.
+  - Juggle Tag: it gives you three more cards in hand for one round. The companion didn't count them when it worked out how many new cards you would draw.
+  - A Foil, Holographic, Polychrome or Negative Tag goes on the first joker without an edition. When a shop has none, the tag waits, and a reroll may bring one, free of charge. The companion now knows that and says it.
+  - Ankh can't be used while every joker slot is taken. It no longer suggests that.
+  - The Ox goes by the hand you had played most when the last boss fell, not by the count as it stands now.
+  - A Perishable Mime or To the Moon already stops working at the end of its last round, before your Gold cards and the interest are paid.
+  - Prices are read again when they change, for example after you sell Astronomer.
+
 ## 0.50, 28 December 2026
 
 - **Ready for the other fourteen decks.** Most of what it says was written with the Checkered Deck in mind: Hearts, Spades and Flushes. The Autopilot has now played every other deck, and what the companion said about 400 of those shops, packs and hands has been read line by line. It goes by the hand you really build on, the suits in your deck, and how each deck works: $2 a hand and no interest on the Green Deck, Chips and Mult averaged on the Plasma Deck, no face cards in the Abandoned Deck. When you keep a pair, or need a Jack or a 3 for a Straight, it says so.
