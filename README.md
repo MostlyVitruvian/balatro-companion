@@ -271,9 +271,9 @@ Click the right stick for the menu, or press F6, or tap the panel. Four tiles, a
 |---|---|
 | **Play** | How it helps you. Card Counter tells you the best move. Coach lets you play and only speaks up when a move cost you something. Autopilot plays by itself; press any button and you are back in charge. |
 | House Rules | Rules of your own, such as no rerolls or common jokers only. The advice keeps to them. |
-| Oracle | Picks the seed of your next run, so that something you want is in one of its first shops: a joker of your choice, a legendary one, or simply the strongest start it can find. |
+| Oracle | Picks the seed of your next run, so that something you want is in one of its first shops: a joker of your choice, a legendary one, or simply the strongest start it can find. For a few unlocks it finds a run that has them in its first minute. |
 | **Lab** | Everything behind the advice: your run as a whole, this move, how a hand adds up, what things are worth, and what if. The left stick or F7 opens it as well. See [the Lab](#the-lab). |
-| **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. Before you go for one, it says what that costs the run and where the run would most likely end. |
+| **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. Before you go for one, it says what that costs the run and where the run would most likely end. Goals can run side by side: $400 at once next to a joker you keep for its Gold Sticker, for example. |
 | The long road | Every deck on every stake, the Gold Stickers and the challenges: what is done, and what comes next. Pick a deck, and it goes for that one, stake after stake. The Autopilot can walk the whole road by itself. |
 | **Settings** | |
 | Explanations | Why a move is the best one, for your deck and in this situation. |

@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.54, 28 December 2026
+
+- **$400 at once, by putting money by.** Until now unlock mode knew one way to Nest Egg and Satellite: Double Tags on the Anaglyph Deck. There is a second one now, and any run can turn out to have it. Every Hermit you hold is $20 the moment you use it, and Perkeo makes more of them after every shop. The companion plays the rest of your run through on the same luck twice, once as usual and once by a player who saves up. When that gets there often enough, it says so, with how often it works and what it does to your chance to win. It does the same when you simply have a lot of money.
+  - Say yes, and it saves for you. While Perkeo has shops enough before him, today's Hermits may still go where they help you win. From then on it keeps them all, and once they are enough it tells you to use them in one go.
+- **More than one goal at a time.** The $400 goes beside any other goal: a joker you keep for its sticker, the Gold Stickers, every deck on Gold Stake, or an unlock.
+- **Blueprint and Perkeo.** Perkeo copies a card you hold whenever you leave a shop, and Blueprint or Brainstorm copies Perkeo, if it stands in the right place. That was one sentence among the reasons for leaving. Now it stands in gold above the move, like any other order of your jokers, the two are marked, and leaving without it is held back once. The Autopilot does it too.
+- **Two unlocks in a minute, with the Erratic Deck.** The seed decides which 52 cards that deck is made of. So the Oracle can look for a run that begins with thirty Diamonds, which unlocks Rough Gem on the spot, or for one that deals you four 7s of Clubs in the first hand, for Seeing Double. Of all it finds it takes the one where the joker itself is for sale soonest.
+- **The Oracle knows every deck.** On the Zodiac and the Ghost Deck the shops held something else than it had promised, because it reckoned with a plain deck: no third card in the shop, no Spectral cards for sale. It also forgot the Yellow Deck's $10. All fifteen are now checked against the first moment of a real run.
+- **Many cards in hand.** With more than eight Tarots, Planets and Spectrals held, those at the end of the row were not seen. Now one of every kind is always counted.
+
 ## 0.53, 28 December 2026
 
 - **A better player for the other fourteen decks.** On instinct it wins 30 of 100 Gold runs, up from 28, and 51 of 100 on Purple, up from 48. Two things did that:
