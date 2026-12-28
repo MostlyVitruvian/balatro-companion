@@ -16,24 +16,25 @@ How good is it? These are simulated Gold Stake runs. It has practised most on th
 
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
-| On instinct alone, without looking ahead | 60% (8,956 of 15,000) | 23% (3,228 of 14,000) |
+| On instinct alone, without looking ahead | 60% (8,956 of 15,000) | 27% (2,061 of 7,700) |
 | Looking ahead, with as much thinking time as in your game | 83% (196 of 235) | 54% (198 of 370) |
 | The same on Orange Stake | 91% (136 of 150) | not measured yet |
+| The same on Purple Stake | not measured yet | 73% (407 of 560) |
 
 And by stake, all on instinct alone:
 
 | | White | Red | Green | Black | Blue | Purple | Orange | Gold |
 |---|---|---|---|---|---|---|---|---|
 | Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 60% |
-| The other fourteen decks | 94% | 91% | 78% | 73% | 62% | 42% | 32% | 23% |
+| The other fourteen decks | 95% | 94% | 82% | 78% | 69% | 47% | 38% | 27% |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far.
 
-The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Each figure for the Checkered Deck comes from 6,000 runs (Gold 15,000), each for the other decks from 2,800 (Orange 5,600, Gold 14,000).
+The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Version 0.50 brought twelve more hours of practice and better hands against The Mouth, The Eye, Crimson Heart and Cerulean Bell. Each figure for the Checkered Deck comes from 6,000 runs (Gold 15,000), each for the other decks from 3,500 (Purple and Gold 7,700). The runs that look ahead are from 0.46 (Gold) and 0.49 (Purple).
 
 **These figures are lower than they used to be here.** Up to version 0.38 they came from practice runs, in which six of ten lost blinds may be tried again. That is good for learning and wrong for a table of win rates, and it was not mentioned. Since 0.39 a lost blind ends the run, as in the game. The figures for looking ahead were measured that way all along.
 
-**Does the chance it shows come true?** I held every chance it gave in whole Gold runs against what became of the run. A run in good shape was judged to the point, but one in trouble looked better than it was: of the runs it gave 55%, only 38% were won. Since version 0.38 what you read is put right. Version 0.43 does that by the stage of the run as well, from runs that are played exactly as in your game, and it holds for Orange runs that were not used for it.
+**Does the chance it shows come true?** I held every chance it gave in whole Gold runs against what became of the run. A run in good shape was judged to the point, but one in trouble looked better than it was: of the runs it gave 55%, only 38% were won. Since version 0.38 what you read is put right. Version 0.43 does that by the stage of the run as well, from runs that are played exactly as in your game, and it holds for Orange runs that were not used for it. For the other fourteen decks it was checked against 560 whole Purple runs, and there it had been a little too careful: where it said 73%, 76% were won. Since 0.50 that is put right as well.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-dark.svg">
@@ -190,7 +191,7 @@ It started on the evening of 21 December without having played a single run. Eac
   <img alt="Gold Stake runs won with each deck, before practice on the other decks and now. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-light.svg">
 </picture>
 
-It learnt on the Checkered Deck first. The other decks share a second player that has only had a few hours of practice so far, so there is a lot left to gain.
+It learnt on the Checkered Deck first. The other decks share a second player that began on 23 December. This chart stops at version 0.20; the table at the top is newer.
 
 <details>
 <summary>The numbers</summary>
@@ -286,7 +287,7 @@ Whenever Balatro starts, the companion looks here for a newer version, fetches i
 What it cannot do yet, or not well enough:
 
 - **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 83 of 100 so far. Of the runs it loses, three in four end at a boss.
-- **The other fourteen decks.** Their player has had far less practice. Looking ahead it wins 54 of 100 Gold runs so far, against 83 on the Checkered Deck.
+- **The other fourteen decks.** Their player has had far less practice. Looking ahead it wins 73 of 100 Purple runs and 54 of 100 Gold runs so far, against 83 Gold runs on the Checkered Deck.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
 - **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges, the Gold Stickers, and a win with every deck on Gold Stake. The other unlocks it only lists, with how to get them.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.

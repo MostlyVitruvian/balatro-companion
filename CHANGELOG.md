@@ -2,6 +2,23 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.50, 28 December 2026
+
+- **Ready for the other fourteen decks.** Most of what it says was written with the Checkered Deck in mind: Hearts, Spades and Flushes. The Autopilot has now played every other deck, and what the companion said about 400 of those shops, packs and hands has been read line by line. It goes by the hand you really build on, the suits in your deck, and how each deck works: $2 a hand and no interest on the Green Deck, Chips and Mult averaged on the Plasma Deck, no face cards in the Abandoned Deck. When you keep a pair, or need a Jack or a 3 for a Straight, it says so.
+- **A stronger player for them.** Twelve hours of practice on three machines, and better hands against four bosses. On instinct it wins 47 of 100 Purple runs instead of 42, and 27 of 100 Gold runs instead of 23.
+  - The Mouth: before the first hand it weighs every kind of hand you could hold on to for the rest of the blind. It clears 90 of 100 at a glance, up from 80.
+  - The Eye: every kind of hand counts only once there, so it works out which one to use up now and which to keep. 90 of 100, up from 87.
+  - Crimson Heart: after every hand another joker is switched off. When it is the one that matters, a cheap hand now brings it back. 79 of 100, up from 73.
+  - Cerulean Bell: every move is judged with the forced card in it. 87 of 100, up from 83.
+  - In a hand of yours it looks ahead, and there it was nearly that good before. What gets better is everything it finds out by playing on at a glance: shops, packs, and the chance it shows.
+- **73 of 100 Purple runs, looking ahead.** That is version 0.49 with the other fourteen decks, 560 whole runs, 40 with each deck. The Zodiac Deck does best with 36 of 40, the Plasma Deck worst with 22.
+- **The chance it shows on those decks is checked now.** It was held against the same 560 runs. It had been a little too careful: where it said 73, 76 were won. That is put right.
+- **It really makes the best choice when everything wins.** With a strong build, several moves clear the blind almost every time, and it had to pick by a hair's breadth. Now it thinks about such a hand again as if the blind were twice, four or eight times as big, until one move stands out. With Burnt Joker, for example, a weak Flush is thrown away for the level instead of being played.
+- **Canio stays on the other decks, too.** All 150 jokers were tried on them as well, in 56,000 quick runs. He was the only one sold too early. In runs he joins he now wins about 8 of 100 more.
+- **Observatory keeps the planet of the hand you play,** not always Jupiter.
+- **Money jokers say what they pay.** "Cloud 9 pays you $4 after every round, one for every 9 in your deck. It has earned back its price after two rounds." Until now it named what was left over at some later boss.
+- Smaller things it said wrongly: a price where there was none, "costs you nothing" for a card with a price, a Rental sold without saying why, a joker that already lies in the shop named as what a pack may bring, a hand called weak that was only played to draw new cards, and no word about what a card outside your suits is good for when it has a Gold or a Purple Seal.
+
 ## 0.49, 28 December 2026
 
 - **Every joker checked for what happened to Perkeo and Canio.** Each of the 150 joined 150 to 200 quick Gold runs at ante 3, and each run was also played without it. Apart from those two, no good joker is wasted for want of knowing how to use it. The ones that add most when they join at that point: Yorick, Hologram, Baseball Card, Cavendish, Constellation, Blueprint, Brainstorm and Burnt Joker.
