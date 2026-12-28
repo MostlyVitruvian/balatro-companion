@@ -17,7 +17,7 @@ How good is it? These are simulated Gold Stake runs. It has practised most on th
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
 | On instinct alone, without looking ahead | 61% (6,661 of 11,000) | 30% (2,328 of 7,700) |
-| Looking ahead, with as much thinking time as in your game | 83% (196 of 235) | 54% (198 of 370) |
+| Looking ahead, with as much thinking time as in your game | 83% (196 of 235) | 60% (417 of 700) |
 | The same on Orange Stake | 91% (136 of 150) | not measured yet |
 | The same on Purple Stake | not measured yet | 73% (407 of 560) |
 
@@ -30,7 +30,7 @@ And by stake, all on instinct alone:
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far, and on the other fourteen decks version 0.51 has taught it what a hand is worth when some of its cards are hidden.
 
-The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Since version 0.53 it sees at once which deck it is on, which hands it makes there and what the deck is full of, for everything it weighs. In a close choice, a second network has a say. Each figure for the Checkered Deck comes from 6,000 runs (Gold 11,000), each for the other decks from 2,800 (Purple and Gold 7,700). The runs that look ahead are from 0.46 (Gold) and 0.49 (Purple).
+The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Since version 0.53 it sees at once which deck it is on, which hands it makes there and what the deck is full of, for everything it weighs. In a close choice, a second network has a say. Each figure for the Checkered Deck comes from 6,000 runs (Gold 11,000), each for the other decks from 2,800 (Purple and Gold 7,700). The runs that look ahead are from 0.53 (Gold, 50 with each deck) and 0.49 (Purple). With version 0.46 the other decks won 54% of them on Gold.
 
 **These figures are lower than they used to be here.** Up to version 0.38 they came from practice runs, in which six of ten lost blinds may be tried again. That is good for learning and wrong for a table of win rates, and it was not mentioned. Since 0.39 a lost blind ends the run, as in the game. The figures for looking ahead were measured that way all along.
 
@@ -293,7 +293,7 @@ Whenever Balatro starts, the companion looks here for a newer version, fetches i
 What it cannot do yet, or not well enough:
 
 - **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 83 of 100 so far. Of the runs it loses, three in four end at a boss.
-- **The other fourteen decks.** Their player has had far less practice. Looking ahead it wins 73 of 100 Purple runs and 54 of 100 Gold runs so far, against 83 Gold runs on the Checkered Deck.
+- **The other fourteen decks.** Their player has had far less practice. Looking ahead it wins 73 of 100 Purple runs and 60 of 100 Gold runs so far, against 83 Gold runs on the Checkered Deck. Yellow and Blue do best on Gold with 78 and 76, Plasma and Black worst with 36 and 30.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
 - **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges, the Gold Stickers, and a win with every deck on Gold Stake. The other unlocks it only lists, with how to get them.
 - **Mac and Linux.** It runs on the Steam Deck and on Windows. There is a first Mac version, but nobody has tried it inside the game yet. Desktop Linux has not been tried either.

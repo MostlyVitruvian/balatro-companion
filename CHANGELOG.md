@@ -2,6 +2,14 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.55, 28 December 2026
+
+- **The log in the Steam Cloud holds more.** The copy beside your save has the last sixty positions now instead of the last ten, in the same space. One position is much like the one before, so what repeats is only stored once.
+- **Launchers.** A launcher that starts Balatro can work together with the companion. It passes a folder in the variable `GAME_MODS_NOTES`:
+  - With a folder `send` in it, the companion puts what is new in its log there: every five minutes, and when you close the game. Its menu then also offers "Flag this move", for a move that looks odd to you. That adds what the companion said and a picture of the screen, at once. The companion itself sends nothing anywhere.
+  - With a file `restarts.txt` in it, "Restart now" after an update goes through the launcher.
+- **The other fourteen decks, measured again.** Looking ahead as it does in your game, version 0.53 won 417 of 700 Gold runs with them, 50 with each deck. That makes 60 of 100, up from 54 with version 0.46. The Lab's page about your deck shows it for each.
+
 ## 0.54, 28 December 2026
 
 - **$400 at once, by putting money by.** Until now unlock mode knew one way to Nest Egg and Satellite: Double Tags on the Anaglyph Deck. There is a second one now, and any run can turn out to have it. Every Hermit you hold is $20 the moment you use it, and Perkeo makes more of them after every shop. The companion plays the rest of your run through on the same luck twice, once as usual and once by a player who saves up. When that gets there often enough, it says so, with how often it works and what it does to your chance to win. It does the same when you simply have a lot of money.
