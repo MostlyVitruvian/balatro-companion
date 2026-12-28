@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.52, 28 December 2026
+
+- **The House and The Mark on the Checkered Deck.** The judge that weighs your hands on that deck now knows what a hand is worth when some of its cards lie face down. It has learnt that from 88,000 rounds. In rounds that are still open it clears The House 93 of 100 times at a glance, up from 90, and The Mark 89, up from 86. The Fish and The Wheel stay where they were.
+- **Nine more jokers for that judge.** Brainstorm, Hit the Road, Invisible Joker and six others have to be unlocked first, and the judge of the Checkered Deck had never met them. Now it has.
+- **All twenty challenges checked move by move,** the same way as the decks: about 3,000 random moves, each compared with what the companion expected. The only difference was in Luxury Tax. With $50 or more you hold no cards at all, and that ends the run. The companion reckoned with one card.
+
 ## 0.51, 28 December 2026
 
 - **Better hands when cards lie face down,** on the other fourteen decks. The Fish, The Mark, The House and The Wheel hide cards from you, and from the companion too. Until now it played those rounds as if it could judge every card in the hand. It has now learnt from 73,000 rounds what a hand is worth when some of it is hidden, and it no longer counts a round as won because of a card nobody has seen. In rounds that are still open it clears The Fish 80 of 100 times at a glance, up from 73, The Mark 76, up from 73, The House and The Wheel 87, up from 86 and 84. Over whole runs that makes 48 of 100 on Purple instead of 47, and 28 of 100 on Gold instead of 27.
