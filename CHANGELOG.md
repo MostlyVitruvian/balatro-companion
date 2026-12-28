@@ -2,6 +2,12 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.49, 28 December 2026
+
+- **Every joker checked for what happened to Perkeo and Canio.** Each of the 150 joined 150 to 200 quick Gold runs at ante 3, and each run was also played without it. Apart from those two, no good joker is wasted for want of knowing how to use it. The ones that add most when they join at that point: Yorick, Hologram, Baseball Card, Cavendish, Constellation, Blueprint, Brainstorm and Burnt Joker.
+- **Perkeo: only what really helps is kept back for him.** That is Jupiter, Justice or Death. At normal blinds, copies of The Hermit and Temperance win no more runs, so those are used right away again.
+- **Which card a Tarot goes on, tested.** For 2,938 picks from Gold runs every way was played on 256 times. Playing it through beats the plain rule, which is how the companion already chooses. The tie-break that came with 0.46 is only right for The Devil, The Magician, Trance and Medium, so it stays with those four.
+
 ## 0.48, 27 December 2026
 
 - **Canio is played as he should be.** He gains X1 Mult for every face card that is destroyed, and the AI used The Hanged Man on low cards. Now it destroys Jacks, Queens and Kings for him, puts Glass on them, and lets Trading Card take them. In the same Gold runs, with Canio joining at ante 4 and kept to the end, that wins 80 of 100 instead of 63. (398 runs. Without him: 69.)
