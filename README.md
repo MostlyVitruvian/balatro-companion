@@ -16,7 +16,7 @@ How good is it? These are simulated Gold Stake runs. It has practised most on th
 
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
-| On instinct alone, without looking ahead | 60% (8,956 of 15,000) | 28% (2,163 of 7,700) |
+| On instinct alone, without looking ahead | 61% (6,661 of 11,000) | 30% (2,328 of 7,700) |
 | Looking ahead, with as much thinking time as in your game | 83% (196 of 235) | 54% (198 of 370) |
 | The same on Orange Stake | 91% (136 of 150) | not measured yet |
 | The same on Purple Stake | not measured yet | 73% (407 of 560) |
@@ -25,12 +25,12 @@ And by stake, all on instinct alone:
 
 | | White | Red | Green | Black | Blue | Purple | Orange | Gold |
 |---|---|---|---|---|---|---|---|---|
-| Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 60% |
-| The other fourteen decks | 95% | 95% | 82% | 79% | 69% | 48% | 38% | 28% |
+| Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 61% |
+| The other fourteen decks | 97% | 95% | 84% | 80% | 72% | 51% | 42% | 30% |
 
 Four bosses deal cards face down. Up to version 0.17 the AI knew what those cards were, and that was worth 5 to 6 points on instinct. Since 0.18 it plays without that help, and these numbers are measured that way. Practice on those bosses has won back about 2 of the points so far, and on the other fourteen decks version 0.51 has taught it what a hand is worth when some of its cards are hidden.
 
-The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Version 0.50 brought twelve more hours of practice and better hands against The Mouth, The Eye, Crimson Heart and Cerulean Bell. Each figure for the Checkered Deck comes from 6,000 runs (Gold 15,000), each for the other decks from 3,500 (Purple and Gold 7,700). The runs that look ahead are from 0.46 (Gold) and 0.49 (Purple).
+The other fourteen decks have a player of their own with far less practice, so expect less from it there. Since version 0.41 it plays any kind of hand: Pairs, Straights and Full Houses as well as Flushes. Since version 0.46 a network of its own, taught by 1.8 million hands, tells it what the cards in front of you are worth. Since version 0.53 it sees at once which deck it is on, which hands it makes there and what the deck is full of, for everything it weighs. In a close choice, a second network has a say. Each figure for the Checkered Deck comes from 6,000 runs (Gold 11,000), each for the other decks from 2,800 (Purple and Gold 7,700). The runs that look ahead are from 0.46 (Gold) and 0.49 (Purple).
 
 **These figures are lower than they used to be here.** Up to version 0.38 they came from practice runs, in which six of ten lost blinds may be tried again. That is good for learning and wrong for a table of win rates, and it was not mentioned. Since 0.39 a lost blind ends the run, as in the game. The figures for looking ahead were measured that way all along.
 
@@ -113,6 +113,12 @@ One press shows the same hand with your cards and jokers in their best order. In
 
 *These runs are made up, to show the page.*
 
+### This deck: what works here?
+
+![The Checkered Deck: the jokers worth finding early, in the middle and late, the best vouchers, and how often the deck is won](pictures/deck.png)
+
+What your deck changes, how often it is won on each stake, which hands its winning runs play, and in which ante the others end. For the Checkered Deck the page also shows which jokers and vouchers are worth finding, early, in the middle and late in a run. The other fourteen decks get theirs as soon as it has been measured.
+
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 
 ### The reference book
@@ -184,37 +190,37 @@ Point at another card, and it tells you why that one is not better. After it has
   <img alt="Gold Stake runs won, from the first minutes of practice to the current version. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/time-light.svg">
 </picture>
 
-It started on the evening of 21 December without having played a single run. Each dot is a version of it. On instinct, the first ones are as measured at the time. From Tuesday morning on, every version was played again on 25 December under the same conditions, without seeing face-down cards, so they can be compared with each other. All of them were still measured with those second tries, so they stand about seven points too high. They are being played again without.
+It started on the evening of 21 December without having played a single run. Each dot is a version of it. On instinct, the first seven are as measured at the time, with the second tries of practice, so they stand a few points too high. From Tuesday morning on, every version was played again on 28 December under the same conditions: a lost blind ends the run, and cards that lie face down stay unknown. The figures for looking ahead are as measured at the time; the first three are from before it lost sight of face-down cards.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-dark.svg">
   <img alt="Gold Stake runs won with each deck, before practice on the other decks and now. The numbers are in the table below" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-light.svg">
 </picture>
 
-It learnt on the Checkered Deck first. The other decks share a second player that began on 23 December. This chart stops at version 0.20; the table at the top is newer.
+It learnt on the Checkered Deck first. The other decks share a second player that began on 23 December.
 
 <details>
 <summary>The numbers</summary>
 
-Gold Stake runs won on instinct, with the second tries of practice (see above):
+Gold Stake runs won on instinct:
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
-| Checkered | 56% | 67% | 15,000 |
-| Blue | 23% | 37% | 1,500 |
-| Yellow | 23% | 36% | 1,500 |
-| Zodiac | 19% | 33% | 1,500 |
-| Anaglyph | 18% | 33% | 1,500 |
-| Magic | 16% | 30% | 1,500 |
-| Red | 18% | 30% | 1,500 |
-| Ghost | 12% | 26% | 1,500 |
-| Painted | 12% | 25% | 1,500 |
-| Nebula | 13% | 24% | 1,500 |
-| Erratic | 14% | 23% | 1,500 |
-| Green | 10% | 22% | 1,500 |
-| Abandoned | 10% | 22% | 1,500 |
-| Plasma | 6% | 14% | 1,500 |
-| Black | 6% | 13% | 1,500 |
+| Checkered | 50% | 61% | 11,000 |
+| Zodiac | 11% | 41% | 550 |
+| Blue | 16% | 40% | 550 |
+| Yellow | 16% | 37% | 550 |
+| Anaglyph | 10% | 37% | 550 |
+| Red | 10% | 37% | 550 |
+| Magic | 12% | 35% | 550 |
+| Ghost | 8% | 30% | 550 |
+| Painted | 9% | 30% | 550 |
+| Abandoned | 7% | 28% | 550 |
+| Erratic | 10% | 27% | 550 |
+| Green | 7% | 24% | 550 |
+| Nebula | 8% | 23% | 550 |
+| Plasma | 4% | 17% | 550 |
+| Black | 3% | 16% | 550 |
 
 Every version and every deck: [history.csv](stats/history.csv)
 

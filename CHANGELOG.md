@@ -2,6 +2,18 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.53, 28 December 2026
+
+- **A better player for the other fourteen decks.** On instinct it wins 30 of 100 Gold runs, up from 28, and 51 of 100 on Purple, up from 48. Two things did that:
+  - It sees at once which deck it is on. One player plays all fourteen, and nothing told it straight away that a joker is worth something else on one deck than on another: on the Plasma Deck it kept Marble Joker for whole runs. Now it weighs every joker, card, voucher and pack by the deck, by the hands you make on it, by the ranks and suits the deck is full of, and by what is about to happen. It has practised a day with that.
+  - A second opinion. When several choices look nearly alike, the network that judges positions has a say as well. The two make different mistakes, so together they are right more often. On the Checkered Deck, where both have practised far longer, that brings nothing, so it plays there as before.
+- **A page about your deck in the Lab.** What the deck changes, how often it is won on each stake, which hands winning runs play on it, and in which ante the others end. For the Checkered Deck also which jokers and vouchers are worth finding: early, in the middle and late. The other decks get that as soon as it has been measured.
+- **House rules on those decks.** Any house rule at all, even "no skipping", made the companion reckon as if you could only play Flushes there. In quick runs without skips that cost 6 of 100.
+- **Two of the same card.** When you held two of the same card, its first impression of your choices was off, and more so with every decision. That happened on the Magic Deck from the first blind on, because you start with two copies of The Fool there, and in every run with Perkeo. The error was nearly the same for every choice, and the longer look ahead doesn't use that figure, so it seldom led to another move.
+- **It no longer sells a card for a dollar without a reason.** Reasons are: you need the slot, the dollar is just what you lack for something, or Campfire or Gift Card. On the other decks that alone wins half a run in 100.
+- **The Hanged Man is kept for Canio,** as long as there are face cards to destroy.
+- **The history of its win rate is measured anew.** Every version since 22 December has been played again under today's conditions: a lost blind ends the run, and cards that lie face down stay unknown. So the line on the front page stands lower than it used to, and its dots can be compared.
+
 ## 0.52, 28 December 2026
 
 - **The House and The Mark on the Checkered Deck.** The judge that weighs your hands on that deck now knows what a hand is worth when some of its cards lie face down. It has learnt that from 88,000 rounds. In rounds that are still open it clears The House 93 of 100 times at a glance, up from 90, and The Mark 89, up from 86. The Fish and The Wheel stay where they were.
@@ -30,7 +42,7 @@ Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, u
   - Crimson Heart: after every hand another joker is switched off. When it is the one that matters, a cheap hand now brings it back. 79 of 100, up from 73.
   - Cerulean Bell: every move is judged with the forced card in it. 87 of 100, up from 83.
   - In a hand of yours it looks ahead, and there it was nearly that good before. What gets better is everything it finds out by playing on at a glance: shops, packs, and the chance it shows.
-- **73 of 100 Purple runs, looking ahead.** That is version 0.49 with the other fourteen decks, 560 whole runs, 40 with each deck. The Zodiac Deck does best with 36 of 40, the Plasma Deck worst with 22.
+- **73 of 100 Purple runs, looking ahead.** That is version 0.49 with the other fourteen decks, 560 whole runs, 40 with each deck. The Blue Deck does best with 36 of 40, the Black Deck worst with 22.
 - **The chance it shows on those decks is checked now.** It was held against the same 560 runs. It had been a little too careful: where it said 73, 76 were won. That is put right.
 - **It really makes the best choice when everything wins.** With a strong build, several moves clear the blind almost every time, and it had to pick by a hair's breadth. Now it thinks about such a hand again as if the blind were twice, four or eight times as big, until one move stands out. With Burnt Joker, for example, a weak Flush is thrown away for the level instead of being played.
 - **Canio stays on the other decks, too.** All 150 jokers were tried on them as well, in 56,000 quick runs. He was the only one sold too early. In runs he joins he now wins about 8 of 100 more.
