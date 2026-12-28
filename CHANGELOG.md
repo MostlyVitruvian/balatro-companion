@@ -2,6 +2,19 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.57, 28 December 2026
+
+- **Every deck has its own list.** The Lab's page about your deck now shows it for all fifteen: what the deck changes, and which jokers and vouchers are worth finding early, in the middle and late in a run. For the other fourteen that was tried out at 15,891 random shops. [All of it on one page](DECKS.md).
+- **Better reasons with the other decks.** 112 positions of those decks were read through, sentence by sentence, and what read oddly is mended:
+  - A card you hold and can use for nothing is no reason against buying something else. What stands against it is the step after that, and this is what it names now.
+  - It says what you gain by doing without: 3 Mult for Red Card when you take nothing from a pack, and the money Delayed Gratification pays for discards you save.
+  - When a hand makes Spare Trousers, Runner, Square Joker or Wee Joker grow, it says so.
+  - Four Fingers and Turtle Bean no longer "change little right now". They make your hand easier to complete from the next hand on.
+  - When a pair is thrown away and a lower one kept, it names the joker that wants it so.
+  - One sentence could end in "and there is no undefined here". A sentence with a hole in it is left out from now on.
+- **Of two hands that both win, the stronger one.** On the Painted Deck it said Two Pair, with a Full House in hand. Both beat the blind and it made no difference to the run, but nobody would play it that way.
+- **Nothing free is left lying.** When a pack holds a level, some money or an improvement that can do no harm, it is taken, unless the games see something against it.
+
 ## 0.56, 28 December 2026
 
 - **The log in the Steam Cloud holds more.** The copy beside your save has the last sixty positions now instead of the last ten, in the same space. One position is much like the one before, so what repeats is only stored once.

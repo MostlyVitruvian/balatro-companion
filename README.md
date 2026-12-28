@@ -117,13 +117,15 @@ One press shows the same hand with your cards and jokers in their best order. In
 
 ![The Checkered Deck: the jokers worth finding early, in the middle and late, the best vouchers, and how often the deck is won](pictures/deck.png)
 
-What your deck changes, how often it is won on each stake, which hands its winning runs play, and in which ante the others end. For the Checkered Deck the page also shows which jokers and vouchers are worth finding, early, in the middle and late in a run. The other fourteen decks get theirs as soon as it has been measured.
+For whichever deck you play: what it changes, which jokers and vouchers are worth finding early, in the middle and late in a run, how often it is won on each stake, which hands its winning runs play, and in which ante the others end.
 
 What these numbers rest on: they are worked out for the position in front of you, from nothing you could not see yourself, and they come with their margin of error. They are measured with the companion's own quick player, so where that plays a style badly, they are off as well.
 
 ### The reference book
 
 **[What every card is worth](BOOK.md):** every joker, Tarot card, Planet card, voucher, tag and boss, in runs won of 100 on Gold Stake with the Checkered Deck. Not counted from runs that happened to have the card, but tried out: at a random shop the run is played on twice on the same luck, once with the card bought and once without. By ante, with a free slot and with full ones, and with a margin of error.
+
+**[Every deck and its own list](DECKS.md):** the same for the other fourteen decks, from 15,891 random shops. Some of it you would guess: Photograph loses three points on the Abandoned Deck, which has no face cards. Some of it you might not: on the Plasma Deck, Arrowhead and Bull gain two points, because there Chips are as good as Mult.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="stats/book-dark.svg"><img alt="What a joker is worth on Gold Stake" src="stats/book-light.svg"></picture>
 
@@ -305,7 +307,7 @@ What it cannot do yet, or not well enough:
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
 1. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
-2. The reference book for more decks, and once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
+2. The lists for the other decks once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
 3. More practice for the other decks.
 4. An Oracle that knows everything a run will hold and plans all of it.
 5. A hunt for the highest score the game can count to.
