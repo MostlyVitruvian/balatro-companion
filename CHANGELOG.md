@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 0.63, 29 December 2026
+
+- Explanations name the hands you really play in this run, not the one the deck plays most.
+- The win chance was a little too modest with the Checkered Deck. Now it fits.
+- If a Tarot card goes first, the reason for the next step counts it in.
+- A dozen odd sentences are mended. The proofreader found them with the other decks.
+
 ## 0.62, 29 December 2026
 
 - The numbers for dragging cards sit on the right cards again.

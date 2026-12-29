@@ -22,7 +22,7 @@ Gold Stake runs won, in the simulator:
 |---|---|---|
 | At a glance, without thinking ahead | 61% (6,661 of 11,000) | 30% (2,328 of 7,700) |
 | Thinking ahead, the AI by itself | 83% (196 of 235) | 60% (417 of 700) |
-| **The whole companion, exactly as in your game** (0.61) | **94%** (61 of 65) | being measured |
+| **The whole companion, exactly as in your game** (0.61) | **94%** (81 of 86) | being measured |
 
 By stake, at a glance:
 
@@ -77,7 +77,7 @@ Every chance it gave in whole runs is held against what became of the run.
   <img alt="The chance shown against the runs won from there. The numbers are in stats/shown.csv" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/shown-light.svg">
 </picture>
 
-Since 0.61 it plays better than it thinks, so for now the number is on the low side.
+In 0.61 and 0.62 the companion had got better than it thought, so its number was too low with the Checkered Deck. 0.63 puts that right.
 
 ## How it is checked
 
