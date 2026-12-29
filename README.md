@@ -8,7 +8,7 @@ It runs entirely on your own machine, never changes a file of the game, and work
 
 Nobody told it which jokers are good. It found out by playing. Two neural networks, about ten million numbers between them, played Gold Stake runs in a fast simulator of the game. At one decision after another, the options were tried against each other on the same luck, and the networks learnt from which one got further.
 
-On your turn it uses that experience twice. The networks pick out the moves worth considering. Then the companion plays on from each of them, hundreds of quick games for a single decision and all on the same luck, and compares where they lead. A close call gets more games than a clear one. On a PC the answer is mostly there within a second, on a Steam Deck it takes a little longer. You see the move that came out best, how often it wins, and why. If it was close, it goes on looking while you read, and plays the moves still in question on to the very end of the run. Until then the panel stays blue and the frames round the cards are broken lines. When the answer stands, the frames close, the panel turns green, and "Best move" gets a tick.
+On your turn it uses that experience twice. The networks pick out the moves worth considering, and in a hand every set of cards you could play or throw away gets its chance, a few hundred of them, narrowed down in two quick rounds. Then the companion plays on from each move that is left, hundreds of quick games for a single decision and all on the same luck, and compares where they lead. A close call gets more games than a clear one. On a PC the answer is mostly there within a second, on a Steam Deck it takes a little longer. You see the move that came out best, how often it wins, and why. If it was close, it goes on looking while you read, and plays the moves still in question on to the very end of the run. Until then the panel stays blue and the frames round the cards are broken lines. When the answer stands, the frames close, the panel turns green, and "Best move" gets a tick.
 
 ![The panel while it is still looking, and when the answer is final](pictures/panel.png)
 
@@ -306,7 +306,7 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. The referee. The complete companion, with everything that stands between the AI and your screen, plays whole runs on its own, through the night. Every move is held against rules no good player breaks, the costliest decisions get a second look with far more games, and every chance it shows is compared with what became of the run. What it finds gets mended.
+1. The referee, part two. Since 29 December the complete companion, with everything that stands between the AI and your screen, plays whole runs on its own, through the night, and every hand it calls a win is checked. What it finds gets mended. Next, the costliest decisions get a second look with far more games, and every chance it shows is compared with what became of the run.
 2. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
 3. The lists for the other decks once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
 4. More practice for the other decks.

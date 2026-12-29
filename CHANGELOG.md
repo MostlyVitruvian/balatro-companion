@@ -2,6 +2,16 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.60, 29 December 2026
+
+- **It looks at every hand there is.** For each hand the AI used to pick a dozen or two promising moves and play those out. Now it starts from every set of cards you could play or throw away, a few hundred of them, and the best ones are played out like the others. Over 1,100 simulated Gold runs each way that wins 77 of 100 where it won 72 before (with quick shops in both). Some of what it finds: on the last hand against Violet Vessel, a plain 9 in place of a Lucky 3, because six more Chips are just enough 22 times in 100 instead of 10. Three weak cards played instead of two, for one more new card. A weak hand first, so that a joker grows, when the winning one is safe.
+- **"Why not the King?"** If a card that looks better stays in your hand, it says how often you would clear the blind with it, and what makes the other one better.
+- **If you could simply win, there has to be a reason not to.** Whenever something else is advised, both ways are played to the end of the blind and compared by what you have then: "When the blind is over, Vampire is X0.1 Mult stronger than if you win at once." If nothing is stronger, richer or safer, you play the winning hand.
+- **The referee is at work,** and it has earned its place in the first night. The complete companion plays whole Gold runs on its own, and every hand it calls a win has to be one. Of the first 1,800, 8 were not, for two reasons, and both are mended:
+  - **The right order, whenever a win hangs on it.** "Clears the blind" was true for the best order of your cards, but if there was luck in the score (a Lucky card, Misprint), it went by the average when it decided whether to ask you to drag them. Now it counts how often the hand wins just as the cards lie.
+  - **A Tarot you still hold does not count as used.** With The Lovers in your slots it could tell you to play four Spades and a Heart as a Flush.
+- **Cards that go along** without scoring are explained, and so are Vampire's meals, a better Flush that waits for Card Sharp's X3, and why Green Joker makes small hands better than discards.
+
 ## 0.59, 29 December 2026
 
 - **Explanations answer questions now.** Where there is more than one point to make, each of them stands under the question it answers, in its own colour: What does it do? Why on the K♣? What do you gain? Why not The Lovers? If there is only one thing to say, it is simply said, as before.
