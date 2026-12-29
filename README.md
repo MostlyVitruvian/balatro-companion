@@ -306,13 +306,14 @@ What it cannot do yet, or not well enough:
 
 Roughly in this order, and without dates: each part comes out once it has been tested.
 
-1. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
-2. The lists for the other decks once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
-3. More practice for the other decks.
-4. An Oracle that knows everything a run will hold and plans all of it.
-5. A hunt for the highest score the game can count to.
-6. Puzzles for the Coach: positions in which the best move is easy to miss.
-7. The Mac version.
+1. The referee. The complete companion, with everything that stands between the AI and your screen, plays whole runs on its own, through the night. Every move is held against rules no good player breaks, the costliest decisions get a second look with far more games, and every chance it shows is compared with what became of the run. What it finds gets mended.
+2. Questions in your own words. The Lab answers a set of questions already. As an extra you can install, it will take any question you type or say, find out which of its experiments answers it, and run that.
+3. The lists for the other decks once more with a player who makes ordinary mistakes, to see which cards only pay if you play them perfectly.
+4. More practice for the other decks.
+5. An Oracle that knows everything a run will hold and plans all of it.
+6. A hunt for the highest score the game can count to.
+7. Puzzles for the Coach: positions in which the best move is easy to miss.
+8. The Mac version.
 
 ## Good to know
 

@@ -2,6 +2,17 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.59, 29 December 2026
+
+- **Explanations answer questions now.** Where there is more than one point to make, each of them stands under the question it answers, in its own colour: What does it do? Why on the K♣? What do you gain? Why not The Lovers? If there is only one thing to say, it is simply said, as before.
+- **A Royal Flush gets its name, and it is on fire.** So are Five of a Kind, Flush House and Flush Five, those in blue. The flames are the ones the game draws under a big score.
+- **"Why not ..?" always comes with a reason.** It could praise the other card and leave it at that.
+- **Your Flushes stay your Flushes.** On the Checkered Deck the words spoke of "your Straight Flushes" as soon as that hand had a higher level than your Flush, and everything they said about jokers and bosses went by it.
+- **A joker that is only worth its money.** If you take one from a pack just to sell it again, it says so, and what the money is for. And if all a purchase does is push out another joker, the advice is simply to sell that one.
+- **Madness.** How long you will have a joker is said about the one you take, not about the one you leave.
+- **Which card goes where.** If a card has to lie to the right of a certain other one, that one is named: "Drag 8♥ (plain) to the right of 8♥ (Lucky) first." Before, it said "to the right of the others".
+- **A first time in a run** (the first reroll, the first skip) is explained by what has changed since, and nothing else.
+
 ## 0.58, 28 December 2026
 
 Nearly all of this comes from one evening of play.
