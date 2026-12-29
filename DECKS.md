@@ -1,10 +1,6 @@
 # Every deck and its own list
 
-What a joker or a voucher is worth depends on the deck. These lists are measured for each of the other fourteen decks on Gold Stake, from 15,891 random shops: the run is played on from there twice on the same luck, once with the card bought and once without. The Checkered Deck has [the reference book](BOOK.md) to itself.
-
-**How to read it.** "+5" means that five more of 100 runs are won with it, bought at its usual price at a random shop of those antes. Every joker was tried in about 1,000 shops of every deck. A figure is good to about one point (19 times in 20), and part of it comes from what the same joker is worth with the other decks, because that steadies it. "What it changes" only lists what clearly stands apart.
-
-**What it is not.** The runs are played on by the AI on instinct. With these decks it wins 30 of 100 Gold runs that way, and 60 when it looks ahead.
+What the jokers and vouchers are worth with each of the other fourteen decks on Gold Stake: "+5" means that five more of 100 runs are won with it, bought at a random shop of those antes. Measured like [the reference book](BOOK.md), in 15,891 shops, and good to about one point.
 
 ## How often each deck is won
 

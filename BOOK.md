@@ -1,12 +1,8 @@
 # The reference book
 
-What a card is worth, in runs won of 100. For the **Checkered Deck on Gold Stake**, from 17,600 experiments.
+What a card is worth with the **Checkered Deck on Gold Stake**: "+5.0" means that five more of 100 runs are won with it.
 
-**How it is measured.** The AI plays Gold runs. At a random shop the run is stopped, and one card is put on the table at its usual price. Then the run is played on from there twice: once with the card bought, once without, on exactly the same luck. The difference is what the card was worth there. Every joker, Tarot card, Planet card, voucher, tag and boss goes through this at every stop, 13,200 shops and 4,400 blinds so far.
-
-**What it is not.** It is not a count of how often runs with a card were won. A run that is doing well gets to buy more, so good runs are full of cards that did nothing for them. Here the same run is played with and without.
-
-**How to read it.** "+5.0" means: of 100 runs, five more are won with it. "±" is how far luck may still move the figure. Antes 1–2, 3–5 and 6–8 show when it is worth having. An empty cell is one that is not known well enough yet. The runs are played on by the AI on instinct, which plays Flushes with this deck, so a card for Straights or Pairs looks bad here and may be fine elsewhere.
+These are experiments, not tallies. At a random shop the run is played on twice on the same luck, once with the card bought and once without, 17,600 times in all. "±" is how far luck may still move the figure, and an empty cell is one that is not known well enough. The runs are played on by the AI at a glance, and with this deck it plays Flushes, so a card for Straights or Pairs may be better than it looks here.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="stats/book-dark.svg"><img alt="What a joker is worth on Gold Stake" src="stats/book-light.svg"></picture>
 
