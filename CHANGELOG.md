@@ -2,6 +2,13 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.62, 29 December 2026
+
+- **The numbers for dragging cards sit on the right cards.** When the order of your cards matters and a loose card had just been swapped for one that earns you more, the numbers could land on other cards. The referee found it on its first runs with the Anaglyph Deck, where the Autopilot kept dragging the same five cards without end. It had been in there since 0.60.
+- **Every deck on Gold Stake, in a better order.** Once one deck has Gold Stake, the others climb side by side: all of them get to Purple Stake before any goes on to Orange and Gold. A deck you pick yourself still comes first.
+- **The referee plays all fifteen decks now.** It also notices when the companion asks for the same thing over and over, so a fault like the first one can't hide any more.
+- In the Lab, "How sure is it?" could say "NaN% sure" for a hand. Now it gives the number.
+
 ## 0.61, 29 December 2026
 
 - **An exam for every new version.** The referee has recorded thousands of shop decisions from the companion's own Gold runs. For more than 1,200 of them every option there was has now been played on to the end of the run, up to 400 times each, so it is known which answer is right and what the others cost. From now on every version has to answer them before it goes out. What this one says is worth about 6 more runs in 100 than what was played, give or take 3. These are the reasons:
