@@ -2,6 +2,12 @@
 
 [Back to the front page](README.md)
 
+## The panel
+
+![The panel while it is still looking, and when the answer is final](pictures/panel.png)
+
+It frames the cards, highlights the button to press and gives you the reason. Until the answer is final, the panel stays blue and the frames are broken lines. If the order of your cards matters, they carry numbers.
+
 ## The menu
 
 Click the right stick, press F6 or tap the panel.

@@ -2,7 +2,7 @@
 
 **An AI that taught itself to play Balatro, sitting inside the game with you.** It shows you the best move and tells you why.
 
-![The panel in the game: still looking, and with the final answer](pictures/panel.png)
+![A hand in ante 8: five cards framed and numbered in the order to play them, the button to press, and the reason beside it](pictures/hand_on_table.png)
 
 It runs on your own Steam Deck or Windows PC, leaves the game's files alone and keeps itself up to date.
 
