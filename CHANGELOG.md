@@ -2,6 +2,17 @@
 
 Newest first. Percentages are simulated Gold Stake runs on the Checkered Deck, unless it says otherwise. "On instinct" means without looking ahead, which is how the AI is measured from one version to the next.
 
+## 0.61, 29 December 2026
+
+- **An exam for every new version.** The referee has recorded thousands of shop decisions from the companion's own Gold runs. For more than 1,200 of them every option there was has now been played on to the end of the run, up to 400 times each, so it is known which answer is right and what the others cost. From now on every version has to answer them before it goes out. What this one says is worth about 6 more runs in 100 than what was played, give or take 3. These are the reasons:
+  - **It looks further in shops.** What a joker is worth often shows only after several blinds, and until now only two or three moves were played out that far. Now it is every move that could still be the best one. In ante 8 all of them are played to the end of the run.
+  - **Small sales and purchases.** Two of its own rules of thumb kept it from selling a joker "without need" and from buying something small. Both ways were played to the end, 1,600 decisions of them, and the rules cost about 2 runs in 100. Now they only hold when the run is as good as won.
+  - **Which joker makes room.** If your slots are full, it tries out which one to sell for a new joker. Before, it went by a glance.
+- **The win chance is an honest one now.** Once the best move is clear, the rest of your run is played from there, 256 times on a PC, and that makes up half of the number. In 0.60 it was still too kind to runs in trouble: of the runs it gave 70%, 54% were won.
+- **Two alike, one of them face down.** At The Fish it took for granted which of two equal cards it could not see. It was the only one of more than 2,000 hands called a win that did not win.
+- "It is F as well" was meant to say Foil. That slipped in with 0.60.
+- The Emperor and The High Priestess give you one card, not two, if you only have room for one, and now it says so.
+
 ## 0.60, 29 December 2026
 
 - **It looks at every hand there is.** For each hand the AI used to pick a dozen or two promising moves and play those out. Now it starts from every set of cards you could play or throw away, a few hundred of them, and the best ones are played out like the others. Over 1,100 simulated Gold runs each way that wins 77 of 100 where it won 72 before (with quick shops in both). Some of what it finds: on the last hand against Violet Vessel, a plain 9 in place of a Lucky 3, because six more Chips are just enough 22 times in 100 instead of 10. Three weak cards played instead of two, for one more new card. A weak hand first, so that a joker grows, when the winning one is safe.

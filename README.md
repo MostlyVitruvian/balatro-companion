@@ -17,7 +17,8 @@ How good is it? These are simulated Gold Stake runs. It has practised most on th
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
 | On instinct alone, without looking ahead | 61% (6,661 of 11,000) | 30% (2,328 of 7,700) |
-| Looking ahead, with as much thinking time as in your game | 83% (196 of 235) | 60% (417 of 700) |
+| Looking ahead, the AI by itself | 83% (196 of 235) | 60% (417 of 700) |
+| **The whole companion, exactly as it plays in your game** (version 0.60) | **79%** (98 of 124) | not measured yet |
 | The same on Orange Stake | 91% (136 of 150) | not measured yet |
 | The same on Purple Stake | not measured yet | 73% (407 of 560) |
 
@@ -42,6 +43,8 @@ The other fourteen decks have a player of their own with far less practice, so e
 </picture>
 
 **Is what it says true?** Two tests before every version look for mistakes. One holds thousands of its sentences against the plain facts of the position: prices, slots, odds, suits. In the other, a player that presses buttons at random plays whole runs in the real game, and after every single move the game is compared with what the companion expected: score, money, levels, jokers and every card in the deck.
+
+**Does it play the way it should?** Since version 0.60 there is a referee. The complete companion, with every rule that stands between the AI and your screen, plays whole Gold runs on its own, and every hand it calls a win has to be one. That is where the 79% in the table come from, and it is the figure that counts. Since version 0.61 every version also has to sit an exam: more than 1,200 shop decisions from those runs, for which every option has been played on to the end of the run up to 400 times. So it is known which answer is right and what the others cost.
 
 **What it can see.** The advice goes by what you can see too, and works with the odds like you do. It does not look at the seed, the order of your deck, what is in a pack before you open it, or what a face-down card is. Every version is tested for that: on thousands of saved positions everything hidden is swapped for something else, and the advice has to stay the same to the last digit. Three things are different, and each of them is up to you:
 
@@ -294,7 +297,7 @@ Whenever Balatro starts, the companion looks here for a newer version, fetches i
 
 What it cannot do yet, or not well enough:
 
-- **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. Looking ahead it wins 83 of 100 so far. Of the runs it loses, three in four end at a boss.
+- **Gold Stake.** The aim is 95 runs in 100 on the Checkered Deck. The whole companion wins 79 of 100 so far. Of the runs it loses, three in four end at a boss.
 - **The other fourteen decks.** Their player has had far less practice. Looking ahead it wins 73 of 100 Purple runs and 60 of 100 Gold runs so far, against 83 Gold runs on the Checkered Deck. Yellow and Blue do best on Gold with 78 and 76, Plasma and Black worst with 36 and 30.
 - **Challenges.** It knows the rules of all twenty, but it has only ever practised ordinary runs. On instinct it wins nine in ten of the easy ones, such as Mad World and Rich get Richer, and hardly ever Fragile or Jokerless.
 - **Unlocks.** Unlock mode can lead you to Hit the Road, Golden Ticket, Seeing Double, Cavendish, Brainstorm, Invisible Joker, the legendary jokers, Planet X, Eris, Palette, Illusion, Nest Egg, Rough Gem, Stuntman (100 million chips in one hand), the challenges, the Gold Stickers, and a win with every deck on Gold Stake. The other unlocks it only lists, with how to get them.
