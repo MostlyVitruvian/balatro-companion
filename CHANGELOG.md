@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 0.65, 30 December 2026
+
+- With the other fourteen decks, explanations now count jokers that multiply your Mult. Cavendish, Photograph or a grown Hologram were said to add little.
+- "Why not?" gives the real reason: what comes first and why, what the card would cost you, or that it can do nothing for you as things stand.
+- The Small Blind pays nothing from Red Stake up. On Red, Green and Black Stake the explanations still counted $3 for it.
+- On Gold Stake it asks whether a joker should come along, or stay, for its Gold Sticker, and says what that costs you in win chance. You can set how much is too much, or turn the question off.
+- Hands take about a third less time.
+- When a pair is thrown away, it says what keeping it would come to.
+- About 300 odd sentences are mended. Readers with fresh eyes went through 330 shops and hands, and every card's description was held against the game's own files.
+
 ## 0.64, 30 December 2026
 
 - In difficult shops it plays the doubtful options to the end of the run before it decides. In a first test that wins about 4 more of 100 Gold runs with the other decks.
