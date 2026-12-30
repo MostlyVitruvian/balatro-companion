@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 0.66, 30 December 2026
+
+- With a Lucky card in the hand, the chance shown is now exact. One Lucky card was sometimes called "about three times in ten" where it is two in ten.
+- A card that neither scores nor pays stays in your hand when the hand wins at once.
+- When a blind is as good as won, it only does something unusual if you get something out of it, and it says what.
+- Explanations look at your whole situation: your other jokers, what an edition is worth, your money and your free slots. After a third round of readers, about 400 kinds of sentences are mended.
+- The closer look at difficult shops that came with 0.64 has been measured to the end: it wins about 6 more of 100 Gold runs with the other decks, give or take 2.
+
 ## 0.65, 30 December 2026
 
 - With the other fourteen decks, explanations now count jokers that multiply your Mult. Cavendish, Photograph or a grown Hologram were said to add little.
