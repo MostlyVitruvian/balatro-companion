@@ -42,7 +42,7 @@ It runs on your own Steam Deck or Windows PC, leaves the game's files alone and 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/home-dark.svg">
-  <img alt="Gold Stake runs won, thinking ahead. Checkered Deck: from 53 percent on 22 December to 94 percent. The other fourteen decks: 60 percent" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/home-light.svg">
+  <img alt="Gold Stake runs won, thinking ahead. Checkered Deck: from 53 percent on 22 December to 95 percent. The other fourteen decks: 60 percent" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/home-light.svg">
 </picture>
 
 Nobody told it which jokers are good. Two neural networks found out by playing: more than 60 million decisions in over five million Gold Stake runs. On your turn it plays on from every move worth considering, hundreds of times, and picks the one that wins most.

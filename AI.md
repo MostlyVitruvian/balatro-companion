@@ -22,7 +22,7 @@ Gold Stake runs won, in the simulator:
 |---|---|---|
 | At a glance, without thinking ahead | 61% (6,661 of 11,000) | 30% (2,328 of 7,700) |
 | Thinking ahead, the AI by itself | 83% (196 of 235) | 60% (417 of 700) |
-| **The whole companion, exactly as in your game** (0.61) | **94%** (81 of 86) | being measured |
+| **The whole companion, exactly as in your game** (0.61) | **95%** (100 of 105) | being measured |
 
 By stake, at a glance:
 

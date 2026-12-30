@@ -2,6 +2,19 @@
 
 Newest first.
 
+## 0.64, 30 December 2026
+
+- In difficult shops it plays the doubtful options to the end of the run before it decides. In a first test that wins about 4 more of 100 Gold runs with the other decks.
+- Where several hands would win, it picks the strongest one.
+- The steps of a hand are planned to the end and then stay as they are.
+- On the way to an unlock, the safeguard also holds a move that could cost you the unlock.
+- The unlock box has the look of the best move, in its own colour and with a padlock.
+- Three moving dots while the explanation is being worked out. With the other decks it comes sooner.
+- "Best move" stands once at the top, with the steps below it.
+- With the other decks an explanation says which hand your run is being built on, and why.
+- Better sentences about Telescope, jokers that grow and cards a boss switches off.
+- The Lab's Score page has room for scores of six figures.
+
 ## 0.63, 29 December 2026
 
 - Explanations name the hands you really play in this run, not the one the deck plays most.
