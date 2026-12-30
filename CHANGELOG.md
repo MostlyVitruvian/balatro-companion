@@ -2,6 +2,18 @@
 
 Newest first.
 
+## 0.67, 30 December 2026
+
+- The steps of a hand now really stay put. They could still change after the first one if you had started the game again on a hand you'd stopped at, or if you had rearranged your jokers as told.
+- With the other fourteen decks, the AI that plays ahead knows a good deal more. On instinct it now wins 35 of 100 Gold runs, up from 30, and the advice you see is worked out with it.
+- One card alone can be the best hand, for example with Photograph, Hanging Chad or Scholar. Until now that was only tried when there was nothing else to play.
+- Gold cards and Blue Seals stay in your hand until the blind is over, wherever you can afford it.
+- The Arm takes a level off before the hand counts, The Hook throws away two of the cards you keep, and against The Serpent one card is enough to throw. All three are now played that way.
+- Blueprint and Brainstorm can copy through each other. When both copied the same joker, the score was worked out as if one of them did nothing.
+- In shops, the games it plays ahead now stop after eight blinds instead of at the end of the run. That decides just as well in less time. What it has already played ahead of you counts when you get there, so the next decision comes sooner.
+- Ceremonial Dagger: it says which joker it should destroy, or that it belongs on the far right so that it destroys none.
+- Fixed: Flower Pot and Seeing Double with Smeared Joker or debuffed cards, rounding on the Plasma Deck, what a Negative card sells for, and which voucher is left after a Voucher Tag.
+
 ## 0.66, 30 December 2026
 
 - With a Lucky card in the hand, the chance shown is now exact. One Lucky card was sometimes called "about three times in ten" where it is two in ten.
