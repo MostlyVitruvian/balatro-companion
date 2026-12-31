@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 0.70, 31 December 2026
+
+- The AI has practised on with the other fourteen decks. Thinking ahead it wins about 4 more Gold runs in 100 with them (give or take 2), on instinct 36 instead of 34.
+- Fixed: after you'd used Ouija it went on reckoning with a hand one card too large.
+- Fixed: Ice Cream and Seltzer wear down on a hand the boss doesn't allow, too.
+- Fixed: a very rare crash when a trial hand scored beyond all measure.
+
 ## 0.69, 31 December 2026
 
 - The Lab's "This move" page now shows measured facts in place of written reasons. With a hand on the table: which hands beat the blind after each move, and which joker or special card it all hangs on.

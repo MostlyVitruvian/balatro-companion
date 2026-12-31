@@ -6,20 +6,20 @@ What the jokers and vouchers are worth with each of the other fourteen decks on 
 
 | Deck | Gold, looking ahead | Purple, looking ahead | Gold, on instinct | What winning runs play most |
 |---|--:|--:|--:|---|
-| Yellow | 78% | 85% | 39% | Flush 54, Two Pair 16, High Card 15 |
-| Blue | 76% | 90% | 41% | Flush 51, High Card 19, Pair 16 |
-| Magic | 72% | 75% | 32% | Flush 61, High Card 14, Pair 12 |
-| Anaglyph | 70% | 78% | 38% | Flush 49, Two Pair 18, Pair 16 |
-| Zodiac | 68% | 75% | 38% | Flush 61, High Card 15, Two Pair 13 |
-| Ghost | 64% | 75% | 36% | Flush 54, High Card 18, Pair 15 |
-| Abandoned | 62% | 70% | 27% | Flush 55, Two Pair 16, High Card 11 |
-| Painted | 60% | 75% | 32% | Flush 71, Full House 11, Two Pair 8 |
-| Erratic | 60% | 72% | 28% | Flush 55, High Card 15, Two Pair 14 |
-| Red | 54% | 72% | 30% | Flush 66, High Card 11, Pair 10 |
-| Green | 54% | 65% | 32% | Flush 53, Two Pair 19, High Card 17 |
-| Nebula | 50% | 70% | 24% | Flush 58, High Card 16, Pair 13 |
-| Plasma | 36% | 60% | 20% | Flush 49, High Card 19, Two Pair 15 |
-| Black | 30% | 55% | 20% | Flush 55, Two Pair 16, High Card 14 |
+| Yellow | 78% | 85% | 47% | Flush 54, Two Pair 16, High Card 15 |
+| Blue | 76% | 90% | 50% | Flush 51, High Card 19, Pair 16 |
+| Magic | 72% | 75% | 41% | Flush 61, High Card 14, Pair 12 |
+| Anaglyph | 70% | 78% | 42% | Flush 49, Two Pair 18, Pair 16 |
+| Zodiac | 68% | 75% | 40% | Flush 61, High Card 15, Two Pair 13 |
+| Ghost | 64% | 75% | 37% | Flush 54, High Card 18, Pair 15 |
+| Abandoned | 62% | 70% | 40% | Flush 55, Two Pair 16, High Card 11 |
+| Painted | 60% | 75% | 36% | Flush 71, Full House 11, Two Pair 8 |
+| Erratic | 60% | 72% | 34% | Flush 55, High Card 15, Two Pair 14 |
+| Red | 54% | 72% | 37% | Flush 66, High Card 11, Pair 10 |
+| Green | 54% | 65% | 34% | Flush 53, Two Pair 19, High Card 17 |
+| Nebula | 50% | 70% | 26% | Flush 58, High Card 16, Pair 13 |
+| Plasma | 36% | 60% | 21% | Flush 49, High Card 19, Two Pair 15 |
+| Black | 30% | 55% | 17% | Flush 55, Two Pair 16, High Card 14 |
 
 Looking ahead: 50 Gold runs and 40 Purple runs for each deck, played the way the companion plays in the game. That leaves 7 points of luck either way. The last column: of 100 winning runs from Purple Stake up, in how many that was the hand played most from ante 4 on.
 

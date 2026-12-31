@@ -16,12 +16,12 @@ What you can see. Before every version, everything hidden in thousands of saved 
 
 ## How good is it?
 
-Gold Stake runs won, in the simulator:
+**62% of Gold Stake runs** over all fifteen decks, each counting the same: 95% with the Checkered Deck and 60% with the other fourteen. All of this is measured in the simulator.
 
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
-| At a glance, without thinking ahead | 61% (6,661 of 11,000) | 30% (2,328 of 7,700) |
-| Thinking ahead, the AI by itself | 83% (196 of 235) | 60% (417 of 700) |
+| At a glance, without thinking ahead | 61% (6,661 of 11,000) | 36% (4,503 of 12,600) |
+| Thinking ahead, the AI by itself (0.53) | 83% (196 of 235) | 60% (417 of 700) |
 | **The whole companion, exactly as in your game** (0.61) | **95%** (100 of 105) | being measured |
 
 By stake, at a glance:
@@ -44,20 +44,20 @@ Thinking ahead, the other decks win 73% of their Purple runs (407 of 560). On Go
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
 | Checkered | 50% | 61% | 11,000 |
-| Zodiac | 11% | 41% | 550 |
-| Blue | 16% | 40% | 550 |
-| Yellow | 16% | 37% | 550 |
-| Anaglyph | 10% | 37% | 550 |
-| Red | 10% | 37% | 550 |
-| Magic | 12% | 35% | 550 |
-| Ghost | 8% | 30% | 550 |
-| Painted | 9% | 30% | 550 |
-| Abandoned | 7% | 28% | 550 |
-| Erratic | 10% | 27% | 550 |
-| Green | 7% | 24% | 550 |
-| Nebula | 8% | 23% | 550 |
-| Plasma | 4% | 17% | 550 |
-| Black | 3% | 16% | 550 |
+| Blue | 16% | 50% | 900 |
+| Yellow | 16% | 47% | 900 |
+| Anaglyph | 10% | 42% | 900 |
+| Magic | 12% | 41% | 900 |
+| Zodiac | 11% | 40% | 900 |
+| Abandoned | 7% | 40% | 900 |
+| Ghost | 8% | 37% | 900 |
+| Red | 10% | 37% | 900 |
+| Painted | 9% | 36% | 900 |
+| Green | 7% | 34% | 900 |
+| Erratic | 10% | 34% | 900 |
+| Nebula | 8% | 26% | 900 |
+| Plasma | 4% | 21% | 900 |
+| Black | 3% | 17% | 900 |
 
 Every version and every deck: [history.csv](stats/history.csv)
 
