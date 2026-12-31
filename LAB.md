@@ -37,6 +37,10 @@ How often you beat each boss ahead, whether your hands keep up with the blinds, 
 
 Every figure is an experiment: the same games are played again, on the same luck, without that one thing. The white line is the margin of error. The badge at the top says how much hangs on the choice.
 
+![A hand: what beats the blind after it, and what that hangs on](pictures/movehand.png)
+
+With a hand on the table it shows which hands beat the blind after each move, and what is left of that without a joker or a special card. For packs and rerolls: what usually came out of them.
+
 ### Score: how does this hand add up?
 
 ![Every kind of hand, and one of them taken apart](pictures/score.png)

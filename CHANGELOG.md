@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 0.69, 31 December 2026
+
+- The Lab's "This move" page now shows measured facts in place of written reasons. With a hand on the table: which hands beat the blind after each move, and which joker or special card it all hangs on.
+- For a pack or a reroll it shows what usually came out of it in the games.
+- Every figure on that page says what it is measured against, and the same thing no longer reads differently in two places.
+- Written reasons only appear in the Lab if Explanations are turned on in the settings.
+
 ## 0.68, 31 December 2026
 
 - The panel is down to the next best move and what it adds: "3% more than leaving the shop", "5% more than if you play now". The other options show the same, as +2% or -1%.
