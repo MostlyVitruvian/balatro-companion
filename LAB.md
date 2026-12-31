@@ -6,7 +6,7 @@
 
 ![The panel while it is still looking, and when the answer is final](pictures/panel.png)
 
-It frames the cards, highlights the button to press and gives you the reason. Until the answer is final, the panel stays blue and the frames are broken lines. If the order of your cards matters, they carry numbers.
+It frames the cards, highlights the button to press and tells you what the move adds: here 8% more wins than leaving the shop. Until the answer is final, the panel stays blue and the frames are broken lines. If the order of your cards matters, they carry numbers.
 
 ## The menu
 
@@ -19,7 +19,7 @@ Click the right stick, press F6 or tap the panel.
 | **Play** | Card Counter, Coach or Autopilot. Here you also find Oracle and the House Rules: limits you set yourself, such as no rerolls or common jokers only. The advice keeps to them. |
 | **Lab** | Everything behind the advice. The left stick or F7 opens it as well. |
 | **Unlocks** | What is left of your achievements and collection, and a mode that steers a run towards something you still need. It tells you first what that costs the run. |
-| **Settings** | Explanations, the safeguard (a press that is clearly worse than the best move is held once, and you are told why), the quiz, the head start and the updates. |
+| **Settings** | Explanations (written reasons beside every move, off unless you want them), the safeguard (a press that is clearly worse than the best move is held once), the quiz, the head start and the updates. |
 
 ## The Lab
 
@@ -89,7 +89,7 @@ In Coach mode every move you make is held against the best one. It starts with t
 >
 > **Coach:** That idea does not hold up here. You already had more than $25, and only that much earns interest. The rest does nothing for you until you spend it. Better was: Open the Jumbo Celestial Pack ($6). You hope for Jupiter, which raises your Flush by one level.
 
-In every mode it can tell you why, for your deck and jokers and against the other cards on offer:
+The Lab also puts the reason into words, for your deck and jokers and against the other cards on offer. With Explanations switched on, you read it beside every move:
 
 > **Take Onyx Agate.** Onyx Agate does little for you, because you have no Clubs. But it costs you nothing, and you have the slot. You can sell it again for $3 whenever you like. Mad Joker would do more for your score right now, but it costs you $3 after every round, and you could never sell it.
 

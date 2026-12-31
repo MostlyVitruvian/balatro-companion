@@ -2,6 +2,19 @@
 
 Newest first.
 
+## 0.68, 31 December 2026
+
+- The panel is down to the next best move and what it adds: "3% more than leaving the shop", "5% more than if you play now". The other options show the same, as +2% or -1%.
+- The written reasons are in the Lab now (left stick or F7). To have them beside every move again, turn on Explanations in the settings.
+- Fixed: over an open pack it could name the wrong card to sell, or use a held Tarot that the card from the pack undid again.
+- Fixed: when one drag is enough, it names that one card instead of numbering all five.
+- Unlocks: with full joker slots, it also names the joker to sell over an open pack.
+- Discards go by what your jokers work on, also when every move clears the blind.
+- A hand that wins for certain is played, unless a discard brings you something first.
+- It no longer sells a working joker with nothing to take its place, unless that clearly wins more.
+- Endless: shops take about a quarter of the time, your jokers are kept for the antes to come, and the chance it shows is closer to what really happens.
+- The steps of a hand stay put with The Hanged Man too.
+
 ## 0.67, 30 December 2026
 
 - The steps of a hand now really stay put. They could still change after the first one if you had started the game again on a hand you'd stopped at, or if you had rearranged your jokers as told.
