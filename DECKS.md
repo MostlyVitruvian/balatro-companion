@@ -1,27 +1,27 @@
 # Every deck and its own list
 
-What the jokers and vouchers are worth with each of the other fourteen decks on Gold Stake: "+5" means that five more of 100 runs are won with it, bought at a random shop of those antes. Measured like [the reference book](BOOK.md), in 15,891 shops, and good to about one point.
+What the jokers and vouchers are worth with each of the other fourteen decks on Gold Stake: "+5" means that five more of 100 runs are won with it, bought at a random shop of those antes. Measured like [the reference book](BOOK.md), in 15,891 shops, and good to about one point. That was with the AI before 0.76, which went for Flushes much more; the new one mostly builds on Pairs.
 
 ## How often each deck is won
 
 | Deck | Gold, looking ahead | Purple, looking ahead | Gold, on instinct | What winning runs play most |
 |---|--:|--:|--:|---|
-| Yellow | 78% | 85% | 47% | Flush 54, Two Pair 16, High Card 15 |
-| Blue | 76% | 90% | 50% | Flush 51, High Card 19, Pair 16 |
-| Magic | 72% | 75% | 41% | Flush 61, High Card 14, Pair 12 |
-| Anaglyph | 70% | 78% | 42% | Flush 49, Two Pair 18, Pair 16 |
-| Zodiac | 68% | 75% | 40% | Flush 61, High Card 15, Two Pair 13 |
-| Ghost | 64% | 75% | 37% | Flush 54, High Card 18, Pair 15 |
-| Abandoned | 62% | 70% | 40% | Flush 55, Two Pair 16, High Card 11 |
-| Painted | 60% | 75% | 36% | Flush 71, Full House 11, Two Pair 8 |
-| Erratic | 60% | 72% | 34% | Flush 55, High Card 15, Two Pair 14 |
-| Red | 54% | 72% | 37% | Flush 66, High Card 11, Pair 10 |
-| Green | 54% | 65% | 34% | Flush 53, Two Pair 19, High Card 17 |
-| Nebula | 50% | 70% | 26% | Flush 58, High Card 16, Pair 13 |
-| Plasma | 36% | 60% | 21% | Flush 49, High Card 19, Two Pair 15 |
-| Black | 30% | 55% | 17% | Flush 55, Two Pair 16, High Card 14 |
+| Blue | 94% | 90% | 80% | Pair 84, High Card 15 |
+| Ghost | 90% | 97% | 71% | Pair 90, High Card 9 |
+| Yellow | 81% | 97% | 78% | Pair 85, High Card 13 |
+| Zodiac | 80% | 93% | 68% | Pair 88, High Card 10 |
+| Painted | 77% | 87% | 59% | Pair 88, Two Pair 7, High Card 5 |
+| Magic | 76% | 87% | 66% | Pair 89, High Card 10 |
+| Abandoned | 74% | 76% | 58% | Pair 94, High Card 4 |
+| Red | 71% | 94% | 64% | Pair 91, High Card 7 |
+| Green | 71% | 87% | 64% | Pair 92, High Card 7 |
+| Erratic | 66% | 68% | 55% | Pair 94, High Card 5 |
+| Anaglyph | 62% | 69% | 50% | Pair 93, High Card 6 |
+| Plasma | 62% | 93% | 51% | Pair 89, High Card 11 |
+| Nebula | 61% | 84% | 52% | Pair 90, High Card 9 |
+| Black | 33% | 59% | 26% | Pair 94, High Card 6 |
 
-Looking ahead: 50 Gold runs and 40 Purple runs for each deck, played the way the companion plays in the game. That leaves 7 points of luck either way. The last column: of 100 winning runs from Purple Stake up, in how many that was the hand played most from ante 4 on.
+Looking ahead: 47 to 56 Gold runs and 29 to 34 Purple runs for each deck, played the way the companion plays in the game. That leaves 7 to 8 points of luck either way. On instinct: more than 7,000 runs a deck. The last column: of 100 winning runs from Purple Stake up, in how many that was the hand played most from ante 4 on.
 
 ## Red Deck
 

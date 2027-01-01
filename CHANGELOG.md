@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 0.76, 1 January 2027
+
+- A new AI plays every deck but the Checkered one. It started from nothing and learnt by playing. With those fourteen decks it wins 71 of 100 runs on Gold and 84 of 100 on Purple.
+- It mostly builds on Pairs: a Pair was the hand played most in 91 of 100 of its winning runs. The AI before it went for Flushes.
+- In shops it looks two blinds ahead, and on a PC most answers are there within a second.
+- It can use a held Tarot in the middle of a blind, and it chooses the cards for it itself.
+- It takes over with your next run. A run you have already begun is finished by the AI it began with.
+- The Lab's page "This deck" shows how the new AI does with your deck.
+- In a run that is as good as won it still looks for the best move: it compares the choices against bigger blinds, and sells a joker only where that is clearly better.
+
 ## 0.75, 1 January 2027
 
 - In a run that is going well (about 95% and up), "Looking further" now ends as soon as the games left could hardly change the advice: about 8 seconds in place of 13 on 14 threads. In 5,600 replays of recorded games the advice came out the same 99.8% of the time.
