@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 0.73, 1 January 2027
+
+- When every move wins, it no longer settles for the first one. The moves are played on against much bigger blinds, the closest few to the very end of the run, and the one that holds up best goes first. What gives something away for good (a joker, a held card, the Double Tags you have saved) has to be clearly better.
+- The same when a run looks lost: on smaller blinds it finds out what still helps most.
+- In endless, Hieroglyph and Petroglyph are always played out, to see what an ante back brings you.
+- With a hand that wins anyway, spare discards are used when they pay: Mail-In Rebate, Faceless Joker, Trading Card, Purple Seals, Castle, Yorick. The winning hand stays in your hand.
+- Of several ways to win a round it takes the one that leaves you more: money, held cards, grown jokers. Against The Ox it keeps off the hand you play most while you have money to lose.
+- Cryptid goes on the card that is worth most to copy, such as a Lucky Ace, and The Hanged Man leaves your Gold cards alone.
+
 ## 0.72, 1 January 2027
 
 - A plan of several steps now stands until you have done the last one. In a pack it could still change its mind after the first step, and against Verdant Leaf after the joker was sold.
