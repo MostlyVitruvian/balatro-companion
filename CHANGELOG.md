@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 0.74, 1 January 2027
+
+- Golden Ticket: with Midas Mask in the row, the hands now bring your face cards into play, so that they turn Gold.
+- Fixed: with "$400 at once" picked on another deck than the Anaglyph Deck it said "Nothing more in this run". It now says how to go about it.
+- Fixed: an error when a step worked out ahead was finished only after you had left the shop.
+
 ## 0.73, 1 January 2027
 
 - When every move wins, it no longer settles for the first one. The moves are played on against much bigger blinds, the closest few to the very end of the run, and the one that holds up best goes first. What gives something away for good (a joker, a held card, the Double Tags you have saved) has to be clearly better.
