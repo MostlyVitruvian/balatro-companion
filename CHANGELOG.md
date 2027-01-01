@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 0.75, 1 January 2027
+
+- In a run that is going well (92% and up), "Looking further" now ends as soon as the games left could hardly change the advice: about 8 seconds in place of 13 on 14 threads. In 5,600 replays of recorded games the advice came out the same 99.8% of the time.
+
 ## 0.74, 1 January 2027
 
 - Golden Ticket: with Midas Mask in the row, the hands now bring your face cards into play, so that they turn Gold.
