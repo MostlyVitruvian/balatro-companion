@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 0.72, 1 January 2027
+
+- A plan of several steps now stands until you have done the last one. In a pack it could still change its mind after the first step, and against Verdant Leaf after the joker was sold.
+
 ## 0.71, 1 January 2027
 
 - With Hanging Chad it now has you drag the card that pays most to the front (a Lucky card, a Gold Seal), also when the hand clears the blind either way.
