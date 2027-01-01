@@ -2,9 +2,20 @@
 
 Newest first.
 
+## 0.71, 1 January 2027
+
+- With Hanging Chad it now has you drag the card that pays most to the front (a Lucky card, a Gold Seal), also when the hand clears the blind either way.
+- A drag is only asked for when it gains something, and it is always the one that gains most. It could go round in circles between two cards that made no difference.
+- A Tarot is no longer pointed at a card it does nothing for, such as The Chariot at a Steel card.
+- A held card makes room by being used, not sold: "Use Mars", then "Take The Emperor".
+- What it started, it finishes. It could tell you to sell a joker to make room for another, and change its mind once the first was gone.
+- When every move wins, it no longer trades your jokers back and forth, and it doesn't use up a Tarot that makes your cards worse.
+- Fixed: "Buy it and keep it", and straight after that "Use it".
+- Fixed: after a D6 Tag the second reroll was shown as $0. It costs $1.
+
 ## 0.70, 31 December 2026
 
-- The AI has practised on with the other fourteen decks. Thinking ahead it wins about 4 more Gold runs in 100 with them (give or take 2), on instinct 36 instead of 34.
+- The AI has practised on with the other fourteen decks. On instinct it wins 36 Gold runs in 100 with them instead of 34.
 - Fixed: after you'd used Ouija it went on reckoning with a hand one card too large.
 - Fixed: Ice Cream and Seltzer wear down on a hand the boss doesn't allow, too.
 - Fixed: a very rare crash when a trial hand scored beyond all measure.
