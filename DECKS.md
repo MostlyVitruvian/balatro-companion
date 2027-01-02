@@ -6,22 +6,22 @@ What the jokers and vouchers are worth with each of the other fourteen decks on 
 
 | Deck | Gold, looking ahead | Purple, looking ahead | Gold, on instinct | What winning runs play most |
 |---|--:|--:|--:|---|
-| Blue | 94% | 90% | 80% | Pair 84, High Card 15 |
-| Ghost | 90% | 97% | 71% | Pair 90, High Card 9 |
-| Yellow | 81% | 97% | 78% | Pair 85, High Card 13 |
-| Zodiac | 80% | 93% | 68% | Pair 88, High Card 10 |
-| Painted | 77% | 87% | 59% | Pair 88, Two Pair 7, High Card 5 |
-| Magic | 76% | 87% | 66% | Pair 89, High Card 10 |
-| Abandoned | 74% | 76% | 58% | Pair 94, High Card 4 |
-| Red | 71% | 94% | 64% | Pair 91, High Card 7 |
-| Green | 71% | 87% | 64% | Pair 92, High Card 7 |
-| Erratic | 66% | 68% | 55% | Pair 94, High Card 5 |
-| Anaglyph | 62% | 69% | 50% | Pair 93, High Card 6 |
-| Plasma | 62% | 93% | 51% | Pair 89, High Card 11 |
-| Nebula | 61% | 84% | 52% | Pair 90, High Card 9 |
-| Black | 33% | 59% | 26% | Pair 94, High Card 6 |
+| Red | 100% | 97% | 75% | Pair 91, High Card 7 |
+| Yellow | 100% | 96% | 85% | Pair 85, High Card 13 |
+| Zodiac | 93% | 94% | 79% | Pair 88, High Card 10 |
+| Plasma | 92% | 97% | 65% | Pair 89, High Card 11 |
+| Blue | 92% | 100% | 87% | Pair 84, High Card 15 |
+| Ghost | 91% | 97% | 79% | Pair 90, High Card 9 |
+| Magic | 90% | 97% | 77% | Pair 89, High Card 10 |
+| Painted | 89% | 100% | 72% | Pair 88, Two Pair 7, High Card 5 |
+| Abandoned | 88% | 100% | 71% | Pair 94, High Card 4 |
+| Green | 87% | 96% | 74% | Pair 92, High Card 7 |
+| Erratic | 84% | 97% | 69% | Pair 94, High Card 5 |
+| Anaglyph | 84% | 97% | 67% | Pair 93, High Card 6 |
+| Nebula | 79% | 91% | 63% | Pair 90, High Card 9 |
+| Black | 57% | 73% | 39% | Pair 94, High Card 6 |
 
-Looking ahead: 47 to 56 Gold runs and 29 to 34 Purple runs for each deck, played the way the companion plays in the game. That leaves 7 to 8 points of luck either way. On instinct: more than 7,000 runs a deck. The last column: of 100 winning runs from Purple Stake up, in how many that was the hand played most from ante 4 on.
+Looking ahead: 39 to 107 Gold runs and 26 to 39 Purple runs for each deck, played the way the companion plays in the game. That leaves 3 to 7 points of luck either way on Gold, and 3 to 9 on Purple. On instinct: more than 7,000 runs a deck. The last column: of 100 winning runs from Purple Stake up, in how many that was the hand played most from ante 4 on.
 
 ## Red Deck
 

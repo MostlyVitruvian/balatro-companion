@@ -18,21 +18,21 @@ What you can see. Before every version, everything hidden in thousands of saved 
 
 ## How good is it?
 
-**73% of Gold Stake runs** over all fifteen decks, each counting the same: 95% with the Checkered Deck and 71% with the other fourteen. All of this is measured in the simulator.
+**88% of Gold Stake runs** over all fifteen decks, each counting the same: 95% with the Checkered Deck and 88% with the other fourteen. All of this is measured in the simulator.
 
 | | Checkered Deck | The other fourteen decks |
 |---|---|---|
-| At a glance, without thinking ahead | 61% (6,661 of 11,000) | 60% (61,669 of 102,856) |
-| **Thinking ahead, as in your game** | **95%** (100 of 105) | **71%** (506 of 714) |
+| At a glance, without thinking ahead | 61% (6,661 of 11,000) | 72% (73,384 of 102,559) |
+| **Thinking ahead, as in your game** | **95%** (100 of 105) | **88%** (603 of 698) |
 
 By stake, at a glance:
 
 | | White | Red | Green | Black | Blue | Purple | Orange | Gold |
 |---|---|---|---|---|---|---|---|---|
 | Checkered Deck | 99% | 99% | 96% | 94% | 93% | 79% | 71% | 61% |
-| The other fourteen decks | 99% | 98% | 94% | 93% | 89% | 77% | 71% | 60% |
+| The other fourteen decks | 99% | 99% | 97% | 96% | 92% | 86% | 81% | 72% |
 
-Thinking ahead, the other decks win 84% of their Purple runs (366 of 435). The network in 0.76 has practised for another half a billion moves since these counts. On Gold, Blue and Ghost do best with 94% and 90%, Nebula and Black worst with 61% and 33%. On a PC with 12 threads or more it plays four times as many games a move as it did for these numbers.
+Thinking ahead, the other decks win 95% of their Purple runs (436 of 456). On Gold, Red and Yellow do best with 100% and 100%, Nebula and Black worst with 79% and 57%. On a PC with 12 threads or more it plays twice as many games a move as it did for these numbers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/decks-dark.svg">
@@ -44,21 +44,21 @@ Thinking ahead, the other decks win 84% of their Purple runs (366 of 435). The n
 
 | Deck | Before it had played any other deck | Now | Runs played for this |
 |---|---|---|---|
-| Blue | 16% | 80% | 7,260 |
-| Yellow | 16% | 78% | 7,274 |
-| Ghost | 8% | 71% | 7,329 |
-| Zodiac | 11% | 68% | 7,304 |
-| Magic | 12% | 67% | 7,320 |
-| Green | 7% | 64% | 7,337 |
-| Red | 10% | 64% | 7,311 |
+| Blue | 16% | 87% | 7,265 |
+| Yellow | 16% | 85% | 7,275 |
+| Ghost | 8% | 79% | 7,320 |
+| Zodiac | 11% | 79% | 7,284 |
+| Magic | 12% | 77% | 7,311 |
+| Red | 10% | 75% | 7,297 |
+| Green | 7% | 74% | 7,337 |
+| Painted | 9% | 72% | 7,309 |
+| Abandoned | 7% | 71% | 7,346 |
+| Erratic | 10% | 69% | 7,327 |
+| Anaglyph | 10% | 67% | 7,348 |
+| Plasma | 4% | 65% | 7,307 |
+| Nebula | 8% | 63% | 7,369 |
 | Checkered | 50% | 61% | 11,000 |
-| Painted | 9% | 59% | 7,327 |
-| Abandoned | 7% | 58% | 7,363 |
-| Erratic | 10% | 55% | 7,367 |
-| Nebula | 8% | 52% | 7,423 |
-| Plasma | 4% | 51% | 7,356 |
-| Anaglyph | 10% | 50% | 7,390 |
-| Black | 3% | 26% | 7,495 |
+| Black | 3% | 39% | 7,464 |
 
 Every version and every deck: [history.csv](stats/history.csv)
 

@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 0.78, 2 January 2027
+
+- The AI has practised on. Even without looking ahead it now wins 72 of 100 simulated Gold runs with its fourteen decks (70 before).
+- Fixed: the game could close by itself when the best move in an open pack was to use a Tarot you already held.
+- The chance it shows on Purple and Gold was a little too low. Now it is fitted to 1,200 runs with looking ahead.
+- Where a hand beats the last boss for certain, it tells you to play it instead of throwing cards away first.
+- The Lab's page about your deck shows all eight stakes again.
+- Fixed: at Verdant Leaf with nothing but Eternal jokers it counted your debuffed cards.
+- Fixed: it could have you buy a joker for $1 and sell it again a moment later.
+
 ## 0.77, 2 January 2027
 
 - The new AI tries every move there is now. Until now it only looked at the few it thought of first.
