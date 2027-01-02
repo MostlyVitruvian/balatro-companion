@@ -4,13 +4,13 @@
 
 ## How it learnt
 
-Nobody told it which jokers are good. It started from nothing and played the game in a fast simulator: about six million runs so far. One neural network, 2.3 million numbers, plays the shops and the hands together and sees everything that lies on the table. Every open choice was tried both ways on the same luck, and the network learnt from which one got further.
+Nobody told it which jokers are good. It started from nothing and played the game in a fast simulator: about ten million runs so far. One neural network, 2.3 million numbers, plays the shops and the hands together and sees everything that lies on the table. A small one, half a million numbers, has learnt to copy it. Every open choice was tried both ways on the same luck, and the network learnt from which one got further.
 
 The Checkered Deck is the exception. It still has the AI from before: two networks that practised this one deck for most of a week.
 
 ## How it decides
 
-The network picks out the moves worth considering. From each of those it plays on, up to hundreds of games on the same luck, a blind or two ahead, and compares where they lead. A close call gets more games than a clear one, and two ways of doing the same thing are not compared any further. On a PC most answers are there within a second, on a Steam Deck it takes a little longer. Until the answer stands, the panel stays blue. In a run that is as good as won it plays on against bigger blinds than the real ones, so that it still tells a good move from a lazy one.
+Every move you could make gets a few games, a blind or two ahead and all on the same luck. The best ones get more, up to 1,024 each. Two ways of doing the same thing are not compared any further. The small network makes the moves inside those games, because it is faster, and the big one judges how each of them ends. On a PC most answers are there within a second, on a Steam Deck it takes a little longer. Until the answer stands, the panel stays blue. In a run that is as good as won it plays on against bigger blinds than the real ones, so that it still tells a good move from a lazy one.
 
 ## What it can see
 

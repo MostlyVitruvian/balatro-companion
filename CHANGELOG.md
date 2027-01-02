@@ -2,6 +2,18 @@
 
 Newest first.
 
+## 0.77, 2 January 2027
+
+- The new AI tries every move there is now. Until now it only looked at the few it thought of first.
+- It tells you to skip a blind when the tag is worth more than the shop you give up.
+- With cards face down it knows many more ways to play and to discard.
+- Weak cards go along with a hand whenever that costs no points, so you draw more new ones.
+- What it has just had you buy stays, unless something new has come up since.
+- Difficult shops are quicker. A hand takes longer than before, because it now tries every play.
+- Even without looking ahead, it now wins 70 of 100 simulated Gold runs with its fourteen decks (62 before) and 85 of 100 on Purple (77 before).
+- Fixed: with Raised Fist and two equally low cards in hand it kept asking you to drag them past each other.
+- Fixed: the announced score could be too high when a held card lay out of place.
+
 ## 0.76, 1 January 2027
 
 - A new AI plays every deck but the Checkered one. It started from nothing and learnt by playing. With those fourteen decks it wins 71 of 100 runs on Gold and 84 of 100 on Purple.

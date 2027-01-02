@@ -45,7 +45,7 @@ It runs on your own Steam Deck or Windows PC, leaves the game's files alone and 
   <img alt="73 percent of Gold Stake runs won over all fifteen decks, each counting the same: from 95 percent with the Checkered Deck to 33 percent with the Black Deck" src="https://raw.githubusercontent.com/MostlyVitruvian/balatro-companion/HEAD/stats/home-light.svg">
 </picture>
 
-Nobody told it which jokers are good. It started from nothing and found out by playing, about six million runs so far. On your turn it plays on from every move worth considering, up to hundreds of times, and picks the one that wins most.
+Nobody told it which jokers are good. It started from nothing and found out by playing, about ten million runs so far. On your turn it plays on from every move you could make, up to a thousand times, and picks the one that wins most.
 
 It knows no more than you do. It never looks at the seed, the packs, your deck's order or a face-down card, unless you switch on a mode that says so.
 
