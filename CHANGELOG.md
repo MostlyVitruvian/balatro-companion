@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 0.79, 2 January 2027
+
+- Fixed: it tells you to use the planets you hold again (from Blue Seals or The High Priestess). In 0.77 and 0.78 they were left lying, often for the whole of antes 7 and 8.
+
 ## 0.78, 2 January 2027
 
 - The AI has practised on. Even without looking ahead it now wins 72 of 100 simulated Gold runs with its fourteen decks (70 before).
